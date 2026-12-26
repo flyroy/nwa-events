@@ -145,3 +145,20 @@ def test_complete_sends_only_supported_arguments(monkeypatch):
     monkeypatch.setattr(ai, "_client", Client())
     ai._complete("sys", "hello")
     assert seen["model"] == ai.MODEL
+
+
+def test_truncated_array_keeps_complete_items(monkeypatch):
+    cut = '```json\n[{"title": "A", "start": "2027-01-14T19:30"}, {"title": "B", "start": "2027-01-15T19:30"}, {"title": "C", "sta'
+    monkeypatch.setattr(ai, "_complete", lambda s, u: cut)
+    assert [e["title"] for e in ai.extract_events("t", "s", date(2027, 1, 1))] == ["A", "B"]
+
+
+def test_classify_matches_results_by_index(monkeypatch):
+    monkeypatch.setattr(ai, "_complete", lambda s, u: json.dumps([
+        {"i": 2, "exclude": True, "reason": "kids", "category": None},
+        {"i": 0, "exclude": False, "reason": "", "category": "Sports"},
+    ]))
+    out = ai.classify([{"title": "a"}, {"title": "b"}, {"title": "c"}])
+    assert out[0]["category"] == "Sports"
+    assert out[1] == {"exclude": False, "reason": "", "category": None}
+    assert out[2]["exclude"] is True

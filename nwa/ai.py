@@ -28,8 +28,8 @@ CLASSIFY_SYSTEM = (
     "{exclude, reason, category}. exclude=true for: church or religious-congregation events "
     "of any kind; events aimed at young children (story times, toddler or kids classes, kids "
     "camps); trivia nights. Family festivals and parades that adults enjoy are NOT excluded. "
-    "category is exactly one of: " + "; ".join(CATEGORIES) + ". Return ONLY a JSON array, "
-    "one result per item, in the same order."
+    "category is exactly one of: " + "; ".join(CATEGORIES) + ". Each item has an index i. "
+    "Return ONLY a JSON array with one result per item: {i, exclude, reason, category}."
 )
 
 
@@ -47,7 +47,7 @@ def _get_client():
 def _complete(system: str, user: str) -> str:
     msg = _get_client().messages.create(
         model=MODEL,
-        max_tokens=4096,
+        max_tokens=16000,
         system=system,
         messages=[{"role": "user", "content": user}],
     )
@@ -55,21 +55,38 @@ def _complete(system: str, user: str) -> str:
 
 
 def _parse_array(text: str) -> list | None:
-    m = re.search(r"\[.*\]", text, re.S)
-    if not m:
+    start = text.find("[")
+    if start < 0:
         return None
-    try:
-        data = json.loads(m.group(0))
-    except json.JSONDecodeError:
-        return None
-    return data if isinstance(data, list) else None
+    body = text[start:]
+    end = body.rfind("]")
+    if end >= 0:
+        try:
+            data = json.loads(body[: end + 1])
+            return data if isinstance(data, list) else None
+        except json.JSONDecodeError:
+            pass
+    # Answer was cut off: keep every complete object before the cut.
+    items, dec, i = [], json.JSONDecoder(), 1
+    while i < len(body):
+        while i < len(body) and body[i] in " \n\r\t,":
+            i += 1
+        if i >= len(body) or body[i] != "{":
+            break
+        try:
+            obj, i = dec.raw_decode(body, i)
+        except json.JSONDecodeError:
+            break
+        items.append(obj)
+    return items or None
 
 
 def extract_events(page_text: str, source_name: str, today: date) -> list[dict]:
     user = f"Today is {today.isoformat()}. Source: {source_name}.\n\nPAGE TEXT:\n{page_text}"
-    data = _parse_array(_complete(EXTRACT_SYSTEM, user))
+    reply = _complete(EXTRACT_SYSTEM, user)
+    data = _parse_array(reply)
     if data is None:
-        log.warning("AI extraction for %s returned no JSON array", source_name)
+        log.warning("AI extraction for %s returned no JSON array: %.200r", source_name, reply)
         return []
     return [d for d in data if isinstance(d, dict) and d.get("title") and d.get("start")]
 
@@ -97,21 +114,25 @@ def classify(items: list[dict]) -> list[dict]:
     blank = [{"exclude": False, "reason": "", "category": None} for _ in items]
     if not items:
         return blank
-    user = json.dumps(items, ensure_ascii=False)
+    user = json.dumps([{"i": n, **it} for n, it in enumerate(items)], ensure_ascii=False)
     try:
         data = _parse_array(_complete(CLASSIFY_SYSTEM, user))
     except Exception as exc:  # sorting falls back to the rules; the run carries on
         log.warning("AI classification failed: %s", exc)
         return blank
-    if data is None or len(data) != len(items):
+    if not data:
         log.warning("AI classification returned unusable output")
         return blank
-    out = []
-    for d in data:
-        d = d if isinstance(d, dict) else {}
-        out.append({
+    out = list(blank)
+    for pos, d in enumerate(data):
+        if not isinstance(d, dict):
+            continue
+        n = d.get("i", pos if "i" not in d and len(data) == len(items) else None)
+        if not isinstance(n, int) or not 0 <= n < len(items):
+            continue
+        out[n] = {
             "exclude": bool(d.get("exclude", False)),
             "reason": str(d.get("reason", "")),
             "category": map_category(d.get("category")),
-        })
+        }
     return out
