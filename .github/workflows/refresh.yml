@@ -23,11 +23,12 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     env:
       # Claude API sign-in without a stored key (Workload Identity Federation).
-      # IDs come from the Claude Console wizard; they are identifiers, not secrets.
-      ANTHROPIC_FEDERATION_RULE_ID: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
-      ANTHROPIC_ORGANIZATION_ID: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
-      ANTHROPIC_SERVICE_ACCOUNT_ID: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
-      ANTHROPIC_WORKSPACE_ID: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
+      # IDs from the Claude Console (rule nwa-events-main). They are identifiers, not secrets:
+      # the rule only accepts GitHub tokens from the main branch of flyroy/nwa-events.
+      ANTHROPIC_FEDERATION_RULE_ID: fdrl_01931ExfkkzPYWSkRbQ2zpqZ
+      ANTHROPIC_ORGANIZATION_ID: 96db1b7d-6dde-4541-9027-70af9e48fbbe
+      ANTHROPIC_SERVICE_ACCOUNT_ID: svac_013nnAjMnZVHZUjW2NTY5UpR
+      ANTHROPIC_WORKSPACE_ID: wrkspc_014bRyt8weMi1YKEjSc9CBo7
       ANTHROPIC_IDENTITY_TOKEN_FILE: /tmp/gha-jwt
       TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
     steps:
