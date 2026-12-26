@@ -42,8 +42,10 @@ def _category(rules: dict, raw: RawEvent) -> str | None:
     for name, cat in (rules.get("venue_category") or {}).items():
         if name.lower() in venue:
             return cat
+    if raw.category_hint in CATEGORIES:
+        return raw.category_hint
     if raw.category_hint:
-        cat = (rules.get("hint_category") or {}).get(raw.category_hint.lower())
+        cat =(rules.get("hint_category") or {}).get(raw.category_hint.lower())
         if cat:
             return cat
     for text in (raw.title, raw.description):

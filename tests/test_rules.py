@@ -130,3 +130,8 @@ def test_kids_keyword_with_keep_keyword_goes_to_classifier():
     fake = FakeClassify({"exclude": False, "reason": "", "category": "Food & Drink"})
     kept, _ = run([raw("Adults Only Kids Menu Night")], classify=fake)
     assert len(kept) == 1 and len(fake.calls) == 1
+
+
+def test_category_hint_exact_label():
+    kept, _ = run([raw("Something Unusual", hint="Art & Museums")])
+    assert kept[0].category == "Art & Museums"
