@@ -1,0 +1,82 @@
+name: Weekly refresh
+on:
+  schedule:
+    - cron: "0 10 * * 1"   # Mondays 10:00 UTC = 4 am (winter) / 5 am (summer) Central
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      # Claude API sign-in without a stored key (Workload Identity Federation).
+      # IDs come from the Claude Console wizard; they are identifiers, not secrets.
+      ANTHROPIC_FEDERATION_RULE_ID: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
+      ANTHROPIC_ORGANIZATION_ID: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
+      ANTHROPIC_SERVICE_ACCOUNT_ID: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
+      ANTHROPIC_WORKSPACE_ID: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
+      ANTHROPIC_IDENTITY_TOKEN_FILE: /tmp/gha-jwt
+      TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - run: python -m playwright install --with-deps chromium
+
+      - name: Keep a fresh GitHub identity token for the Claude API
+        run: |
+          fetch() {
+            curl -sS -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+              "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=https://api.anthropic.com" \
+              | jq -r .value > "$ANTHROPIC_IDENTITY_TOKEN_FILE.tmp" && mv "$ANTHROPIC_IDENTITY_TOKEN_FILE.tmp" "$ANTHROPIC_IDENTITY_TOKEN_FILE"
+          }
+          fetch
+          # GitHub tokens last about 5 minutes; refresh every 4 for the rest of the job.
+          (while true; do sleep 240; fetch; done) > /dev/null 2>&1 &
+
+      - name: Collect events
+        run: python -m nwa
+
+      - name: Save the refreshed data
+        run: |
+          git config user.name "nwa-events bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data
+          if git diff --cached --quiet; then echo "No changes"; else
+            git commit -m "weekly refresh $(TZ=America/Chicago date +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Report source health
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          num=$(gh issue list --state open --search "Source health in:title" --json number --jq '.[0].number // empty')
+          if [ -f site/data/issue.md ]; then
+            if [ -n "$num" ]; then gh issue comment "$num" --body-file site/data/issue.md
+            else gh issue create --title "Source health" --body-file site/data/issue.md; fi
+          elif [ -n "$num" ]; then
+            gh issue close "$num" --comment "All sources read cleanly in the $(TZ=America/Chicago date +%Y-%m-%d) refresh."
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4

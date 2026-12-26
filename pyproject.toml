@@ -4,7 +4,7 @@ version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
   "requests", "icalendar", "recurring-ical-events", "extruct", "beautifulsoup4",
-  "python-dateutil", "rapidfuzz", "PyYAML", "anthropic", "playwright",
+  "python-dateutil", "rapidfuzz", "PyYAML", "anthropic>=2.25", "playwright",
 ]
 
 [project.optional-dependencies]

@@ -63,3 +63,41 @@ def test_bad_json_returns_empty(monkeypatch):
     monkeypatch.setattr(ai, "_complete", lambda s, u: "sorry, no")
     assert ai.extract_events("text", "src", date(2027, 1, 1)) == []
     assert ai.classify([{"title": "a"}]) == [{"exclude": False, "reason": "", "category": None}]
+
+
+def test_client_uses_federation_without_key(monkeypatch):
+    import anthropic
+    seen = {}
+
+    class Fake:
+        def __init__(self, **kw):
+            seen.update(kw)
+
+    monkeypatch.setattr(anthropic, "Anthropic", Fake)
+    monkeypatch.setattr(ai, "_client", None)
+    monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
+    monkeypatch.setenv("ANTHROPIC_FEDERATION_RULE_ID", "fdrl_x")
+    ai._get_client()
+    assert "api_key" not in seen
+
+
+def test_client_uses_key_when_set(monkeypatch):
+    import anthropic
+    seen = {}
+
+    class Fake:
+        def __init__(self, **kw):
+            seen.update(kw)
+
+    monkeypatch.setattr(anthropic, "Anthropic", Fake)
+    monkeypatch.setattr(ai, "_client", None)
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "sk-test")
+    ai._get_client()
+    assert seen["api_key"] == "sk-test"
+
+
+def test_classify_error_returns_blank(monkeypatch):
+    def boom(s, u):
+        raise RuntimeError("no credentials")
+    monkeypatch.setattr(ai, "_complete", boom)
+    assert ai.classify([{"title": "a"}]) == [{"exclude": False, "reason": "", "category": None}]

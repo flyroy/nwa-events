@@ -38,7 +38,9 @@ def _get_client():
     if _client is None:
         import anthropic
 
-        _client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"], max_retries=1)
+        key = os.environ.get("ANTHROPIC_API_KEY")
+        # Without a key, the SDK uses Workload Identity Federation (ANTHROPIC_FEDERATION_RULE_ID etc.).
+        _client = anthropic.Anthropic(api_key=key, max_retries=1) if key else anthropic.Anthropic(max_retries=1)
     return _client
 
 
@@ -92,7 +94,11 @@ def classify(items: list[dict]) -> list[dict]:
     if not items:
         return blank
     user = json.dumps(items, ensure_ascii=False)
-    data = _parse_array(_complete(CLASSIFY_SYSTEM, user))
+    try:
+        data = _parse_array(_complete(CLASSIFY_SYSTEM, user))
+    except Exception as exc:  # sorting falls back to the rules; the run carries on
+        log.warning("AI classification failed: %s", exc)
+        return blank
     if data is None or len(data) != len(items):
         log.warning("AI classification returned unusable output")
         return blank
