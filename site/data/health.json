@@ -50,8 +50,8 @@
    "error": null
   }
  },
- "generated": "2026-12-26T10:47",
- "event_count": 207,
+ "generated": "2026-12-26T10:51",
+ "event_count": 188,
  "dropped": [
   {
    "title": "Volunteer Genealogy Assistance with DAR Members",
@@ -114,12 +114,27 @@
    "reason": "override"
   },
   {
+   "title": "ServSafe® Food Protection Manager Certification",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "American Red Cross Blood Drive",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
    "title": "Volunteer Genealogy Assistance with DAR Members",
    "source": "faylib",
    "reason": "override"
   },
   {
    "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ServSafe® Food Protection Manager Certification",
    "source": "faylib",
    "reason": "override"
   },
@@ -189,6 +204,11 @@
    "reason": "override"
   },
   {
+   "title": "CFI Orientation: Video Studio",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
    "title": "ESL for Beginner, Intermediate & Advanced Levels",
    "source": "faylib",
    "reason": "override"
@@ -200,6 +220,11 @@
   },
   {
    "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "CFI Orientation: Audio Studio",
    "source": "faylib",
    "reason": "override"
   },
@@ -224,42 +249,7 @@
    "reason": "override"
   },
   {
-   "title": "ESL for Beginner, Intermediate & Advanced Levels",
-   "source": "faylib",
-   "reason": "override"
-  },
-  {
-   "title": "ESL for Beginner, Intermediate & Advanced Levels",
-   "source": "faylib",
-   "reason": "override"
-  },
-  {
-   "title": "ESL for Beginner, Intermediate & Advanced Levels",
-   "source": "faylib",
-   "reason": "override"
-  },
-  {
-   "title": "Citizenship Class",
-   "source": "faylib",
-   "reason": "override"
-  },
-  {
-   "title": "ESL for Beginner, Intermediate & Advanced Levels",
-   "source": "faylib",
-   "reason": "override"
-  },
-  {
-   "title": "Clases de GED",
-   "source": "faylib",
-   "reason": "override"
-  },
-  {
-   "title": "ESL for Beginner, Intermediate & Advanced Levels",
-   "source": "faylib",
-   "reason": "override"
-  },
-  {
-   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "title": "American Red Cross Blood Drive",
    "source": "faylib",
    "reason": "override"
   },
@@ -329,6 +319,66 @@
    "reason": "override"
   },
   {
+   "title": "CFI Orientation: Video Studio",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Clases de GED",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ServSafe® Food Protection Manager Certification",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ServSafe® Food Protection Manager Certification",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "CFI Orientation: Audio Studio",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Citizenship Class",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
    "title": "Clases de GED",
    "source": "faylib",
    "reason": "override"
@@ -350,6 +400,11 @@
   },
   {
    "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "CFI Orientation: Video Studio",
    "source": "faylib",
    "reason": "override"
   },
@@ -409,42 +464,7 @@
    "reason": "override"
   },
   {
-   "title": "Clases de GED",
-   "source": "faylib",
-   "reason": "override"
-  },
-  {
-   "title": "ESL for Beginner, Intermediate & Advanced Levels",
-   "source": "faylib",
-   "reason": "override"
-  },
-  {
-   "title": "ESL for Beginner, Intermediate & Advanced Levels",
-   "source": "faylib",
-   "reason": "override"
-  },
-  {
-   "title": "ESL for Beginner, Intermediate & Advanced Levels",
-   "source": "faylib",
-   "reason": "override"
-  },
-  {
-   "title": "ESL for Beginner, Intermediate & Advanced Levels",
-   "source": "faylib",
-   "reason": "override"
-  },
-  {
-   "title": "ESL for Beginner, Intermediate & Advanced Levels",
-   "source": "faylib",
-   "reason": "override"
-  },
-  {
-   "title": "Citizenship Class",
-   "source": "faylib",
-   "reason": "override"
-  },
-  {
-   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "title": "CFI Orientation: Audio Studio",
    "source": "faylib",
    "reason": "override"
   },
@@ -489,6 +509,56 @@
    "reason": "override"
   },
   {
+   "title": "CFI Orientation: Video Studio",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Clases de GED",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "CFI Orientation: Audio Studio",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Citizenship Class",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
    "title": "Clases de GED",
    "source": "faylib",
    "reason": "override"
@@ -509,12 +579,27 @@
    "reason": "override"
   },
   {
+   "title": "CFI Orientation: Video Studio",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
    "title": "ESL for Beginner, Intermediate & Advanced Levels",
    "source": "faylib",
    "reason": "override"
   },
   {
    "title": "Clases de GED",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "American Red Cross Blood Drive",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "CFI Orientation: Audio Studio",
    "source": "faylib",
    "reason": "override"
   },
@@ -722,6 +807,16 @@
    "title": "Arkansas at SEC Tournament",
    "source": "razorbacks-mbb",
    "reason": "outside area"
+  },
+  {
+   "title": "Arkansas at NCAA 1st & 2nd Rds",
+   "source": "razorbacks-mbb",
+   "reason": "override"
+  },
+  {
+   "title": "Arkansas at NCAA Regionals",
+   "source": "razorbacks-mbb",
+   "reason": "override"
   },
   {
    "title": "Arkansas at NCAA Final Four",

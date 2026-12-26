@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NWA Events</title>
+<meta name="description" content="Upcoming events in northwest Arkansas, refreshed every week.">
+<meta name="theme-color" content="#ff5a36">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="NWA Events">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>NWA Events</h1>
+  <p id="updated" class="muted"></p>
+</header>
+
+<nav class="chips" id="chips" aria-label="Categories"></nav>
+
+<section class="picker">
+  <div class="seg" id="modes" role="group" aria-label="Show">
+    <button type="button" data-mode="day">Day</button>
+    <button type="button" data-mode="week">Week</button>
+    <button type="button" data-mode="weekend">Weekend</button>
+    <button type="button" data-mode="range">Range</button>
+  </div>
+  <div class="cal">
+    <div class="mo">
+      <button type="button" id="prev" aria-label="Previous month">‹</button>
+      <span id="month"></span>
+      <button type="button" id="next" aria-label="Next month">›</button>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+  <p id="span" class="span"></p>
+  <label class="far">
+    <span>Farther afield<small>Tulsa · Branson · Fort Smith · Eureka Springs</small></span>
+    <input type="checkbox" id="far" role="switch">
+  </label>
+</section>
+
+<section id="ongoing" class="ongoing" hidden>
+  <h2>Ongoing</h2>
+  <ul id="ongoing-list"></ul>
+</section>
+
+<main id="list" aria-live="polite">
+  <p class="muted pad">Loading events…</p>
+</main>
+
+<footer class="foot">
+  <p id="stale"></p>
+  <p class="muted">Listings are collected each Monday from venue and area calendars. Check the venue's page before you go.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

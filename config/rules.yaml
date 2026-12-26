@@ -116,3 +116,5 @@ overrides:
   # Razorbacks away games whose location isn't listed yet
   - match: "^arkansas at "
     exclude: true
+  - match: "blood drive|servsafe|certification\\b|\\borientation\\b"
+    exclude: true

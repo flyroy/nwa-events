@@ -163,3 +163,9 @@ def test_source_category_used_when_no_other_rule():
 def test_razorback_away_games_without_location_excluded():
     kept, _ = run([raw("Arkansas at NCAA Regionals", town="Fayetteville"), raw("Arkansas vs. Missouri", venue="Bud Walton Arena", town="Fayetteville")])
     assert [e.title for e in kept] == ["Arkansas vs. Missouri"]
+
+
+def test_library_non_outings_excluded():
+    titles = ["American Red Cross Blood Drive", "ServSafe® Food Protection Manager Certification", "CFI Orientation: Audio Studio"]
+    kept, _ = run([raw(t, venue="Fayetteville Public Library", town="Fayetteville") for t in titles])
+    assert kept == []

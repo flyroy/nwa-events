@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T10:47",
+ "generated": "2026-12-26T10:51",
  "events": [
   {
    "id": "fdddc20202fa",
@@ -1192,46 +1192,6 @@
    "dates": []
   },
   {
-   "id": "fd75a338f6db",
-   "title": "ServSafe® Food Protection Manager Certification",
-   "start": "2027-01-11T10:00",
-   "end": "2027-01-11T16:00",
-   "all_day": false,
-   "venue": "Fayetteville Public Library",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Talks & Classes",
-   "url": "https://www.faylib.org/event/18105280",
-   "sources": [
-    "faylib"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "93d420b72c6b",
-   "title": "American Red Cross Blood Drive",
-   "start": "2027-01-11T12:30",
-   "end": "2027-01-11T17:30",
-   "all_day": false,
-   "venue": "Fayetteville Public Library",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Talks & Classes",
-   "url": "https://www.faylib.org/event/17882512",
-   "sources": [
-    "faylib"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "adc378caa040",
    "title": "Book Talk",
    "start": "2027-01-11T13:00",
@@ -1303,26 +1263,6 @@
    "miles": 20,
    "category": "Talks & Classes",
    "url": "https://www.faylib.org/event/18108907",
-   "sources": [
-    "faylib"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "0a016a9c1867",
-   "title": "ServSafe® Food Protection Manager Certification",
-   "start": "2027-01-12T10:00",
-   "end": "2027-01-12T16:00",
-   "all_day": false,
-   "venue": "Fayetteville Public Library",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Talks & Classes",
-   "url": "https://www.faylib.org/event/18105281",
    "sources": [
     "faylib"
    ],
@@ -1652,26 +1592,6 @@
    "dates": []
   },
   {
-   "id": "5def3480d57f",
-   "title": "CFI Orientation: Video Studio",
-   "start": "2027-01-20T17:30",
-   "end": "2027-01-20T19:30",
-   "all_day": false,
-   "venue": "Fayetteville Public Library",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Talks & Classes",
-   "url": "https://www.faylib.org/event/18110143",
-   "sources": [
-    "faylib"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "440ba3e76574",
    "title": "Find It, Fund It for Nonprofits",
    "start": "2027-01-21T10:00",
@@ -1743,26 +1663,6 @@
    "miles": 20,
    "category": "Talks & Classes",
    "url": "https://www.faylib.org/event/17682517",
-   "sources": [
-    "faylib"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "5422a49b24f7",
-   "title": "CFI Orientation: Audio Studio",
-   "start": "2027-01-22T09:30",
-   "end": "2027-01-22T11:30",
-   "all_day": false,
-   "venue": "Fayetteville Public Library",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Talks & Classes",
-   "url": "https://www.faylib.org/event/17976884",
    "sources": [
     "faylib"
    ],
@@ -1864,26 +1764,6 @@
     "2027-04-12",
     "2027-04-19"
    ]
-  },
-  {
-   "id": "4d9b99ba6d4e",
-   "title": "American Red Cross Blood Drive",
-   "start": "2027-01-26T11:00",
-   "end": "2027-01-26T17:00",
-   "all_day": false,
-   "venue": "Fayetteville Public Library",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Talks & Classes",
-   "url": "https://www.faylib.org/event/17156949",
-   "sources": [
-    "faylib"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
   },
   {
    "id": "6b40729713b2",
@@ -2266,26 +2146,6 @@
    "dates": []
   },
   {
-   "id": "a946065bb1e8",
-   "title": "CFI Orientation: Video Studio",
-   "start": "2027-02-05T09:30",
-   "end": "2027-02-05T11:30",
-   "all_day": false,
-   "venue": "Fayetteville Public Library",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Talks & Classes",
-   "url": "https://www.faylib.org/event/17977195",
-   "sources": [
-    "faylib"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "918084531bd9",
    "title": "Hadestown",
    "start": "2027-02-05T19:30",
@@ -2346,46 +2206,6 @@
    "dates": []
   },
   {
-   "id": "33a1aee968dd",
-   "title": "ServSafe® Food Protection Manager Certification",
-   "start": "2027-02-08T10:00",
-   "end": "2027-02-08T16:00",
-   "all_day": false,
-   "venue": "Fayetteville Public Library",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Talks & Classes",
-   "url": "https://www.faylib.org/event/18117972",
-   "sources": [
-    "faylib"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "2db794f7298e",
-   "title": "ServSafe® Food Protection Manager Certification",
-   "start": "2027-02-09T10:00",
-   "end": "2027-02-09T16:00",
-   "all_day": false,
-   "venue": "Fayetteville Public Library",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Talks & Classes",
-   "url": "https://www.faylib.org/event/18117973",
-   "sources": [
-    "faylib"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "a21097b5a27f",
    "title": "Beginning Beekeeping Classes",
    "start": "2027-02-09T17:30",
@@ -2423,26 +2243,6 @@
    "url": "https://arkansasrazorbacks.com/sports/m-baskbl/schedule/season/2026-27",
    "sources": [
     "razorbacks-mbb"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "5543d81468b1",
-   "title": "CFI Orientation: Audio Studio",
-   "start": "2027-02-10T17:30",
-   "end": "2027-02-10T19:30",
-   "all_day": false,
-   "venue": "Fayetteville Public Library",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Talks & Classes",
-   "url": "https://www.faylib.org/event/18064999",
-   "sources": [
-    "faylib"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -2543,26 +2343,6 @@
    "url": "https://arkansasrazorbacks.com/sports/m-baskbl/schedule/season/2026-27",
    "sources": [
     "razorbacks-mbb"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "548459236f33",
-   "title": "CFI Orientation: Video Studio",
-   "start": "2027-02-17T17:30",
-   "end": "2027-02-17T19:30",
-   "all_day": false,
-   "venue": "Fayetteville Public Library",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Talks & Classes",
-   "url": "https://www.faylib.org/event/18080564",
-   "sources": [
-    "faylib"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -2721,26 +2501,6 @@
    "miles": 20,
    "category": "Talks & Classes",
    "url": "https://www.faylib.org/event/17682518",
-   "sources": [
-    "faylib"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "8ba6094ca1d0",
-   "title": "CFI Orientation: Audio Studio",
-   "start": "2027-02-26T09:30",
-   "end": "2027-02-26T11:30",
-   "all_day": false,
-   "venue": "Fayetteville Public Library",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Talks & Classes",
-   "url": "https://www.faylib.org/event/17976972",
    "sources": [
     "faylib"
    ],
@@ -2910,26 +2670,6 @@
    "dates": []
   },
   {
-   "id": "2fa3540f57ca",
-   "title": "CFI Orientation: Video Studio",
-   "start": "2027-03-05T09:30",
-   "end": "2027-03-05T11:30",
-   "all_day": false,
-   "venue": "Fayetteville Public Library",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Talks & Classes",
-   "url": "https://www.faylib.org/event/17977228",
-   "sources": [
-    "faylib"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "4d7569280352",
    "title": "Entrepreneurial Law Project",
    "start": "2027-03-05T12:00",
@@ -3001,26 +2741,6 @@
    "miles": 20,
    "category": "Talks & Classes",
    "url": "https://www.faylib.org/event/18243937",
-   "sources": [
-    "faylib"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "a4798ad08cc1",
-   "title": "CFI Orientation: Audio Studio",
-   "start": "2027-03-10T17:30",
-   "end": "2027-03-10T19:30",
-   "all_day": false,
-   "venue": "Fayetteville Public Library",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Talks & Classes",
-   "url": "https://www.faylib.org/event/18118011",
    "sources": [
     "faylib"
    ],
@@ -3170,46 +2890,6 @@
    "dates": []
   },
   {
-   "id": "2c155c3297ef",
-   "title": "CFI Orientation: Video Studio",
-   "start": "2027-03-17T17:30",
-   "end": "2027-03-17T19:30",
-   "all_day": false,
-   "venue": "Fayetteville Public Library",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Talks & Classes",
-   "url": "https://www.faylib.org/event/18080586",
-   "sources": [
-    "faylib"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "4a3bcc5c8010",
-   "title": "Arkansas at NCAA 1st & 2nd Rds",
-   "start": "2027-03-18T00:00",
-   "end": null,
-   "all_day": false,
-   "venue": "TBA",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Sports",
-   "url": "https://arkansasrazorbacks.com/sports/m-baskbl/schedule/season/2026-27",
-   "sources": [
-    "razorbacks-mbb"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "9055d7f2f7e5",
    "title": "Entrepreneurial Law Project",
    "start": "2027-03-19T12:00",
@@ -3223,46 +2903,6 @@
    "url": "https://www.faylib.org/event/18111340",
    "sources": [
     "faylib"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "aebdef54a719",
-   "title": "American Red Cross Blood Drive",
-   "start": "2027-03-23T11:00",
-   "end": "2027-03-23T17:00",
-   "all_day": false,
-   "venue": "Fayetteville Public Library",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Talks & Classes",
-   "url": "https://www.faylib.org/event/17156950",
-   "sources": [
-    "faylib"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "52e0a5a740df",
-   "title": "Arkansas at NCAA Regionals",
-   "start": "2027-03-25T00:00",
-   "end": null,
-   "all_day": false,
-   "venue": "TBA",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Sports",
-   "url": "https://arkansasrazorbacks.com/sports/m-baskbl/schedule/season/2026-27",
-   "sources": [
-    "razorbacks-mbb"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -3301,26 +2941,6 @@
    "miles": 20,
    "category": "Talks & Classes",
    "url": "https://www.faylib.org/event/17682519",
-   "sources": [
-    "faylib"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "12cfb0ea45f6",
-   "title": "CFI Orientation: Audio Studio",
-   "start": "2027-03-26T09:30",
-   "end": "2027-03-26T11:30",
-   "all_day": false,
-   "venue": "Fayetteville Public Library",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Talks & Classes",
-   "url": "https://www.faylib.org/event/17977011",
    "sources": [
     "faylib"
    ],
