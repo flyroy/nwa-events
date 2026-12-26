@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T11:11",
+ "generated": "2026-12-26T11:15",
  "events": [
   {
    "id": "fdddc20202fa",
@@ -282,6 +282,46 @@
    "dates": []
   },
   {
+   "id": "802c04bda46a",
+   "title": "How the Grinch Stole Breakfast",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "all_day": true,
+   "venue": "Big Cedar Grandview Conference Center",
+   "town": "Branson",
+   "ring": "far",
+   "miles": 85,
+   "category": "Festivals & Markets",
+   "url": "https://www.explorebranson.com/events-branson/",
+   "sources": [
+    "branson"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "multi_day",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "fffbc30818ca",
+   "title": "Tulsa Oilers Hockey vs. Allen Americans",
+   "start": "2026-12-26",
+   "end": null,
+   "all_day": true,
+   "venue": "BOK Center",
+   "town": "Tulsa",
+   "ring": "far",
+   "miles": 115,
+   "category": "Sports",
+   "url": "https://www.bokcenter.com/events",
+   "sources": [
+    "bok-center"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "b2969703baf4",
    "title": "Jonivan Jones Live at Gotahold Brewing",
    "start": "2026-12-26T17:00",
@@ -362,6 +402,26 @@
    "dates": []
   },
   {
+   "id": "80ac96acf535",
+   "title": "Sound Bath Experience: The Sacred Pause",
+   "start": "2026-12-27T10:30",
+   "end": "2026-12-27T11:30",
+   "all_day": false,
+   "venue": "RØDE House",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Festivals & Markets",
+   "url": "https://themomentary.org/calendar/",
+   "sources": [
+    "momentary"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "56a555fe06e9",
    "title": "Sunday Sessions with Skye at Gravel Bar at Wanderoo Lodge",
    "start": "2026-12-27T18:00",
@@ -375,6 +435,26 @@
    "url": "https://www.visiteurekasprings.com/event/sunday-sessions-with-skye-at-gravel-bar-at-wanderoo-lodge/2026-12-27/",
    "sources": [
     "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "d20fe8f76bb3",
+   "title": "Tournament of Champions",
+   "start": "2026-12-28",
+   "end": null,
+   "all_day": true,
+   "venue": "BOK Center",
+   "town": "Tulsa",
+   "ring": "far",
+   "miles": 115,
+   "category": "Festivals & Markets",
+   "url": "https://www.bokcenter.com/events",
+   "sources": [
+    "bok-center"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -642,6 +722,26 @@
    "dates": []
   },
   {
+   "id": "0d0589dacf49",
+   "title": "New Year's Eve 2026",
+   "start": "2026-12-31T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Ledger",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Festivals & Markets",
+   "url": "https://downtownbentonville.org/events/calendar",
+   "sources": [
+    "downtown-bentonville"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "cf329b52fe0d",
    "title": "New Year's Eve in Eureka Springs",
    "start": "2026-12-31T20:00",
@@ -760,6 +860,75 @@
    "kind": "single",
    "weekday": null,
    "dates": []
+  },
+  {
+   "id": "a24180028b7e",
+   "title": "New Year, New Moves! Latin Dance Night",
+   "start": "2027-01-01T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "The Commons",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Theater & Comedy",
+   "url": "https://www.theatre2.org/events",
+   "sources": [
+    "theatresquared"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "0695bf8fe87b",
+   "title": "Tulsa Oilers Hockey vs. Kansas City Mavericks",
+   "start": "2027-01-02",
+   "end": null,
+   "all_day": true,
+   "venue": "BOK Center",
+   "town": "Tulsa",
+   "ring": "far",
+   "miles": 115,
+   "category": "Sports",
+   "url": "https://www.bokcenter.com/events",
+   "sources": [
+    "bok-center"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "e6457b9383bb",
+   "title": "Bentonville Farmers Market - Indoor Season",
+   "start": "2027-01-02T09:00",
+   "end": "2027-02-20T09:00",
+   "all_day": false,
+   "venue": "Record",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Festivals & Markets",
+   "url": "https://downtownbentonville.org/events/calendar",
+   "sources": [
+    "downtown-bentonville"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "weekly",
+   "weekday": 5,
+   "dates": [
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30",
+    "2027-02-06",
+    "2027-02-13",
+    "2027-02-20"
+   ]
   },
   {
    "id": "2d198ad4cc06",
@@ -972,6 +1141,34 @@
    "dates": []
   },
   {
+   "id": "79958e2765fe",
+   "title": "Pickin' on the Square",
+   "start": "2027-01-07T18:00",
+   "end": "2027-02-18T18:00",
+   "all_day": false,
+   "venue": "Bentonville Adult Recreation Center",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Festivals & Markets",
+   "url": "https://downtownbentonville.org/events/calendar",
+   "sources": [
+    "downtown-bentonville"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "weekly",
+   "weekday": 3,
+   "dates": [
+    "2027-01-07",
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-28",
+    "2027-02-04",
+    "2027-02-11",
+    "2027-02-18"
+   ]
+  },
+  {
    "id": "e0ac97724cab",
    "title": "Arkansas vs. Ole Miss",
    "start": "2027-01-07T18:30",
@@ -1030,6 +1227,31 @@
    "kind": "single",
    "weekday": null,
    "dates": []
+  },
+  {
+   "id": "4121fc1bbecd",
+   "title": "Saturday Morning Cartoons",
+   "start": "2027-01-09T09:00",
+   "end": "2027-01-30T09:00",
+   "all_day": false,
+   "venue": "RØDE House",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://themomentary.org/calendar/",
+   "sources": [
+    "momentary"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "weekly",
+   "weekday": 5,
+   "dates": [
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23",
+    "2027-01-30"
+   ]
   },
   {
    "id": "00d11e1994ff",
@@ -1292,6 +1514,26 @@
    "dates": []
   },
   {
+   "id": "b85195c56d64",
+   "title": "Tulsa Oilers Hockey vs. Idaho Steelheads",
+   "start": "2027-01-13",
+   "end": null,
+   "all_day": true,
+   "venue": "BOK Center",
+   "town": "Tulsa",
+   "ring": "far",
+   "miles": 115,
+   "category": "Sports",
+   "url": "https://www.bokcenter.com/events",
+   "sources": [
+    "bok-center"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "c778b6117a3c",
    "title": "Genealogy Writing Workshop",
    "start": "2027-01-13T12:30",
@@ -1452,6 +1694,46 @@
    "dates": []
   },
   {
+   "id": "6441c78804e4",
+   "title": "Tulsa Oilers Hockey vs. Idaho Steelheads",
+   "start": "2027-01-15",
+   "end": null,
+   "all_day": true,
+   "venue": "BOK Center",
+   "town": "Tulsa",
+   "ring": "far",
+   "miles": 115,
+   "category": "Sports",
+   "url": "https://www.bokcenter.com/events",
+   "sources": [
+    "bok-center"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "73d36fe44d18",
+   "title": "Riedel Wine Tasting",
+   "start": "2027-01-15T18:00",
+   "end": "2027-01-15T20:00",
+   "all_day": false,
+   "venue": "RØDE House",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Food & Drink",
+   "url": "https://themomentary.org/calendar/",
+   "sources": [
+    "momentary"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "055100ed20a9",
    "title": "Starrlight Jazz Club: Huntertones",
    "start": "2027-01-15T19:30",
@@ -1465,6 +1747,26 @@
    "url": "https://waltonartscenter.org/link/db0c6eff7a704884a76147be50dadccc.aspx?epslanguage=en&performanceId=33344",
    "sources": [
     "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "a97c1301f846",
+   "title": "Tulsa Oilers Hockey vs. Idaho Steelheads",
+   "start": "2027-01-16",
+   "end": null,
+   "all_day": true,
+   "venue": "BOK Center",
+   "town": "Tulsa",
+   "ring": "far",
+   "miles": 115,
+   "category": "Sports",
+   "url": "https://www.bokcenter.com/events",
+   "sources": [
+    "bok-center"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -1645,6 +1947,26 @@
    "url": "https://waltonartscenter.org/link/4a2fc9f2c8584a63af331dea1a40e954.aspx?epslanguage=en&performanceId=33726",
    "sources": [
     "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "0c2eff39fc19",
+   "title": "Winona Fighter",
+   "start": "2027-01-21T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "RØDE House",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Festivals & Markets",
+   "url": "https://themomentary.org/calendar/",
+   "sources": [
+    "momentary"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -1966,6 +2288,46 @@
    "dates": []
   },
   {
+   "id": "ec0973e795a3",
+   "title": "Candlelight Concert: The Best of Hans Zimmer",
+   "start": "2027-01-29T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "West Theatre",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://www.theatre2.org/events",
+   "sources": [
+    "theatresquared"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "ee1629c832cd",
+   "title": "Candlelight: Coldplay vs. Imagine Dragons",
+   "start": "2027-01-29T20:30",
+   "end": null,
+   "all_day": false,
+   "venue": "West Theatre",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://www.theatre2.org/events",
+   "sources": [
+    "theatresquared"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "51f331ad7fd7",
    "title": "So You Want to Start a Book Club",
    "start": "2027-01-30T14:00",
@@ -2099,6 +2461,26 @@
    "url": "https://www.faylib.org/event/18105369",
    "sources": [
     "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "a1f0dd89c1ba",
+   "title": "Cowboys & East Indians",
+   "start": "2027-02-03",
+   "end": null,
+   "all_day": true,
+   "venue": "Spring Theatre",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Theater & Comedy",
+   "url": "https://www.theatre2.org/events",
+   "sources": [
+    "theatresquared"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -2330,6 +2712,66 @@
    "dates": []
   },
   {
+   "id": "cab21a30d3b0",
+   "title": "Food and Film | Chocolat",
+   "start": "2027-02-13T18:00",
+   "end": "2027-02-13T20:00",
+   "all_day": false,
+   "venue": "RØDE House",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://themomentary.org/calendar/",
+   "sources": [
+    "momentary"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "a133e04a8b45",
+   "title": "Candlelight Concert: Tribute to Fleetwood Mac",
+   "start": "2027-02-13T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "West Theatre",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://www.theatre2.org/events",
+   "sources": [
+    "theatresquared"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "2de7eb304a1b",
+   "title": "Candlelight Concert: Valentine's Day Special",
+   "start": "2027-02-13T20:30",
+   "end": null,
+   "all_day": false,
+   "venue": "West Theatre",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://www.theatre2.org/events",
+   "sources": [
+    "theatresquared"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "fe13584dcff7",
    "title": "Arkansas vs. Alabama",
    "start": "2027-02-14T14:00",
@@ -2410,6 +2852,26 @@
    "dates": []
   },
   {
+   "id": "e22350b11468",
+   "title": "Alex Prager: Pacific Noise",
+   "start": "2027-02-20",
+   "end": "2027-07-25",
+   "all_day": true,
+   "venue": "Momentary Galleries",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://themomentary.org/calendar/",
+   "sources": [
+    "momentary"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "ongoing",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "a2b94a2f01ae",
    "title": "Starrlight Jazz Club: Noah Preminger Quartet",
    "start": "2027-02-20T19:30",
@@ -2430,6 +2892,26 @@
    "dates": []
   },
   {
+   "id": "9166de1f07c8",
+   "title": "Jonathan Richman",
+   "start": "2027-02-20T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "RØDE House",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Festivals & Markets",
+   "url": "https://themomentary.org/calendar/",
+   "sources": [
+    "momentary"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "d83b1f16f499",
    "title": "SoNA: Fate & Triumph: Beethoven's Fifth",
    "start": "2027-02-21T14:00",
@@ -2442,6 +2924,7 @@
    "category": "Music & Symphony",
    "url": "https://www.sonamusic.org/ticketed-performances/fate-triumph-beethovens-fifth",
    "sources": [
+    "sona",
     "wac"
    ],
    "first_seen": "2026-12-26",
@@ -2870,6 +3353,26 @@
    "dates": []
   },
   {
+   "id": "79f6ecb9a63b",
+   "title": "Arkansas New Play Festival",
+   "start": "2027-03-06",
+   "end": null,
+   "all_day": true,
+   "venue": "Spring Theatre",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Theater & Comedy",
+   "url": "https://www.theatre2.org/events",
+   "sources": [
+    "theatresquared"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "9299c09f27c0",
    "title": "Arkansas vs. Oklahoma",
    "start": "2027-03-06T11:00",
@@ -2903,6 +3406,26 @@
    "url": "https://www.faylib.org/event/18243937",
    "sources": [
     "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "ccdfe2ce3158",
+   "title": "1VERSE",
+   "start": "2027-03-06T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "RØDE House",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Festivals & Markets",
+   "url": "https://themomentary.org/calendar/",
+   "sources": [
+    "momentary"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -3090,6 +3613,26 @@
    "dates": []
   },
   {
+   "id": "64e4901b06a2",
+   "title": "Hurray for the Riff Raff",
+   "start": "2027-03-25T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "RØDE House",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Festivals & Markets",
+   "url": "https://themomentary.org/calendar/",
+   "sources": [
+    "momentary"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "7b110d2d41bf",
    "title": "CreativeMornings/Fayetteville",
    "start": "2027-03-26T07:45",
@@ -3210,6 +3753,26 @@
    "dates": []
   },
   {
+   "id": "d9228bdd99a4",
+   "title": "The 39 Steps",
+   "start": "2027-04-07",
+   "end": null,
+   "all_day": true,
+   "venue": "West Theatre",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Theater & Comedy",
+   "url": "https://www.theatre2.org/events",
+   "sources": [
+    "theatresquared"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "437502e0ca6a",
    "title": "VariYoga Zen with Jen",
    "start": "2027-04-07T10:00",
@@ -3262,6 +3825,7 @@
    "category": "Music & Symphony",
    "url": "https://www.sonamusic.org/ticketed-performances/eternal-city-pines-of-rome",
    "sources": [
+    "sona",
     "wac"
    ],
    "first_seen": "2026-12-26",
@@ -3323,6 +3887,26 @@
    "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32840",
    "sources": [
     "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "172fce769849",
+   "title": "bôa",
+   "start": "2027-04-14T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "RØDE House",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Festivals & Markets",
+   "url": "https://themomentary.org/calendar/",
+   "sources": [
+    "momentary"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -3470,6 +4054,26 @@
    "dates": []
   },
   {
+   "id": "a4e6ee68cec5",
+   "title": "A Year with Frog and Toad",
+   "start": "2027-04-23",
+   "end": "2027-05-02",
+   "all_day": true,
+   "venue": "Spring Theatre",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Theater & Comedy",
+   "url": "https://www.theatre2.org/events",
+   "sources": [
+    "theatresquared"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "multi_day",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "15b7080986c2",
    "title": "CreativeMornings/Fayetteville",
    "start": "2027-04-23T07:45",
@@ -3610,6 +4214,26 @@
    "dates": []
   },
   {
+   "id": "16533a44cbbe",
+   "title": "James Taylor",
+   "start": "2027-04-30",
+   "end": null,
+   "all_day": true,
+   "venue": "Walmart AMP",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "Music & Symphony",
+   "url": "https://walmartamp.com/calendar",
+   "sources": [
+    "amp"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "9ec099f2caa4",
    "title": "Kinky Boots Cocktail Class",
    "start": "2027-04-30T18:00",
@@ -3643,6 +4267,26 @@
    "url": "https://waltonartscenter.org/link/30567fcf2fa944da9585e2b0d0036b7b.aspx?epslanguage=en&performanceId=32848",
    "sources": [
     "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "5becd4b23992",
+   "title": "Flatland Cavalry",
+   "start": "2027-05-01",
+   "end": null,
+   "all_day": true,
+   "venue": "Walmart AMP",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "Music & Symphony",
+   "url": "https://walmartamp.com/calendar",
+   "sources": [
+    "amp"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -3743,6 +4387,26 @@
    "url": "https://waltonartscenter.org/link/150a691a38d749769ece168097ec0b6f.aspx?epslanguage=en&performanceId=33409",
    "sources": [
     "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "18555c59bd9e",
+   "title": "Riley Green",
+   "start": "2027-05-09",
+   "end": null,
+   "all_day": true,
+   "venue": "Walmart AMP",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "Music & Symphony",
+   "url": "https://walmartamp.com/calendar",
+   "sources": [
+    "amp"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -3910,6 +4574,26 @@
    "dates": []
   },
   {
+   "id": "467eb910b5df",
+   "title": "Eureka Day",
+   "start": "2027-06-02",
+   "end": null,
+   "all_day": true,
+   "venue": "West Theatre",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Theater & Comedy",
+   "url": "https://www.theatre2.org/events",
+   "sources": [
+    "theatresquared"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "9fae976b365a",
    "title": "Beetlejuice Cocktail Class",
    "start": "2027-06-04T18:00",
@@ -4043,6 +4727,26 @@
    "url": "https://waltonartscenter.org/link/66c073c614c946fb99ec9a0813d5cab2.aspx?epslanguage=en&performanceId=32892",
    "sources": [
     "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "72dd5bdecaf3",
+   "title": "Matchbox Twenty",
+   "start": "2027-06-21",
+   "end": null,
+   "all_day": true,
+   "venue": "Walmart AMP",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "Music & Symphony",
+   "url": "https://walmartamp.com/calendar",
+   "sources": [
+    "amp"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -4210,6 +4914,86 @@
    "dates": []
   },
   {
+   "id": "a27dc4451b2c",
+   "title": "Third Eye Blind & 311",
+   "start": "2027-07-25T23:15",
+   "end": null,
+   "all_day": false,
+   "venue": "Walmart AMP",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "Music & Symphony",
+   "url": "https://walmartamp.com/calendar",
+   "sources": [
+    "amp"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "1ac90a44ac6f",
+   "title": "Chicago & Styx",
+   "start": "2027-08-05",
+   "end": null,
+   "all_day": true,
+   "venue": "Walmart AMP",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "Music & Symphony",
+   "url": "https://walmartamp.com/calendar",
+   "sources": [
+    "amp"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b8d1fd902724",
+   "title": "The Red Clay Strays",
+   "start": "2027-09-10",
+   "end": null,
+   "all_day": true,
+   "venue": "Walmart AMP",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "Music & Symphony",
+   "url": "https://walmartamp.com/calendar",
+   "sources": [
+    "amp"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "5dc699f39a09",
+   "title": "Leon Bridges",
+   "start": "2027-09-24",
+   "end": null,
+   "all_day": true,
+   "venue": "Walmart AMP",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "Music & Symphony",
+   "url": "https://walmartamp.com/calendar",
+   "sources": [
+    "amp"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "7731a7896a12",
    "title": "Ben Rector",
    "start": "2027-11-13T19:30",
@@ -4232,23 +5016,7 @@
  ],
  "stale": [
   {
-   "name": "Walmart AMP",
-   "last_ok": null
-  },
-  {
-   "name": "BOK Center",
-   "last_ok": null
-  },
-  {
-   "name": "Explore Branson",
-   "last_ok": null
-  },
-  {
    "name": "Crystal Bridges",
-   "last_ok": null
-  },
-  {
-   "name": "Downtown Bentonville",
    "last_ok": null
   },
   {
@@ -4256,19 +5024,7 @@
    "last_ok": null
   },
   {
-   "name": "The Momentary",
-   "last_ok": null
-  },
-  {
-   "name": "SoNA",
-   "last_ok": null
-  },
-  {
    "name": "SoNA special events",
-   "last_ok": null
-  },
-  {
-   "name": "TheatreSquared",
    "last_ok": null
   },
   {

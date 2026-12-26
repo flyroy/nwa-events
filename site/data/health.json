@@ -8,53 +8,53 @@
    "error": null
   },
   "sona": {
-   "status": "failed",
-   "count": 0,
-   "good_count": 0,
-   "last_ok": null,
-   "error": "TypeError: Messages.create() got an unexpected keyword argument 'temperature'"
+   "status": "ok",
+   "count": 2,
+   "good_count": 2,
+   "last_ok": "2026-12-26",
+   "error": null
   },
   "sona-special": {
    "status": "failed",
    "count": 0,
    "good_count": 0,
    "last_ok": null,
-   "error": "TypeError: Messages.create() got an unexpected keyword argument 'temperature'"
+   "error": "no events returned"
   },
   "amp": {
-   "status": "failed",
-   "count": 0,
-   "good_count": 0,
-   "last_ok": null,
-   "error": "TypeError: Messages.create() got an unexpected keyword argument 'temperature'"
+   "status": "ok",
+   "count": 9,
+   "good_count": 9,
+   "last_ok": "2026-12-26",
+   "error": null
   },
   "crystal-bridges": {
    "status": "failed",
    "count": 0,
    "good_count": 0,
    "last_ok": null,
-   "error": "TypeError: Messages.create() got an unexpected keyword argument 'temperature'"
+   "error": "no events returned"
   },
   "momentary": {
-   "status": "failed",
-   "count": 0,
-   "good_count": 0,
-   "last_ok": null,
-   "error": "TypeError: Messages.create() got an unexpected keyword argument 'temperature'"
+   "status": "ok",
+   "count": 13,
+   "good_count": 13,
+   "last_ok": "2026-12-26",
+   "error": null
   },
   "theatresquared": {
-   "status": "failed",
-   "count": 0,
-   "good_count": 0,
-   "last_ok": null,
-   "error": "TypeError: Messages.create() got an unexpected keyword argument 'temperature'"
+   "status": "ok",
+   "count": 10,
+   "good_count": 10,
+   "last_ok": "2026-12-26",
+   "error": null
   },
   "georges": {
    "status": "failed",
    "count": 0,
    "good_count": 0,
    "last_ok": null,
-   "error": "TypeError: Messages.create() got an unexpected keyword argument 'temperature'"
+   "error": "no events returned"
   },
   "faylib": {
    "status": "ok",
@@ -85,11 +85,11 @@
    "error": null
   },
   "downtown-bentonville": {
-   "status": "failed",
-   "count": 0,
-   "good_count": 0,
-   "last_ok": null,
-   "error": "TypeError: Messages.create() got an unexpected keyword argument 'temperature'"
+   "status": "ok",
+   "count": 16,
+   "good_count": 16,
+   "last_ok": "2026-12-26",
+   "error": null
   },
   "eureka-springs": {
    "status": "ok",
@@ -99,11 +99,11 @@
    "error": null
   },
   "branson": {
-   "status": "failed",
-   "count": 0,
-   "good_count": 0,
-   "last_ok": null,
-   "error": "TypeError: Messages.create() got an unexpected keyword argument 'temperature'"
+   "status": "ok",
+   "count": 1,
+   "good_count": 1,
+   "last_ok": "2026-12-26",
+   "error": null
   },
   "branson-featured": {
    "status": "ok",
@@ -113,23 +113,28 @@
    "error": null
   },
   "bok-center": {
-   "status": "failed",
-   "count": 0,
-   "good_count": 0,
-   "last_ok": null,
-   "error": "TypeError: Messages.create() got an unexpected keyword argument 'temperature'"
+   "status": "ok",
+   "count": 6,
+   "good_count": 6,
+   "last_ok": "2026-12-26",
+   "error": null
   },
   "tulsa-pac": {
    "status": "failed",
    "count": 0,
    "good_count": 0,
    "last_ok": null,
-   "error": "TypeError: Messages.create() got an unexpected keyword argument 'temperature'"
+   "error": "no events returned"
   }
  },
- "generated": "2026-12-26T11:11",
- "event_count": 209,
+ "generated": "2026-12-26T11:15",
+ "event_count": 247,
  "dropped": [
+  {
+   "title": "Treaty Oak Revival",
+   "source": "amp",
+   "reason": "church (revival)"
+  },
   {
    "title": "Volunteer Genealogy Assistance with DAR Members",
    "source": "faylib",
