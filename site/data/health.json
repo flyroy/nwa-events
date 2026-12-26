@@ -30,8 +30,8 @@
   },
   "crystal-bridges": {
    "status": "ok",
-   "count": 38,
-   "good_count": 38,
+   "count": 39,
+   "good_count": 39,
    "last_ok": "2026-12-26",
    "error": null
   },
@@ -127,8 +127,8 @@
    "error": "no events returned"
   }
  },
- "generated": "2026-12-26T11:20",
- "event_count": 332,
+ "generated": "2026-12-26T11:27",
+ "event_count": 334,
  "dropped": [
   {
    "title": "Treaty Oak Revival",
@@ -136,7 +136,22 @@
    "reason": "church (revival)"
   },
   {
+   "title": "Drop-in Tour: Big Picture - Art, Architecture, and Nature",
+   "source": "crystal-bridges",
+   "reason": "override"
+  },
+  {
    "title": "Drop-in Tour: Architecture - Crystal Bridges",
+   "source": "crystal-bridges",
+   "reason": "override"
+  },
+  {
+   "title": "Drop-in Tour: Collection Highlights",
+   "source": "crystal-bridges",
+   "reason": "override"
+  },
+  {
+   "title": "Exhibition Tour: Keith Haring in 3D",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -157,21 +172,6 @@
   },
   {
    "title": "Drop-in Tour: Women in the Arts",
-   "source": "crystal-bridges",
-   "reason": "override"
-  },
-  {
-   "title": "Drop-in Tour: Big Picture - Art, Architecture, and Nature",
-   "source": "crystal-bridges",
-   "reason": "override"
-  },
-  {
-   "title": "Drop-in Tour: Collection Highlights",
-   "source": "crystal-bridges",
-   "reason": "override"
-  },
-  {
-   "title": "Exhibition Tour: Keith Haring in 3D",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -1023,17 +1023,17 @@
   {
    "title": "The Gruffalo",
    "source": "wac",
-   "reason": "ai: Children's story show aimed at young children"
+   "reason": "ai: Aimed at young children"
   },
   {
    "title": "Tutti Frutti's The Boy Who Cried Wolf",
    "source": "wac",
-   "reason": "ai: Children's theater aimed at young children"
+   "reason": "ai: Children's show aimed at young audiences"
   },
   {
    "title": "How the Grinch Stole Breakfast",
    "source": "branson",
-   "reason": "ai: Grinch character breakfast appears aimed at children and families (low confidence)"
+   "reason": "ai: Grinch-themed character breakfast; this format is typically aimed at young children and families with kids."
   }
  ]
 }
