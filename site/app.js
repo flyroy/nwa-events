@@ -1,4 +1,4 @@
-import { range, visible, dotDays, ics, isNew, addDays, dow, WEEKDAYS } from "./logic.js";
+import { range, visible, dotDays, ics, isNew, safeUrl, addDays, dow, WEEKDAYS } from "./logic.js";
 
 const CATS = ["Music & Symphony", "Theater & Comedy", "Art & Museums", "Festivals & Markets", "Food & Drink", "Sports", "Outdoors", "Talks & Classes"];
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -69,7 +69,8 @@ function renderCal() {
 function eventHtml(item) {
   const ev = item.ev;
   const where = [ev.venue, ev.town].filter(Boolean).join(" · ") + (ev.miles ? ` · ${ev.miles} mi` : "");
-  const title = ev.url ? `<a href="${esc(ev.url)}" target="_blank" rel="noopener">${esc(ev.title)}</a>` : esc(ev.title);
+  const link = safeUrl(ev.url);
+  const title = link ? `<a href="${esc(link)}" target="_blank" rel="noopener">${esc(ev.title)}</a>` : esc(ev.title);
   const time = ev.kind === "multi_day" ? "All day" : fmtTime(ev.start);
   return `<article class="ev"><div class="t">${esc(time)}</div><div>
     <h3>${title}</h3><p class="m">${esc(where)}</p>
@@ -83,7 +84,8 @@ function renderList() {
   const { days, ongoing } = visible(state.events, { ...filters(), from, to });
   $("ongoing").hidden = ongoing.length === 0;
   $("ongoing-list").innerHTML = ongoing.map(({ ev, closesSoon }) => {
-    const t = ev.url ? `<a href="${esc(ev.url)}" target="_blank" rel="noopener">${esc(ev.title)}</a>` : esc(ev.title);
+    const link = safeUrl(ev.url);
+    const t = link ? `<a href="${esc(link)}" target="_blank" rel="noopener">${esc(ev.title)}</a>` : esc(ev.title);
     const until = ev.end ? ` · through ${fmtDay(ev.end.slice(0, 10))}` : "";
     return `<li>${t}<br><span class="muted">${esc([ev.venue, ev.town].filter(Boolean).join(" · "))}${esc(until)}</span>${closesSoon ? ' <span class="soon">Closes soon</span>' : ""}</li>`;
   }).join("");

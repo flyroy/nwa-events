@@ -115,3 +115,14 @@ def test_classify_batches_large_lists(monkeypatch):
     out = ai.classify([{"title": str(i)} for i in range(100)])
     assert len(out) == 100 and all(o["category"] == "Sports" for o in out)
     assert max(calls) <= 40
+
+
+def test_far_future_year_dropped_and_unverified_end_removed(monkeypatch):
+    reply = json.dumps([
+        {"title": "Concert", "start": "2028-01-14T19:30", "venue": "V"},
+        {"title": "One Night", "start": "2027-01-14T19:30", "end": "2027-03-30", "venue": "V"},
+    ])
+    monkeypatch.setattr(ai, "_complete", lambda s, u: reply)
+    out = READERS["ai"]({"name": "s", "url": "u", "method": "ai"}, lambda url: PAGE, today=date(2027, 1, 1))
+    assert [e.title for e in out] == ["One Night"]
+    assert out[0].end is None

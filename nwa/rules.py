@@ -79,7 +79,7 @@ def apply_rules(raws: list[RawEvent], source_defaults: dict, classify=ai.classif
         try:
             start, all_day = parse_local(raw.start)
             end = parse_local(raw.end)[0] if raw.end else None
-        except (ValueError, OverflowError):
+        except Exception:  # one bad record never stops the run
             drop(raw, "bad date")
             continue
         place = _resolve_town(raw, source_defaults)

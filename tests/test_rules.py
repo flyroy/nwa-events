@@ -169,3 +169,9 @@ def test_library_non_outings_excluded():
     titles = ["American Red Cross Blood Drive", "ServSafe® Food Protection Manager Certification", "CFI Orientation: Audio Studio"]
     kept, _ = run([raw(t, venue="Fayetteville Public Library", town="Fayetteville") for t in titles])
     assert kept == []
+
+
+def test_missing_start_does_not_crash():
+    bad = RawEvent(title="Broken", start=None, source="src")
+    kept, dropped = run([bad, raw("Fine Concert")])
+    assert [e.title for e in kept] == ["Fine Concert"] and dropped[0]["reason"] == "bad date"

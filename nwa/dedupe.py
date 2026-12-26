@@ -22,8 +22,18 @@ def _same_place(a: Event, b: Event) -> bool:
     return norm_text(a.town) == norm_text(b.town)
 
 
+TIME_SLACK_MIN = 30
+
+
+def _times_close(a: Event, b: Event) -> bool:
+    if a.all_day or b.all_day:
+        return True
+    return abs((a.start - b.start).total_seconds()) <= TIME_SLACK_MIN * 60
+
+
 def _is_dup(a: Event, b: Event) -> bool:
     return (a.kind == b.kind
+            and _times_close(a, b)
             and _same_place(a, b)
             and fuzz.token_set_ratio(_title_key(a.title), _title_key(b.title)) >= TITLE_THRESHOLD)
 
@@ -48,7 +58,25 @@ def _combine(group: list[Event], venue_sources: set[str]) -> Event:
     return primary
 
 
+def _covered_by_span(e: Event, spans: list[Event]) -> Event | None:
+    d = e.start.date()
+    for s in spans:
+        if s.start.date() <= d <= (s.end or s.start).date() and _same_place(e, s) \
+                and fuzz.token_set_ratio(_title_key(e.title), _title_key(s.title)) >= TITLE_THRESHOLD:
+            return s
+    return None
+
+
 def merge(events: list[Event], venue_sources: set[str]) -> list[Event]:
+    spans = [e for e in events if e.kind in ("multi_day", "ongoing")]
+    kept = []
+    for e in events:
+        span = _covered_by_span(e, spans) if e.kind == "single" else None
+        if span:
+            span.sources = sorted(set(span.sources) | set(e.sources))
+        else:
+            kept.append(e)
+    events = kept
     by_day: dict[str, list[Event]] = defaultdict(list)
     for e in events:
         by_day[e.start.date().isoformat()].append(e)

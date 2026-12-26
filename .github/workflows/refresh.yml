@@ -59,6 +59,7 @@ jobs:
           git add site/data
           if git diff --cached --quiet; then echo "No changes"; else
             git commit -m "weekly refresh $(TZ=America/Chicago date +%Y-%m-%d)"
+            git pull --rebase origin main
             git push
           fi
 
@@ -80,3 +81,11 @@ jobs:
           path: site
       - id: deploy
         uses: actions/deploy-pages@v4
+
+      - name: Alert if the run failed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Weekly refresh failed $(TZ=America/Chicago date +%Y-%m-%d)" \
+            --body "The weekly refresh did not finish. Run log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

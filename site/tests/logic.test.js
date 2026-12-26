@@ -92,3 +92,16 @@ test("new tag", () => {
   assert.equal(isNew({ first_seen: "2027-01-11" }, "2027-01-11T04:12"), true);
   assert.equal(isNew({ first_seen: "2027-01-04" }, "2027-01-11T04:12"), false);
 });
+
+import { safeUrl } from "../logic.js";
+test("only web links are allowed", () => {
+  assert.equal(safeUrl("https://x.org/a"), "https://x.org/a");
+  assert.equal(safeUrl("javascript:alert(1)"), null);
+  assert.equal(safeUrl(" JavaScript:alert(1)"), null);
+  assert.equal(safeUrl(null), null);
+});
+
+test("ics strips line breaks from urls", () => {
+  const s = ics({ ...base, id: "x", title: "T", start: "2027-03-20T19:30", kind: "single", url: "https://x\r\nATTENDEE:evil" });
+  assert.doesNotMatch(s, /\r\nATTENDEE/);
+});

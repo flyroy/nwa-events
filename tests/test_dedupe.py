@@ -42,3 +42,18 @@ def test_prefers_non_ticketmaster_url_without_venue_source():
     a = ev("Comedy Night", 14, 20, source="tm-rogers", url="https://ticketmaster.com/c")
     b = ev("Comedy Night", 14, 20, source="visit-rogers", url="https://visitrogers.example/c")
     assert merge([a, b], set())[0].url == "https://visitrogers.example/c"
+
+
+def test_matinee_and_evening_not_merged():
+    a = ev("The Nutcracker", 14, 14, source="wac")
+    b = ev("The Nutcracker", 14, 19, source="visit")
+    assert len(merge([a, b], set())) == 2
+
+
+def test_nightly_listing_absorbed_by_multi_day_run():
+    run_ev = Event(id="r", title="Bikes Blues & BBQ", start=datetime(2027, 1, 15, tzinfo=CHI), end=datetime(2027, 1, 17, tzinfo=CHI),
+                   all_day=True, venue=None, town="Fayetteville", ring="nwa", miles=20, category="Festivals & Markets",
+                   url="https://bbbq", sources=["bbbq"], kind="multi_day")
+    night = ev("Bikes, Blues and BBQ", 16, 18, venue=None, source="visit")
+    out = merge([run_ev, night], {"bbbq"})
+    assert len(out) == 1 and sorted(out[0].sources) == ["bbbq", "visit"]

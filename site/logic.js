@@ -97,9 +97,16 @@ export function ics(ev, date) {
   }
   const where = [ev.venue, ev.town].filter(Boolean).join(", ");
   if (where) lines.push(`LOCATION:${icsText(where)}`);
-  if (ev.url) lines.push(`URL:${ev.url}`);
+  const url = safeUrl(ev.url);
+  if (url) lines.push(`URL:${url.replace(/[\r\n]/g, "")}`);
   lines.push("END:VEVENT", "END:VCALENDAR");
   return lines.join("\r\n") + "\r\n";
+}
+
+export function safeUrl(u) {
+  if (typeof u !== "string") return null;
+  const t = u.trim();
+  return /^https?:\/\//i.test(t) ? t : null;
 }
 
 export const isNew = (ev, generated) => !!generated && ev.first_seen === generated.slice(0, 10);

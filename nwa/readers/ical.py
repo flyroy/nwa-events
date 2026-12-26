@@ -27,7 +27,12 @@ def read(source: dict, fetch, today: date) -> list[RawEvent]:
         start, all_day = _iso(comp.decoded("DTSTART"))
         stop = None
         if comp.get("DTEND") is not None:
-            stop, _ = _iso(comp.decoded("DTEND"))
+            end_val = comp.decoded("DTEND")
+            if all_day and not isinstance(end_val, datetime):
+                end_val = end_val - timedelta(days=1)  # iCal all-day DTEND is the day after
+            stop, _ = _iso(end_val)
+            if stop == start:
+                stop = None
         location = str(comp.get("LOCATION") or "") or None
         venue = location.split(",")[0].strip() if location else None
         out.append(

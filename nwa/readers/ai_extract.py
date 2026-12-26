@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 import re
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 
 from bs4 import BeautifulSoup
 
@@ -10,6 +10,8 @@ from .. import ai
 from ..model import RawEvent, parse_local
 
 MAX_CHARS = 60_000
+MAX_AHEAD_DAYS = 400
+NO_YEAR_AHEAD_DAYS = 330  # beyond this, the page must show the year
 MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august",
           "september", "october", "november", "december"]
 
@@ -48,9 +50,19 @@ def read(source: dict, fetch, today: date) -> list[RawEvent]:
             start, all_day = parse_local(str(item["start"]))
         except (ValueError, OverflowError):
             continue
-        if start.date() < today or not date_on_page(text, start):
+        ahead = (start.date() - today).days
+        if ahead < 0 or ahead > MAX_AHEAD_DAYS or not date_on_page(text, start):
+            continue
+        if ahead > NO_YEAR_AHEAD_DAYS and str(start.year) not in text:
             continue
         end = item.get("end")
+        if end:
+            try:
+                end_dt, _ = parse_local(str(end))
+                if end_dt.date() != start.date() and not date_on_page(text, end_dt):
+                    end = None
+            except (ValueError, OverflowError):
+                end = None
         out.append(
             RawEvent(
                 title=str(item["title"]).strip(),

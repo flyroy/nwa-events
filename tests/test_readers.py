@@ -119,3 +119,27 @@ def test_jsonld_keeps_running_event_and_item_lists():
     {"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Christmas Dinner Show","startDate":"2026-11-10","endDate":"2027-01-02"}}]}]}</script>"""
     out = READERS["jsonld"]({"name": "b", "url": "https://x", "method": "jsonld", "town": "Branson"}, lambda u: html, today=date(2026, 12, 26))
     assert [e.title for e in out] == ["Christmas Dinner Show"]
+
+
+def test_ical_all_day_end_is_exclusive():
+    ics_text = """BEGIN:VCALENDAR
+VERSION:2.0
+BEGIN:VEVENT
+UID:f
+SUMMARY:Art Fair
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+END:VEVENT
+BEGIN:VEVENT
+UID:g
+SUMMARY:Craft Weekend
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+END:VEVENT
+END:VCALENDAR
+"""
+    out = READERS["ical"]({"name": "c", "url": "u", "method": "ical", "town": "Rogers"}, lambda u: ics_text, today=date(2027, 1, 1))
+    fair = [e for e in out if e.title == "Art Fair"][0]
+    weekend = [e for e in out if e.title == "Craft Weekend"][0]
+    assert fair.end is None or fair.end == "2027-03-20"
+    assert weekend.end == "2027-03-21"
