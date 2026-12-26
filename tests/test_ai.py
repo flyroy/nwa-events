@@ -1,0 +1,65 @@
+import json
+from datetime import date, datetime
+
+from nwa import ai
+from nwa.model import CHI
+from nwa.readers import READERS
+from nwa.readers.ai_extract import date_on_page
+
+PAGE = """<html><body><nav>Menu</nav><h1>Upcoming</h1>
+<div>SoNA Masterworks III — Thursday, January 14 · 7:30pm — Walton Arts Center</div>
+<script>var x = 'February 2';</script></body></html>"""
+
+
+def test_unverified_date_dropped(monkeypatch):
+    reply = json.dumps([
+        {"title": "SoNA Masterworks III", "start": "2027-01-14T19:30", "venue": "Walton Arts Center", "town": "Fayetteville"},
+        {"title": "Invented Gala", "start": "2027-02-02T18:00", "venue": "Nowhere"},
+    ])
+    monkeypatch.setattr(ai, "_complete", lambda system, user: reply)
+    src = {"name": "sona", "url": "https://sona.example/events", "method": "ai", "town": "Fayetteville"}
+    out = READERS["ai"](src, lambda url: PAGE, today=date(2027, 1, 1))
+    assert [e.title for e in out] == ["SoNA Masterworks III"]
+    assert out[0].source == "sona" and out[0].url == "https://sona.example/events"
+
+
+def test_script_text_not_sent_to_model(monkeypatch):
+    seen = {}
+
+    def fake(system, user):
+        seen["user"] = user
+        return "[]"
+
+    monkeypatch.setattr(ai, "_complete", fake)
+    READERS["ai"]({"name": "s", "url": "u", "method": "ai"}, lambda url: PAGE, today=date(2027, 1, 1))
+    assert "February 2" not in seen["user"] and "Menu" not in seen["user"]
+
+
+def d(y, m, day):
+    return datetime(y, m, day, 19, 30, tzinfo=CHI)
+
+
+def test_date_on_page_forms():
+    assert date_on_page("Doors open Jan. 14 at 7", d(2027, 1, 14))
+    assert date_on_page("Date: 1/14/27", d(2027, 1, 14))
+    assert date_on_page("Sunday, January 14th", d(2027, 1, 14))
+    assert date_on_page("14 January 2027", d(2027, 1, 14))
+    assert date_on_page("2027-01-14", d(2027, 1, 14))
+    assert not date_on_page("January 15 and 1/15", d(2027, 1, 14))
+    assert not date_on_page("Jan 140 seats", d(2027, 1, 14))
+
+
+def test_classify_labels_valid(monkeypatch):
+    monkeypatch.setattr(ai, "_complete", lambda s, u: json.dumps([
+        {"exclude": False, "reason": "", "category": "Music"},
+        {"exclude": True, "reason": "church event", "category": "Bogus"},
+    ]))
+    out = ai.classify([{"title": "a"}, {"title": "b"}])
+    assert out[0]["category"] == "Music & Symphony"
+    assert out[1]["category"] is None and out[1]["exclude"] is True
+
+
+def test_bad_json_returns_empty(monkeypatch):
+    monkeypatch.setattr(ai, "_complete", lambda s, u: "sorry, no")
+    assert ai.extract_events("text", "src", date(2027, 1, 1)) == []
+    assert ai.classify([{"title": "a"}]) == [{"exclude": False, "reason": "", "category": None}]
