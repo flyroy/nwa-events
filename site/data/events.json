@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T10:51",
+ "generated": "2026-12-26T11:11",
  "events": [
   {
    "id": "fdddc20202fa",
@@ -2026,6 +2026,26 @@
    "dates": []
   },
   {
+   "id": "68e134a8a1c0",
+   "title": "STOMP",
+   "start": "2027-01-30T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/172a3947b4ba4347bfa27eea0123b0f7.aspx?epslanguage=en&performanceId=33535",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "7308de177ec6",
    "title": "Tales & Traditions – Ozark Devotional Folk Art",
    "start": "2027-01-31T14:00",
@@ -2177,6 +2197,26 @@
    "miles": 20,
    "category": "Festivals & Markets",
    "url": "https://waltonartscenter.org/link/907c222fc4b94de1aaef9701c5886cb7.aspx?epslanguage=en&performanceId=33262",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "372e5ed30451",
+   "title": "Hadestown",
+   "start": "2027-02-06T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/907c222fc4b94de1aaef9701c5886cb7.aspx?epslanguage=en&performanceId=33263",
    "sources": [
     "wac"
    ],
@@ -2470,6 +2510,26 @@
    "dates": []
   },
   {
+   "id": "30852d00c30c",
+   "title": "The Notebook Cocktail Class",
+   "start": "2027-02-25T17:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://waltonartscenter.org/link/47ca4c37f69a4fea8dcd078552cf3e70.aspx?epslanguage=en&performanceId=33093",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "d43f95250410",
    "title": "The Pod Circle",
    "start": "2027-02-25T18:00",
@@ -2483,6 +2543,26 @@
    "url": "https://www.faylib.org/event/17758701",
    "sources": [
     "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "988f6b1808a7",
+   "title": "The Notebook",
+   "start": "2027-02-25T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32855",
+   "sources": [
+    "wac"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -2550,6 +2630,26 @@
    "dates": []
   },
   {
+   "id": "4d9f285fa737",
+   "title": "The Notebook",
+   "start": "2027-02-26T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32856",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "499430cca5df",
    "title": "Arkansas vs. Florida",
    "start": "2027-02-27T14:00",
@@ -2590,6 +2690,46 @@
    "dates": []
   },
   {
+   "id": "64dbbeba0109",
+   "title": "The Notebook Cocktail Class",
+   "start": "2027-02-27T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://waltonartscenter.org/link/47ca4c37f69a4fea8dcd078552cf3e70.aspx?epslanguage=en&performanceId=33095",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "eb9066e53cc2",
+   "title": "The Notebook",
+   "start": "2027-02-27T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32858",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "3bff00ac6139",
    "title": "Arkansas vs. Tennessee",
    "start": "2027-02-28T14:00",
@@ -2621,6 +2761,26 @@
    "miles": 20,
    "category": "Festivals & Markets",
    "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32859",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "1bdc1a1a7f2a",
+   "title": "The Notebook",
+   "start": "2027-02-28T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32860",
    "sources": [
     "wac"
    ],
@@ -3190,6 +3350,26 @@
    "dates": []
   },
   {
+   "id": "b2974e86ba4b",
+   "title": "The Sound of Music",
+   "start": "2027-04-15T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32842",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "6fc58ffdf7a4",
    "title": "The Sound of Music",
    "start": "2027-04-16T19:30",
@@ -3221,6 +3401,26 @@
    "miles": 20,
    "category": "Festivals & Markets",
    "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32844",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "7a9d2650abfa",
+   "title": "The Sound of Music",
+   "start": "2027-04-17T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32845",
    "sources": [
     "wac"
    ],
@@ -3430,6 +3630,26 @@
    "dates": []
   },
   {
+   "id": "a5d3ebd93527",
+   "title": "Kinky Boots",
+   "start": "2027-04-30T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/30567fcf2fa944da9585e2b0d0036b7b.aspx?epslanguage=en&performanceId=32848",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "be1ecedf3348",
    "title": "Kinky Boots",
    "start": "2027-05-01T14:00",
@@ -3441,6 +3661,46 @@
    "miles": 20,
    "category": "Festivals & Markets",
    "url": "https://waltonartscenter.org/link/30567fcf2fa944da9585e2b0d0036b7b.aspx?epslanguage=en&performanceId=32849",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "6c7eb44a5439",
+   "title": "Kinky Boots Cocktail Class",
+   "start": "2027-05-01T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://waltonartscenter.org/link/6ab4524a78934984b56ef46a30728370.aspx?epslanguage=en&performanceId=33097",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "be1ecedf3348",
+   "title": "Kinky Boots",
+   "start": "2027-05-01T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/30567fcf2fa944da9585e2b0d0036b7b.aspx?epslanguage=en&performanceId=32850",
    "sources": [
     "wac"
    ],
@@ -3550,6 +3810,26 @@
    "dates": []
   },
   {
+   "id": "db954e85a431",
+   "title": "Operation Mincemeat: A New Musical",
+   "start": "2027-05-27T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Theater & Comedy",
+   "url": "https://waltonartscenter.org/link/8752e23ba4ed4023970fe835e602b636.aspx?epslanguage=en&performanceId=32882",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "5bf2339b88d0",
    "title": "Operation Mincemeat: A New Musical",
    "start": "2027-05-28T19:30",
@@ -3581,6 +3861,26 @@
    "miles": 20,
    "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/8752e23ba4ed4023970fe835e602b636.aspx?epslanguage=en&performanceId=32884",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "13ac499243af",
+   "title": "Operation Mincemeat: A New Musical",
+   "start": "2027-05-29T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Theater & Comedy",
+   "url": "https://waltonartscenter.org/link/8752e23ba4ed4023970fe835e602b636.aspx?epslanguage=en&performanceId=32885",
    "sources": [
     "wac"
    ],
@@ -3630,6 +3930,26 @@
    "dates": []
   },
   {
+   "id": "cefd414b5e8b",
+   "title": "Beetlejuice",
+   "start": "2027-06-04T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/66c073c614c946fb99ec9a0813d5cab2.aspx?epslanguage=en&performanceId=32888",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "1b66d6a57b7d",
    "title": "Beetlejuice",
    "start": "2027-06-05T14:00",
@@ -3650,6 +3970,46 @@
    "dates": []
   },
   {
+   "id": "5fc057b7aa4b",
+   "title": "Beetlejuice Cocktail Class",
+   "start": "2027-06-05T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://waltonartscenter.org/link/7d5292036c6443bfbc98b3337e5c2d78.aspx?epslanguage=en&performanceId=33100",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "1b66d6a57b7d",
+   "title": "Beetlejuice",
+   "start": "2027-06-05T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/66c073c614c946fb99ec9a0813d5cab2.aspx?epslanguage=en&performanceId=32890",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "0aecfb4b3ea7",
    "title": "Beetlejuice",
    "start": "2027-06-06T14:00",
@@ -3661,6 +4021,26 @@
    "miles": 20,
    "category": "Festivals & Markets",
    "url": "https://waltonartscenter.org/link/66c073c614c946fb99ec9a0813d5cab2.aspx?epslanguage=en&performanceId=32891",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "0aecfb4b3ea7",
+   "title": "Beetlejuice",
+   "start": "2027-06-06T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/66c073c614c946fb99ec9a0813d5cab2.aspx?epslanguage=en&performanceId=32892",
    "sources": [
     "wac"
    ],
@@ -3730,6 +4110,26 @@
    "dates": []
   },
   {
+   "id": "299c37cc25ce",
+   "title": "Just In Time",
+   "start": "2027-07-08T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32932",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "67899897da7e",
    "title": "Just In Time",
    "start": "2027-07-09T19:30",
@@ -3761,6 +4161,26 @@
    "miles": 20,
    "category": "Festivals & Markets",
    "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32934",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "6836e053fbc6",
+   "title": "Just In Time",
+   "start": "2027-07-10T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32935",
    "sources": [
     "wac"
    ],
@@ -3810,5 +4230,50 @@
    "dates": []
   }
  ],
- "stale": []
+ "stale": [
+  {
+   "name": "Walmart AMP",
+   "last_ok": null
+  },
+  {
+   "name": "BOK Center",
+   "last_ok": null
+  },
+  {
+   "name": "Explore Branson",
+   "last_ok": null
+  },
+  {
+   "name": "Crystal Bridges",
+   "last_ok": null
+  },
+  {
+   "name": "Downtown Bentonville",
+   "last_ok": null
+  },
+  {
+   "name": "George's Majestic Lounge",
+   "last_ok": null
+  },
+  {
+   "name": "The Momentary",
+   "last_ok": null
+  },
+  {
+   "name": "SoNA",
+   "last_ok": null
+  },
+  {
+   "name": "SoNA special events",
+   "last_ok": null
+  },
+  {
+   "name": "TheatreSquared",
+   "last_ok": null
+  },
+  {
+   "name": "Tulsa PAC",
+   "last_ok": null
+  }
+ ]
 }

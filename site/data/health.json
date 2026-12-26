@@ -7,6 +7,55 @@
    "last_ok": "2026-12-26",
    "error": null
   },
+  "sona": {
+   "status": "failed",
+   "count": 0,
+   "good_count": 0,
+   "last_ok": null,
+   "error": "TypeError: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  "sona-special": {
+   "status": "failed",
+   "count": 0,
+   "good_count": 0,
+   "last_ok": null,
+   "error": "TypeError: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  "amp": {
+   "status": "failed",
+   "count": 0,
+   "good_count": 0,
+   "last_ok": null,
+   "error": "TypeError: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  "crystal-bridges": {
+   "status": "failed",
+   "count": 0,
+   "good_count": 0,
+   "last_ok": null,
+   "error": "TypeError: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  "momentary": {
+   "status": "failed",
+   "count": 0,
+   "good_count": 0,
+   "last_ok": null,
+   "error": "TypeError: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  "theatresquared": {
+   "status": "failed",
+   "count": 0,
+   "good_count": 0,
+   "last_ok": null,
+   "error": "TypeError: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  "georges": {
+   "status": "failed",
+   "count": 0,
+   "good_count": 0,
+   "last_ok": null,
+   "error": "TypeError: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
   "faylib": {
    "status": "ok",
    "count": 246,
@@ -35,6 +84,13 @@
    "last_ok": "2026-12-26",
    "error": null
   },
+  "downtown-bentonville": {
+   "status": "failed",
+   "count": 0,
+   "good_count": 0,
+   "last_ok": null,
+   "error": "TypeError: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
   "eureka-springs": {
    "status": "ok",
    "count": 30,
@@ -42,16 +98,37 @@
    "last_ok": "2026-12-26",
    "error": null
   },
+  "branson": {
+   "status": "failed",
+   "count": 0,
+   "good_count": 0,
+   "last_ok": null,
+   "error": "TypeError: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
   "branson-featured": {
    "status": "ok",
    "count": 10,
    "good_count": 10,
    "last_ok": "2026-12-26",
    "error": null
+  },
+  "bok-center": {
+   "status": "failed",
+   "count": 0,
+   "good_count": 0,
+   "last_ok": null,
+   "error": "TypeError: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  "tulsa-pac": {
+   "status": "failed",
+   "count": 0,
+   "good_count": 0,
+   "last_ok": null,
+   "error": "TypeError: Messages.create() got an unexpected keyword argument 'temperature'"
   }
  },
- "generated": "2026-12-26T10:51",
- "event_count": 188,
+ "generated": "2026-12-26T11:11",
+ "event_count": 209,
  "dropped": [
   {
    "title": "Volunteer Genealogy Assistance with DAR Members",
