@@ -29,11 +29,11 @@
    "error": null
   },
   "crystal-bridges": {
-   "status": "failed",
-   "count": 0,
-   "good_count": 0,
-   "last_ok": null,
-   "error": "no events returned"
+   "status": "ok",
+   "count": 38,
+   "good_count": 38,
+   "last_ok": "2026-12-26",
+   "error": null
   },
   "momentary": {
    "status": "ok",
@@ -50,11 +50,11 @@
    "error": null
   },
   "georges": {
-   "status": "failed",
-   "count": 0,
-   "good_count": 0,
-   "last_ok": null,
-   "error": "no events returned"
+   "status": "ok",
+   "count": 64,
+   "good_count": 64,
+   "last_ok": "2026-12-26",
+   "error": null
   },
   "faylib": {
    "status": "ok",
@@ -127,13 +127,58 @@
    "error": "no events returned"
   }
  },
- "generated": "2026-12-26T11:15",
- "event_count": 247,
+ "generated": "2026-12-26T11:20",
+ "event_count": 332,
  "dropped": [
   {
    "title": "Treaty Oak Revival",
    "source": "amp",
    "reason": "church (revival)"
+  },
+  {
+   "title": "Drop-in Tour: Architecture - Crystal Bridges",
+   "source": "crystal-bridges",
+   "reason": "override"
+  },
+  {
+   "title": "Drop-in Tour: Big Picture - Art, Architecture, and Nature",
+   "source": "crystal-bridges",
+   "reason": "override"
+  },
+  {
+   "title": "Drop-in Tour: Collection Highlights",
+   "source": "crystal-bridges",
+   "reason": "override"
+  },
+  {
+   "title": "Exhibition Tour: Keith Haring in 3D",
+   "source": "crystal-bridges",
+   "reason": "override"
+  },
+  {
+   "title": "Drop-in Tour: Women in the Arts",
+   "source": "crystal-bridges",
+   "reason": "override"
+  },
+  {
+   "title": "Drop-in Tour: Big Picture - Art, Architecture, and Nature",
+   "source": "crystal-bridges",
+   "reason": "override"
+  },
+  {
+   "title": "Drop-in Tour: Collection Highlights",
+   "source": "crystal-bridges",
+   "reason": "override"
+  },
+  {
+   "title": "Exhibition Tour: Keith Haring in 3D",
+   "source": "crystal-bridges",
+   "reason": "override"
+  },
+  {
+   "title": "Drop-in Tour: Women in the Arts",
+   "source": "crystal-bridges",
+   "reason": "override"
   },
   {
    "title": "Volunteer Genealogy Assistance with DAR Members",
@@ -969,6 +1014,26 @@
    "title": "Trivia Night at the Gravel Bar at Wanderoo Lodge",
    "source": "eureka-springs",
    "reason": "trivia"
+  },
+  {
+   "title": "Dr. Seuss’s The Cat in the Hat – Live on Stage!",
+   "source": "wac",
+   "reason": "ai: Aimed at young children"
+  },
+  {
+   "title": "The Gruffalo",
+   "source": "wac",
+   "reason": "ai: Children's story show aimed at young children"
+  },
+  {
+   "title": "Tutti Frutti's The Boy Who Cried Wolf",
+   "source": "wac",
+   "reason": "ai: Children's theater aimed at young children"
+  },
+  {
+   "title": "How the Grinch Stole Breakfast",
+   "source": "branson",
+   "reason": "ai: Grinch character breakfast appears aimed at children and families (low confidence)"
   }
  ]
 }

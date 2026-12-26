@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T11:15",
+ "generated": "2026-12-26T11:20",
  "events": [
   {
    "id": "fdddc20202fa",
@@ -74,6 +74,7 @@
    "category": "Art & Museums",
    "url": "https://www.visitbentonville.com/event/grandma-moses%3a-a-good-day%e2%80%99s-work/10624/",
    "sources": [
+    "crystal-bridges",
     "visit-bentonville"
    ],
    "first_seen": "2026-12-26",
@@ -91,7 +92,7 @@
    "town": "Branson",
    "ring": "far",
    "miles": 85,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://www.explorebranson.com/event/bransons-christmas-wonderland/5385/",
    "sources": [
     "branson-featured"
@@ -111,7 +112,7 @@
    "town": "Branson",
    "ring": "far",
    "miles": 85,
-   "category": "Festivals & Markets",
+   "category": "Outdoors",
    "url": "https://www.explorebranson.com/event/let-there-be-lights!-animals-sights-%26-christmas-lights/5585/",
    "sources": [
     "branson-featured"
@@ -131,7 +132,7 @@
    "town": "Branson",
    "ring": "far",
    "miles": 85,
-   "category": "Festivals & Markets",
+   "category": "Outdoors",
    "url": "https://www.explorebranson.com/event/lights-of-joy-christmas-drive-thru/6024/",
    "sources": [
     "branson-featured"
@@ -282,26 +283,6 @@
    "dates": []
   },
   {
-   "id": "802c04bda46a",
-   "title": "How the Grinch Stole Breakfast",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "all_day": true,
-   "venue": "Big Cedar Grandview Conference Center",
-   "town": "Branson",
-   "ring": "far",
-   "miles": 85,
-   "category": "Festivals & Markets",
-   "url": "https://www.explorebranson.com/events-branson/",
-   "sources": [
-    "branson"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "multi_day",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "fffbc30818ca",
    "title": "Tulsa Oilers Hockey vs. Allen Americans",
    "start": "2026-12-26",
@@ -315,6 +296,126 @@
    "url": "https://www.bokcenter.com/events",
    "sources": [
     "bok-center"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "eec78f2ef49b",
+   "title": "Frank Lloyd Wright Tours - Guided",
+   "start": "2026-12-26T10:30",
+   "end": "2026-12-26T14:30",
+   "all_day": false,
+   "venue": "Frank Lloyd Wright House",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "2db27b6828da",
+   "title": "Grandma Moses: A Good Day's Work",
+   "start": "2026-12-26T11:00",
+   "end": "2026-12-26T18:00",
+   "all_day": false,
+   "venue": "Temporary Exhibition Gallery",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "a22e866b4442",
+   "title": "Keith Haring in 3D",
+   "start": "2026-12-26T11:00",
+   "end": "2026-12-26T16:00",
+   "all_day": false,
+   "venue": "Johnny Mike Walker Gallery",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9dd854f918d1",
+   "title": "Winter Break Wonders",
+   "start": "2026-12-26T11:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Museum Wide",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "a4b056de76da",
+   "title": "Special Exhibition Tour: Grandma Moses: A Good Day's Work",
+   "start": "2026-12-26T13:00",
+   "end": null,
+   "all_day": false,
+   "venue": "South Exhibition Gallery",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "ceda060bd9e3",
+   "title": "Winter Lights & Market",
+   "start": "2026-12-26T17:00",
+   "end": "2026-12-26T21:00",
+   "all_day": false,
+   "venue": "Ozark Discovery Canopy",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Festivals & Markets",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -402,6 +503,26 @@
    "dates": []
   },
   {
+   "id": "03d0a647d4ff",
+   "title": "Punks Feed People with Count Your Cards, Brutally Frank",
+   "start": "2026-12-26T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "80ac96acf535",
    "title": "Sound Bath Experience: The Sacred Pause",
    "start": "2026-12-27T10:30",
@@ -411,10 +532,30 @@
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Festivals & Markets",
+   "category": "Talks & Classes",
    "url": "https://themomentary.org/calendar/",
    "sources": [
     "momentary"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "60e3c9cf6ea1",
+   "title": "Lost & Found matinee show!",
+   "start": "2026-12-27T16:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -451,10 +592,50 @@
    "town": "Tulsa",
    "ring": "far",
    "miles": 115,
-   "category": "Festivals & Markets",
+   "category": "Sports",
    "url": "https://www.bokcenter.com/events",
    "sources": [
     "bok-center"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "01b193272eeb",
+   "title": "Many Ways of Seeing: The Alfred Stieglitz Collection",
+   "start": "2026-12-28T11:00",
+   "end": null,
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "c0462092ec6a",
+   "title": "Nature Adorned: The Artistry of Tiffany & Co. and the American Imagination",
+   "start": "2026-12-28T11:00",
+   "end": null,
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Outdoors",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -562,6 +743,26 @@
    "dates": []
   },
   {
+   "id": "318dd99bc1cf",
+   "title": "Two Night Pass for Arkansauce",
+   "start": "2026-12-30T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "2d8904a476a4",
    "title": "Intrigue Theater – PERPLEXED: As Seen at Hollywood’s Members-Only Magic Castle",
    "start": "2026-12-30T20:00",
@@ -575,6 +776,66 @@
    "url": "https://www.visiteurekasprings.com/event/intrigue-theater-perplexed-as-seen-at-hollywoods-members-only-magic-castle/2026-12-30/",
    "sources": [
     "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "44600d9e5964",
+   "title": "Arkansauce Night One with Front Porch",
+   "start": "2026-12-30T20:30",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9503e8bf7b39",
+   "title": "Noon Year's Eve",
+   "start": "2026-12-31T10:00",
+   "end": null,
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "a4252110bef8",
+   "title": "Frank Lloyd Wright Tours - Self-Guided",
+   "start": "2026-12-31T11:00",
+   "end": null,
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -635,6 +896,26 @@
    "url": "https://www.visiteurekasprings.com/event/intrigue-theater-portal-transcending-magic-in-a-one-of-a-kind-venue/2026-12-31/",
    "sources": [
     "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "5255d69aa8da",
+   "title": "Special Full House NYE Happy Hour Concert",
+   "start": "2026-12-31T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -715,6 +996,26 @@
    "url": "https://www.visiteurekasprings.com/event/new-years-at-the-crescent-hotel/",
    "sources": [
     "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "6820e48a6fa6",
+   "title": "Arkansauce NYE Night two with Shakedown Strings",
+   "start": "2026-12-31T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -851,10 +1152,50 @@
    "town": "Eureka Springs",
    "ring": "far",
    "miles": 45,
-   "category": "Festivals & Markets",
+   "category": "Music & Symphony",
    "url": "https://www.visiteurekasprings.com/event/new-years-eve-at-chelseas/",
    "sources": [
     "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "99fa9ac42f8d",
+   "title": "Frank Lloyd Wright Tours - Guided",
+   "start": "2027-01-01T10:30",
+   "end": null,
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "3ca1cf174d57",
+   "title": "Frank Lloyd Wright Tours - Self-Guided",
+   "start": "2027-01-01T11:15",
+   "end": null,
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -931,6 +1272,66 @@
    ]
   },
   {
+   "id": "050707f882e2",
+   "title": "Frank Lloyd Wright Tours - Guided",
+   "start": "2027-01-02T10:30",
+   "end": null,
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "1f3ac4700d09",
+   "title": "Keith Haring in 3D",
+   "start": "2027-01-02T11:00",
+   "end": null,
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "cc576980da70",
+   "title": "Winter Break Wonders",
+   "start": "2027-01-02T11:00",
+   "end": null,
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "2d198ad4cc06",
    "title": "Arkansas vs. Missouri",
    "start": "2027-01-02T15:00",
@@ -944,6 +1345,46 @@
    "url": "https://arkansasrazorbacks.com/sports/m-baskbl/schedule/season/2026-27",
    "sources": [
     "razorbacks-mbb"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9ce7859ada31",
+   "title": "Winter Lights & Market",
+   "start": "2027-01-02T17:00",
+   "end": null,
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Festivals & Markets",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "3a151d0657d9",
+   "title": "New Year Still EMO with Ginger Giant + T0ade",
+   "start": "2027-01-02T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -984,6 +1425,46 @@
    "url": "https://www.visiteurekasprings.com/event/open-mic-night-at-gotahold-brewing/",
    "sources": [
     "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "a58cf3fb27be",
+   "title": "Many Ways of Seeing: The Alfred Stieglitz Collection",
+   "start": "2027-01-04T11:00",
+   "end": null,
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "527c3b2b880f",
+   "title": "Nature Adorned: The Artistry of Tiffany & Co. and the American Imagination",
+   "start": "2027-01-04T11:00",
+   "end": null,
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Outdoors",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -1141,6 +1622,26 @@
    "dates": []
   },
   {
+   "id": "3772f6817548",
+   "title": "Frank Lloyd Wright Tours - Self-Guided",
+   "start": "2027-01-07T11:00",
+   "end": null,
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "79958e2765fe",
    "title": "Pickin' on the Square",
    "start": "2027-01-07T18:00",
@@ -1150,7 +1651,7 @@
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Festivals & Markets",
+   "category": "Music & Symphony",
    "url": "https://downtownbentonville.org/events/calendar",
    "sources": [
     "downtown-bentonville"
@@ -1222,6 +1723,66 @@
    "url": "https://www.faylib.org/event/18109509",
    "sources": [
     "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "ecc6971fbe41",
+   "title": "Frank Lloyd Wright Tours - Self-Guided",
+   "start": "2027-01-08T11:15",
+   "end": null,
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "703305f60512",
+   "title": "Ozark Blues Society Bound for Beale Happy Hour with Gravel Road Serenade",
+   "start": "2027-01-08T17:30",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "0caa7674fc1d",
+   "title": "Super Future",
+   "start": "2027-01-08T21:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -1334,6 +1895,26 @@
    "dates": []
   },
   {
+   "id": "071b1c094dfb",
+   "title": "Vore with Haserot, Hoss, Subserviency",
+   "start": "2027-01-09T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "25d58faa4230",
    "title": "Haunted by  History",
    "start": "2027-01-09T20:00",
@@ -1403,10 +1984,30 @@
    "town": "Eureka Springs",
    "ring": "far",
    "miles": 45,
-   "category": "Festivals & Markets",
+   "category": "Talks & Classes",
    "url": "https://www.visiteurekasprings.com/event/sip-slow-stitch-2/",
    "sources": [
     "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "54cdd8205f82",
+   "title": "Rachel Fields and The Blues Therapy Group",
+   "start": "2027-01-10T16:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -1507,6 +2108,26 @@
    "url": "https://www.faylib.org/event/18065336",
    "sources": [
     "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "ea7bbdf497ce",
+   "title": "First Day Back with My Point Of You, Dover",
+   "start": "2027-01-12T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -1663,7 +2284,7 @@
    "town": "Eureka Springs",
    "ring": "far",
    "miles": 45,
-   "category": "Festivals & Markets",
+   "category": "Talks & Classes",
    "url": "https://www.visiteurekasprings.com/event/paint-pints-3/",
    "sources": [
     "eureka-springs"
@@ -1683,7 +2304,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Talks & Classes",
    "url": "https://waltonartscenter.org/link/bf615351ba4342d8a0d48b7631650687.aspx?epslanguage=en&performanceId=33768",
    "sources": [
     "wac"
@@ -1714,6 +2335,26 @@
    "dates": []
   },
   {
+   "id": "ff271e084330",
+   "title": "Beloved Community Festival",
+   "start": "2027-01-15T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Festivals & Markets",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "73d36fe44d18",
    "title": "Riedel Wine Tasting",
    "start": "2027-01-15T18:00",
@@ -1734,6 +2375,26 @@
    "dates": []
   },
   {
+   "id": "85270da58640",
+   "title": "Happy hour concert with Nace Brothers",
+   "start": "2027-01-15T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "055100ed20a9",
    "title": "Starrlight Jazz Club: Huntertones",
    "start": "2027-01-15T19:30",
@@ -1747,6 +2408,26 @@
    "url": "https://waltonartscenter.org/link/db0c6eff7a704884a76147be50dadccc.aspx?epslanguage=en&performanceId=33344",
    "sources": [
     "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "3ef16b2acd9c",
+   "title": "Turnpike Tributedours",
+   "start": "2027-01-15T21:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -1834,6 +2515,26 @@
    "dates": []
   },
   {
+   "id": "b442f762ffd4",
+   "title": "2nd Annual Stephanie Hager Memorial Scholarship Concert with Gone Country",
+   "start": "2027-01-16T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "a73a8a894a0d",
    "title": "Arkansas vs. LSU",
    "start": "2027-01-17T13:00",
@@ -1847,6 +2548,26 @@
    "url": "https://arkansasrazorbacks.com/sports/w-baskbl/schedule/season/2026-27",
    "sources": [
     "razorbacks-wbb"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "d64416a88aa4",
+   "title": "Happy Hour Concert with Last Minute",
+   "start": "2027-01-17T17:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -1943,7 +2664,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/4a2fc9f2c8584a63af331dea1a40e954.aspx?epslanguage=en&performanceId=33726",
    "sources": [
     "wac"
@@ -1963,10 +2684,30 @@
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Festivals & Markets",
+   "category": "Music & Symphony",
    "url": "https://themomentary.org/calendar/",
    "sources": [
     "momentary"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "08f47af2fcec",
+   "title": "Tiny Towns with Modeling & Frailstate",
+   "start": "2027-01-21T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -1987,6 +2728,46 @@
    "url": "https://www.faylib.org/event/17682517",
    "sources": [
     "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "5f9042b79430",
+   "title": "Happy Hour Concert with TimeKeepers",
+   "start": "2027-01-22T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "4b5c18de3ad5",
+   "title": "Mountain Goats Solo",
+   "start": "2027-01-22T21:30",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -2047,6 +2828,26 @@
    "url": "https://www.faylib.org/event/18105345",
    "sources": [
     "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "888851be8e4c",
+   "title": "The Phlegms with Frawg, Grocery Bag & Diet Riot",
+   "start": "2027-01-23T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -2208,6 +3009,26 @@
    "dates": []
   },
   {
+   "id": "3d77ab93d1da",
+   "title": "Gardening in a Changing Climate: Water & Wildlife",
+   "start": "2027-01-28T13:30",
+   "end": null,
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Talks & Classes",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "1ba05f4ea169",
    "title": "The Pod Circle",
    "start": "2027-01-28T18:00",
@@ -2248,6 +3069,26 @@
    "dates": []
   },
   {
+   "id": "281e9cb7f7b3",
+   "title": "Malibu Moon with Mingo Drive",
+   "start": "2027-01-28T20:30",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "7ef16c901b05",
    "title": "Entrepreneurial Law Project",
    "start": "2027-01-29T12:00",
@@ -2281,6 +3122,26 @@
    "url": "https://www.faylib.org/event/18109510",
    "sources": [
     "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "4fd840d286e9",
+   "title": "The Cate Brothers Last Dance with After Party hosts Dawn Cate Band",
+   "start": "2027-01-29T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -2357,10 +3218,30 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/172a3947b4ba4347bfa27eea0123b0f7.aspx?epslanguage=en&performanceId=33534",
    "sources": [
     "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "f4b6e016d69f",
+   "title": "George's 100th Bday Happy Hour with Ultra Suede",
+   "start": "2027-01-30T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -2397,10 +3278,30 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/172a3947b4ba4347bfa27eea0123b0f7.aspx?epslanguage=en&performanceId=33535",
    "sources": [
     "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "ad35a91b061a",
+   "title": "George's 100th Bday with Khaki Onion",
+   "start": "2027-01-30T21:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -2437,7 +3338,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/172a3947b4ba4347bfa27eea0123b0f7.aspx?epslanguage=en&performanceId=33536",
    "sources": [
     "wac"
@@ -2508,6 +3409,26 @@
    "dates": []
   },
   {
+   "id": "d81e3763e6f3",
+   "title": "Jack Blocker with Keyland",
+   "start": "2027-02-03T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "2805f61383a9",
    "title": "CFI Learning Lab: 3D Printing (Ages 13+)",
    "start": "2027-02-04T10:00",
@@ -2548,6 +3469,26 @@
    "dates": []
   },
   {
+   "id": "5421b1ac4c81",
+   "title": "Gary Hutchison's Bday Bash & Tribute to Steve Gaines",
+   "start": "2027-02-05T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "918084531bd9",
    "title": "Hadestown",
    "start": "2027-02-05T19:30",
@@ -2557,10 +3498,30 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/907c222fc4b94de1aaef9701c5886cb7.aspx?epslanguage=en&performanceId=33261",
    "sources": [
     "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "a44ac6dda5ea",
+   "title": "Green Love Music Presents: Bob Marley Birthday Tribute",
+   "start": "2027-02-05T21:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -2577,7 +3538,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/907c222fc4b94de1aaef9701c5886cb7.aspx?epslanguage=en&performanceId=33262",
    "sources": [
     "wac"
@@ -2597,10 +3558,30 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/907c222fc4b94de1aaef9701c5886cb7.aspx?epslanguage=en&performanceId=33263",
    "sources": [
     "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "8a7a8c944a3c",
+   "title": "Buster Clifton Davis & Jack Lindsey Band with Noah Gattis",
+   "start": "2027-02-06T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -2617,7 +3598,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/907c222fc4b94de1aaef9701c5886cb7.aspx?epslanguage=en&performanceId=33264",
    "sources": [
     "wac"
@@ -2692,6 +3673,26 @@
    "dates": []
   },
   {
+   "id": "e7e4f5f6ad57",
+   "title": "Animal Arcade with Hound Hide",
+   "start": "2027-02-11T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "20b69fcf554f",
    "title": "Entrepreneurial Law Project",
    "start": "2027-02-12T12:00",
@@ -2705,6 +3706,46 @@
    "url": "https://www.faylib.org/event/18111337",
    "sources": [
     "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "cd17e179f4ac",
+   "title": "Happy Hour Concert with Leah & the Mojo Dr's & Soul Merchant",
+   "start": "2027-02-12T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "ff7f8af5d7a5",
+   "title": "Tanner Usrey with Covington Creek",
+   "start": "2027-02-12T21:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -2745,6 +3786,26 @@
    "url": "https://www.theatre2.org/events",
    "sources": [
     "theatresquared"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9762d688221a",
+   "title": "Boogie Wonderland a Tribute to Earth Wind & Fire with The Bakbeatz",
+   "start": "2027-02-13T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -2852,6 +3913,86 @@
    "dates": []
   },
   {
+   "id": "5c6f50a38321",
+   "title": "The Outlier World Tour",
+   "start": "2027-02-17T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Fayetteville Town Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b9819f54b5d9",
+   "title": "Good GRRRL Fest with Avery Lee, Summer Meeting Autumn",
+   "start": "2027-02-18T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "ef2cf8bcf3c5",
+   "title": "Happy Hour Concert with Full House",
+   "start": "2027-02-19T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "3f6732a0e7d8",
+   "title": "Golden Dragon Buffet Tour with Willi Carlisle",
+   "start": "2027-02-19T21:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "e22350b11468",
    "title": "Alex Prager: Pacific Noise",
    "start": "2027-02-20",
@@ -2901,7 +4042,7 @@
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Festivals & Markets",
+   "category": "Music & Symphony",
    "url": "https://themomentary.org/calendar/",
    "sources": [
     "momentary"
@@ -2962,10 +4103,30 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32853",
    "sources": [
     "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "8e3171948ebb",
+   "title": "Bill Callahan",
+   "start": "2027-02-24T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -2982,7 +4143,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32854",
    "sources": [
     "wac"
@@ -3042,10 +4203,30 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32855",
    "sources": [
     "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "cf3ce03a79ff",
+   "title": "The Drunk Enough to Tour Tour with Cole Phillips with Jack Lindsey Band",
+   "start": "2027-02-25T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -3113,6 +4294,26 @@
    "dates": []
   },
   {
+   "id": "bcc43f7162df",
+   "title": "Happy Hour Concert with Pretty Big Deal",
+   "start": "2027-02-26T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "4d9f285fa737",
    "title": "The Notebook",
    "start": "2027-02-26T19:30",
@@ -3122,10 +4323,30 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32856",
    "sources": [
     "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "d2fa380dbd2f",
+   "title": "The Droptines with Noah Gattis",
+   "start": "2027-02-26T21:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -3162,7 +4383,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32857",
    "sources": [
     "wac"
@@ -3202,10 +4423,30 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32858",
    "sources": [
     "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "08018a882e27",
+   "title": "Sawyer Hill",
+   "start": "2027-02-27T20:30",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -3242,10 +4483,30 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32859",
    "sources": [
     "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b23d495e7454",
+   "title": "Rachel Fields and The Blues Therapy Group",
+   "start": "2027-02-28T16:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -3262,7 +4523,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32860",
    "sources": [
     "wac"
@@ -3313,6 +4574,26 @@
    "dates": []
   },
   {
+   "id": "ef6059c5a5bb",
+   "title": "Kassi Ashton",
+   "start": "2027-03-04T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "4d7569280352",
    "title": "Entrepreneurial Law Project",
    "start": "2027-03-05T12:00",
@@ -3333,6 +4614,26 @@
    "dates": []
   },
   {
+   "id": "716dd1c21266",
+   "title": "Happy Hour Concert with Weather Experts",
+   "start": "2027-03-05T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "ac87598b6f2d",
    "title": "An Evening with Samara Joy",
    "start": "2027-03-05T19:30",
@@ -3342,7 +4643,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Music & Symphony",
    "url": "https://waltonartscenter.org/link/1618cb194b6048deb7a0111e09761242.aspx?epslanguage=en&performanceId=33493",
    "sources": [
     "wac"
@@ -3422,7 +4723,7 @@
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Festivals & Markets",
+   "category": "Music & Symphony",
    "url": "https://themomentary.org/calendar/",
    "sources": [
     "momentary"
@@ -3433,19 +4734,19 @@
    "dates": []
   },
   {
-   "id": "090917546344",
-   "title": "Dr. Seuss’s The Cat in the Hat – Live on Stage!",
-   "start": "2027-03-10T18:00",
+   "id": "e4bfa4a6c44d",
+   "title": "Hans Williams",
+   "start": "2027-03-09T20:00",
    "end": null,
    "all_day": false,
-   "venue": "Walton Arts Center",
+   "venue": "George's Majestic Lounge",
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
-   "url": "https://waltonartscenter.org/link/81ea7d42f3ef44afb7fdad29c92e9aef.aspx?epslanguage=en&performanceId=33516",
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
    "sources": [
-    "wac"
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -3453,19 +4754,19 @@
    "dates": []
   },
   {
-   "id": "881fcf367797",
-   "title": "The Gruffalo",
-   "start": "2027-03-11T18:00",
+   "id": "4c48a469833d",
+   "title": "Happy Hour Concert with Hardtops",
+   "start": "2027-03-12T18:00",
    "end": null,
    "all_day": false,
-   "venue": "Walton Arts Center",
+   "venue": "George's Majestic Lounge",
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
-   "url": "https://waltonartscenter.org/link/3069fc8afe2040109e55d47ec883e7a2.aspx?epslanguage=en&performanceId=33519",
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
    "sources": [
-    "wac"
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -3482,7 +4783,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Music & Symphony",
    "url": "https://waltonartscenter.org/link/de813b134c7c40ecab5991a692c36e25.aspx?epslanguage=en&performanceId=33328",
    "sources": [
     "wac"
@@ -3506,6 +4807,26 @@
    "url": "https://waltonartscenter.org/link/f61c35bb537942789d58fcbea9627da7.aspx?epslanguage=en&performanceId=33412",
    "sources": [
     "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "6f1a954b12f1",
+   "title": "James McMurtry with Bettysoo",
+   "start": "2027-03-13T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -3542,10 +4863,30 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/0dfbe3d14312427c97aafc08b9cece84.aspx?epslanguage=en&performanceId=33325",
    "sources": [
     "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9f143589622e",
+   "title": "JOWLS with Hayfield with Death Penalty & Enter Oblivion",
+   "start": "2027-03-14T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -3593,6 +4934,66 @@
    "dates": []
   },
   {
+   "id": "977509be5ca0",
+   "title": "Happy Hour Concert with Ultra Suede",
+   "start": "2027-03-19T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "32327416fa59",
+   "title": "Little Jones",
+   "start": "2027-03-19T21:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "bd9903720bc1",
+   "title": "The National Geographic Photo Ark: Animals of Earth",
+   "start": "2027-03-20T11:00",
+   "end": null,
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "bd30e850f600",
    "title": "The Pod Circle",
    "start": "2027-03-25T18:00",
@@ -3622,7 +5023,7 @@
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Festivals & Markets",
+   "category": "Music & Symphony",
    "url": "https://themomentary.org/calendar/",
    "sources": [
     "momentary"
@@ -3653,6 +5054,46 @@
    "dates": []
   },
   {
+   "id": "4a96d3800c75",
+   "title": "Happy Hour Concert with TimeKeepers",
+   "start": "2027-03-26T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "840bf24db1a3",
+   "title": "Goodfella",
+   "start": "2027-03-26T21:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "986b42a873e4",
    "title": "Chanticleer: A Cappella Classics",
    "start": "2027-03-31T19:00",
@@ -3662,7 +5103,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Music & Symphony",
    "url": "https://waltonartscenter.org/link/541fda44366040779f4dfc656ffe355c.aspx?epslanguage=en&performanceId=33322",
    "sources": [
     "wac"
@@ -3673,19 +5114,39 @@
    "dates": []
   },
   {
-   "id": "2ef44a8391c5",
-   "title": "Tutti Frutti's The Boy Who Cried Wolf",
-   "start": "2027-04-01T18:00",
+   "id": "7ea5869eb069",
+   "title": "Thoughts on Bowling and Dear Maryanne with Arcadia Grey + Summerbruise + Dover",
+   "start": "2027-03-31T19:30",
    "end": null,
    "all_day": false,
-   "venue": "Walton Arts Center",
+   "venue": "George's Majestic Lounge",
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
-   "url": "https://waltonartscenter.org/link/2bf9de0247784adcbbf365b09dc83907.aspx?epslanguage=en&performanceId=33522",
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
    "sources": [
-    "wac"
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "d1b35ec9acf3",
+   "title": "Happy Hour Concert with Full House",
+   "start": "2027-04-02T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -3702,10 +5163,30 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Music & Symphony",
    "url": "https://waltonartscenter.org/link/19a8a6f0b0f74a9c96081772bd237f90.aspx?epslanguage=en&performanceId=33498",
    "sources": [
     "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "468a6303337c",
+   "title": "Emo Night Karaoke",
+   "start": "2027-04-02T21:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -3722,7 +5203,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Music & Symphony",
    "url": "https://waltonartscenter.org/link/8590de9a92554ddbbb2d119c6c6394a9.aspx?epslanguage=en&performanceId=33575",
    "sources": [
     "wac"
@@ -3786,6 +5267,26 @@
    "url": "https://www.faylib.org/event/16683032",
    "sources": [
     "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "79d396832d2e",
+   "title": "Logan Ryan Band",
+   "start": "2027-04-08T20:30",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -3863,28 +5364,8 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32839",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "da7a03c30c50",
-   "title": "The Sound of Music",
-   "start": "2027-04-14T19:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Festivals & Markets",
-   "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32840",
    "sources": [
     "wac"
    ],
@@ -3903,10 +5384,30 @@
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Festivals & Markets",
+   "category": "Music & Symphony",
    "url": "https://themomentary.org/calendar/",
    "sources": [
     "momentary"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "da7a03c30c50",
+   "title": "The Sound of Music",
+   "start": "2027-04-14T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Theater & Comedy",
+   "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32840",
+   "sources": [
+    "wac"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -3923,7 +5424,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32841",
    "sources": [
     "wac"
@@ -3943,7 +5444,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32842",
    "sources": [
     "wac"
@@ -3963,7 +5464,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32843",
    "sources": [
     "wac"
@@ -3983,7 +5484,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32844",
    "sources": [
     "wac"
@@ -4003,7 +5504,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32845",
    "sources": [
     "wac"
@@ -4023,10 +5524,30 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32846",
    "sources": [
     "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "6dff30780b36",
+   "title": "Alaska Thunderf*ck: The Revolution Tour",
+   "start": "2027-04-21T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -4123,7 +5644,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Music & Symphony",
    "url": "https://waltonartscenter.org/link/aa56cc8e823e4bc69a42468dea78a71c.aspx?epslanguage=en&performanceId=33761",
    "sources": [
     "wac"
@@ -4154,6 +5675,26 @@
    "dates": []
   },
   {
+   "id": "894159cf1231",
+   "title": "Mind and Matter",
+   "start": "2027-04-24T11:00",
+   "end": null,
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "97f51a191403",
    "title": "West Street Live: Nashville Songwriters",
    "start": "2027-04-24T19:30",
@@ -4163,10 +5704,30 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Music & Symphony",
    "url": "https://waltonartscenter.org/link/989ca80058fd4c02abec6ff617b5f624.aspx?epslanguage=en&performanceId=33578",
    "sources": [
     "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "63546849fdd6",
+   "title": "Rachel Fields and The Blues Therapy Group",
+   "start": "2027-04-25T16:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -4203,7 +5764,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/51be65a1d9984c7db4c5050521e41928.aspx?epslanguage=en&performanceId=33539",
    "sources": [
     "wac"
@@ -4216,9 +5777,9 @@
   {
    "id": "16533a44cbbe",
    "title": "James Taylor",
-   "start": "2027-04-30",
+   "start": "2027-04-30T01:00",
    "end": null,
-   "all_day": true,
+   "all_day": false,
    "venue": "Walmart AMP",
    "town": "Rogers",
    "ring": "nwa",
@@ -4263,7 +5824,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/30567fcf2fa944da9585e2b0d0036b7b.aspx?epslanguage=en&performanceId=32848",
    "sources": [
     "wac"
@@ -4276,9 +5837,9 @@
   {
    "id": "5becd4b23992",
    "title": "Flatland Cavalry",
-   "start": "2027-05-01",
+   "start": "2027-05-01T00:30",
    "end": null,
-   "all_day": true,
+   "all_day": false,
    "venue": "Walmart AMP",
    "town": "Rogers",
    "ring": "nwa",
@@ -4303,7 +5864,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/30567fcf2fa944da9585e2b0d0036b7b.aspx?epslanguage=en&performanceId=32849",
    "sources": [
     "wac"
@@ -4343,10 +5904,30 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/30567fcf2fa944da9585e2b0d0036b7b.aspx?epslanguage=en&performanceId=32850",
    "sources": [
     "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "243056700737",
+   "title": "Blurred Name",
+   "start": "2027-05-01T20:30",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -4363,7 +5944,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/30567fcf2fa944da9585e2b0d0036b7b.aspx?epslanguage=en&performanceId=32851",
    "sources": [
     "wac"
@@ -4383,7 +5964,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Music & Symphony",
    "url": "https://waltonartscenter.org/link/150a691a38d749769ece168097ec0b6f.aspx?epslanguage=en&performanceId=33409",
    "sources": [
     "wac"
@@ -4394,11 +5975,31 @@
    "dates": []
   },
   {
+   "id": "0831f161f178",
+   "title": "Blake Whiten with Sunny Black",
+   "start": "2027-05-06T20:30",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "18555c59bd9e",
    "title": "Riley Green",
-   "start": "2027-05-09",
+   "start": "2027-05-09T00:00",
    "end": null,
-   "all_day": true,
+   "all_day": false,
    "venue": "Walmart AMP",
    "town": "Rogers",
    "ring": "nwa",
@@ -4407,6 +6008,46 @@
    "url": "https://walmartamp.com/calendar",
    "sources": [
     "amp"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "a93c2d7a2f6f",
+   "title": "State of the Art 2027",
+   "start": "2027-05-15T11:00",
+   "end": null,
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Talks & Classes",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9e40ef7ee0d4",
+   "title": "That 70's Band",
+   "start": "2027-05-15T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -4487,6 +6128,26 @@
    "url": "https://waltonartscenter.org/link/8752e23ba4ed4023970fe835e602b636.aspx?epslanguage=en&performanceId=32882",
    "sources": [
     "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "058dee0aaaf1",
+   "title": "Happy Hour Concert with the Ozark Howlers",
+   "start": "2027-05-28T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -4623,7 +6284,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/66c073c614c946fb99ec9a0813d5cab2.aspx?epslanguage=en&performanceId=32888",
    "sources": [
     "wac"
@@ -4643,7 +6304,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/66c073c614c946fb99ec9a0813d5cab2.aspx?epslanguage=en&performanceId=32889",
    "sources": [
     "wac"
@@ -4683,7 +6344,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/66c073c614c946fb99ec9a0813d5cab2.aspx?epslanguage=en&performanceId=32890",
    "sources": [
     "wac"
@@ -4703,7 +6364,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/66c073c614c946fb99ec9a0813d5cab2.aspx?epslanguage=en&performanceId=32891",
    "sources": [
     "wac"
@@ -4723,7 +6384,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/66c073c614c946fb99ec9a0813d5cab2.aspx?epslanguage=en&performanceId=32892",
    "sources": [
     "wac"
@@ -4734,11 +6395,31 @@
    "dates": []
   },
   {
+   "id": "7c1a7badffa3",
+   "title": "Vlad Holiday",
+   "start": "2027-06-09T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "72dd5bdecaf3",
    "title": "Matchbox Twenty",
-   "start": "2027-06-21",
+   "start": "2027-06-21T00:30",
    "end": null,
-   "all_day": true,
+   "all_day": false,
    "venue": "Walmart AMP",
    "town": "Rogers",
    "ring": "nwa",
@@ -4763,7 +6444,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32929",
    "sources": [
     "wac"
@@ -4783,7 +6464,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32930",
    "sources": [
     "wac"
@@ -4803,7 +6484,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32931",
    "sources": [
     "wac"
@@ -4823,7 +6504,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32932",
    "sources": [
     "wac"
@@ -4843,7 +6524,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32933",
    "sources": [
     "wac"
@@ -4863,7 +6544,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32934",
    "sources": [
     "wac"
@@ -4883,7 +6564,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32935",
    "sources": [
     "wac"
@@ -4903,7 +6584,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32936",
    "sources": [
     "wac"
@@ -4936,9 +6617,9 @@
   {
    "id": "1ac90a44ac6f",
    "title": "Chicago & Styx",
-   "start": "2027-08-05",
+   "start": "2027-08-05T00:30",
    "end": null,
-   "all_day": true,
+   "all_day": false,
    "venue": "Walmart AMP",
    "town": "Rogers",
    "ring": "nwa",
@@ -4956,9 +6637,9 @@
   {
    "id": "b8d1fd902724",
    "title": "The Red Clay Strays",
-   "start": "2027-09-10",
+   "start": "2027-09-10T00:00",
    "end": null,
-   "all_day": true,
+   "all_day": false,
    "venue": "Walmart AMP",
    "town": "Rogers",
    "ring": "nwa",
@@ -4976,9 +6657,9 @@
   {
    "id": "5dc699f39a09",
    "title": "Leon Bridges",
-   "start": "2027-09-24",
+   "start": "2027-09-24T00:30",
    "end": null,
-   "all_day": true,
+   "all_day": false,
    "venue": "Walmart AMP",
    "town": "Rogers",
    "ring": "nwa",
@@ -4987,6 +6668,26 @@
    "url": "https://walmartamp.com/calendar",
    "sources": [
     "amp"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "83a520321ca9",
+   "title": "Happy Hour Concert with Divas On Fire",
+   "start": "2027-10-22T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -5003,7 +6704,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Festivals & Markets",
+   "category": "Music & Symphony",
    "url": "https://waltonartscenter.org/link/3161f52326154dd4a24963aed539bdd5.aspx?epslanguage=en&performanceId=33815",
    "sources": [
     "wac"
@@ -5015,14 +6716,6 @@
   }
  ],
  "stale": [
-  {
-   "name": "Crystal Bridges",
-   "last_ok": null
-  },
-  {
-   "name": "George's Majestic Lounge",
-   "last_ok": null
-  },
   {
    "name": "SoNA special events",
    "last_ok": null
