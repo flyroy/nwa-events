@@ -127,7 +127,7 @@
    "error": "no events returned"
   }
  },
- "generated": "2026-12-26T11:31",
+ "generated": "2026-12-26T14:03",
  "event_count": 332,
  "dropped": [
   {
@@ -136,12 +136,12 @@
    "reason": "church (revival)"
   },
   {
-   "title": "Drop-in Tour: Big Picture - Art, Architecture, and Nature",
+   "title": "Drop-in Tour: Architecture - Crystal Bridges",
    "source": "crystal-bridges",
    "reason": "override"
   },
   {
-   "title": "Drop-in Tour: Architecture - Crystal Bridges",
+   "title": "Drop-in Tour: Big Picture - Art, Architecture, and Nature",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -1023,17 +1023,22 @@
   {
    "title": "The Gruffalo",
    "source": "wac",
-   "reason": "ai: Children's stage show aimed at young kids"
+   "reason": "ai: Children's theater production aimed at young kids"
   },
   {
    "title": "Tutti Frutti's The Boy Who Cried Wolf",
    "source": "wac",
-   "reason": "ai: Children's theater production aimed at kids"
+   "reason": "ai: Children's theater show aimed at young kids"
+  },
+  {
+   "title": "Winter Break Wonders",
+   "source": "crystal-bridges",
+   "reason": "ai: Winter break activities pitched at kids and families during school break; aimed at young children rather than adults."
   },
   {
    "title": "How the Grinch Stole Breakfast",
    "source": "branson",
-   "reason": "ai: Holiday breakfast built around a children's character; appears aimed at young kids."
+   "reason": "ai: Character-themed breakfast event (Grinch) aimed at young children and families rather than adults."
   }
  ]
 }

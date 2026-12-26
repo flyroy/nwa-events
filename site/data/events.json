@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T11:31",
+ "generated": "2026-12-26T14:03",
  "events": [
   {
    "id": "fdddc20202fa",
@@ -74,7 +74,6 @@
    "category": "Art & Museums",
    "url": "https://www.visitbentonville.com/event/grandma-moses%3a-a-good-day%e2%80%99s-work/10624/",
    "sources": [
-    "crystal-bridges",
     "visit-bentonville"
    ],
    "first_seen": "2026-12-26",
@@ -346,7 +345,7 @@
    "id": "a22e866b4442",
    "title": "Keith Haring in 3D",
    "start": "2026-12-26T11:00",
-   "end": "2026-12-26T18:00",
+   "end": "2026-12-26T16:00",
    "all_day": false,
    "venue": "Johnny Mike Walker Gallery",
    "town": "Bentonville",
@@ -386,7 +385,7 @@
    "id": "a4b056de76da",
    "title": "Special Exhibition Tour: Grandma Moses: A Good Day's Work",
    "start": "2026-12-26T13:00",
-   "end": "2026-12-26T14:00",
+   "end": null,
    "all_day": false,
    "venue": "South Exhibition Gallery",
    "town": "Bentonville",
@@ -503,8 +502,8 @@
    "dates": []
   },
   {
-   "id": "03d0a647d4ff",
-   "title": "Punks Feed People with Count Your Cards, Brutally Frank",
+   "id": "4e008537aa81",
+   "title": "Punks Feed People",
    "start": "2026-12-26T20:00",
    "end": null,
    "all_day": false,
@@ -544,7 +543,7 @@
   },
   {
    "id": "60e3c9cf6ea1",
-   "title": "Lost & Found matinee show!",
+   "title": "Lost & Found matinee show",
    "start": "2026-12-27T16:00",
    "end": null,
    "all_day": false,
@@ -603,12 +602,12 @@
    "dates": []
   },
   {
-   "id": "01b193272eeb",
+   "id": "a543405930b2",
    "title": "Many Ways of Seeing: The Alfred Stieglitz Collection",
    "start": "2026-12-28T11:00",
    "end": null,
    "all_day": false,
-   "venue": null,
+   "venue": "Crystal Bridges",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -623,16 +622,16 @@
    "dates": []
   },
   {
-   "id": "c0462092ec6a",
+   "id": "3ae4316b0068",
    "title": "Nature Adorned: The Artistry of Tiffany & Co. and the American Imagination",
    "start": "2026-12-28T11:00",
    "end": null,
    "all_day": false,
-   "venue": null,
+   "venue": "Crystal Bridges",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Outdoors",
+   "category": "Art & Museums",
    "url": "https://crystalbridges.org/calendar",
    "sources": [
     "crystal-bridges"
@@ -783,32 +782,12 @@
    "dates": []
   },
   {
-   "id": "44600d9e5964",
-   "title": "Arkansauce Night One with Front Porch",
-   "start": "2026-12-30T20:30",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "9503e8bf7b39",
+   "id": "7aef7013431f",
    "title": "Noon Year's Eve",
    "start": "2026-12-31T10:00",
    "end": null,
    "all_day": false,
-   "venue": null,
+   "venue": "Crystal Bridges",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -823,12 +802,12 @@
    "dates": []
   },
   {
-   "id": "a4252110bef8",
+   "id": "555caeb96d35",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2026-12-31T11:00",
    "end": null,
    "all_day": false,
-   "venue": null,
+   "venue": "Frank Lloyd Wright House",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1003,8 +982,8 @@
    "dates": []
   },
   {
-   "id": "6820e48a6fa6",
-   "title": "Arkansauce NYE Night two with Shakedown Strings",
+   "id": "430ea0e99104",
+   "title": "Arkansauce NYE Night Two",
    "start": "2026-12-31T20:00",
    "end": null,
    "all_day": false,
@@ -1163,12 +1142,12 @@
    "dates": []
   },
   {
-   "id": "99fa9ac42f8d",
+   "id": "d6595dc551b9",
    "title": "Frank Lloyd Wright Tours - Guided",
    "start": "2027-01-01T10:30",
    "end": null,
    "all_day": false,
-   "venue": null,
+   "venue": "Frank Lloyd Wright House",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1183,12 +1162,12 @@
    "dates": []
   },
   {
-   "id": "3ca1cf174d57",
+   "id": "f9e198b32e8e",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2027-01-01T11:15",
    "end": null,
    "all_day": false,
-   "venue": null,
+   "venue": "Frank Lloyd Wright House",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1272,12 +1251,12 @@
    ]
   },
   {
-   "id": "050707f882e2",
+   "id": "78d7009c3ed7",
    "title": "Frank Lloyd Wright Tours - Guided",
    "start": "2027-01-02T10:30",
    "end": null,
    "all_day": false,
-   "venue": null,
+   "venue": "Frank Lloyd Wright House",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1292,12 +1271,32 @@
    "dates": []
   },
   {
-   "id": "1f3ac4700d09",
+   "id": "a3e40dae158e",
+   "title": "Grandma Moses: A Good Day's Work",
+   "start": "2027-01-02T11:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Temporary Exhibition Gallery",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "836fcd3bfe06",
    "title": "Keith Haring in 3D",
    "start": "2027-01-02T11:00",
    "end": null,
    "all_day": false,
-   "venue": null,
+   "venue": "Johnny Mike Walker Gallery",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1312,12 +1311,12 @@
    "dates": []
   },
   {
-   "id": "cc576980da70",
-   "title": "Winter Break Wonders",
-   "start": "2027-01-02T11:00",
+   "id": "3e5e39ff96e7",
+   "title": "Special Exhibition Tour: Grandma Moses: A Good Day's Work",
+   "start": "2027-01-02T13:00",
    "end": null,
    "all_day": false,
-   "venue": null,
+   "venue": "South Exhibition Gallery",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1352,12 +1351,12 @@
    "dates": []
   },
   {
-   "id": "9ce7859ada31",
+   "id": "c47031c98cbd",
    "title": "Winter Lights & Market",
    "start": "2027-01-02T17:00",
    "end": null,
    "all_day": false,
-   "venue": null,
+   "venue": "Ozark Discovery Canopy",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1372,8 +1371,8 @@
    "dates": []
   },
   {
-   "id": "3a151d0657d9",
-   "title": "New Year Still EMO with Ginger Giant + T0ade",
+   "id": "73adf6b250ea",
+   "title": "New Year Still EMO",
    "start": "2027-01-02T20:00",
    "end": null,
    "all_day": false,
@@ -1432,12 +1431,12 @@
    "dates": []
   },
   {
-   "id": "a58cf3fb27be",
+   "id": "4af26dae34cd",
    "title": "Many Ways of Seeing: The Alfred Stieglitz Collection",
    "start": "2027-01-04T11:00",
    "end": null,
    "all_day": false,
-   "venue": null,
+   "venue": "Crystal Bridges",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1452,16 +1451,16 @@
    "dates": []
   },
   {
-   "id": "527c3b2b880f",
+   "id": "ca8d4f1924f6",
    "title": "Nature Adorned: The Artistry of Tiffany & Co. and the American Imagination",
    "start": "2027-01-04T11:00",
    "end": null,
    "all_day": false,
-   "venue": null,
+   "venue": "Crystal Bridges",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Outdoors",
+   "category": "Art & Museums",
    "url": "https://crystalbridges.org/calendar",
    "sources": [
     "crystal-bridges"
@@ -1622,12 +1621,12 @@
    "dates": []
   },
   {
-   "id": "3772f6817548",
+   "id": "afdc6de91e57",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2027-01-07T11:00",
    "end": null,
    "all_day": false,
-   "venue": null,
+   "venue": "Frank Lloyd Wright House",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1730,12 +1729,12 @@
    "dates": []
   },
   {
-   "id": "ecc6971fbe41",
+   "id": "e97eecbdd6a7",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2027-01-08T11:15",
    "end": null,
    "all_day": false,
-   "venue": null,
+   "venue": "Frank Lloyd Wright House",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1750,8 +1749,8 @@
    "dates": []
   },
   {
-   "id": "703305f60512",
-   "title": "Ozark Blues Society Bound for Beale Happy Hour with Gravel Road Serenade",
+   "id": "4eb8b2f96e07",
+   "title": "Ozark Blues Society Bound for Beale Happy Hour",
    "start": "2027-01-08T17:30",
    "end": null,
    "all_day": false,
@@ -1895,8 +1894,8 @@
    "dates": []
   },
   {
-   "id": "071b1c094dfb",
-   "title": "Vore with Haserot, Hoss, Subserviency",
+   "id": "f786bf7e03ed",
+   "title": "Vore",
    "start": "2027-01-09T20:00",
    "end": null,
    "all_day": false,
@@ -2115,8 +2114,8 @@
    "dates": []
   },
   {
-   "id": "ea7bbdf497ce",
-   "title": "First Day Back with My Point Of You, Dover",
+   "id": "5b8a0d56387e",
+   "title": "First Day Back",
    "start": "2027-01-12T19:30",
    "end": null,
    "all_day": false,
@@ -2284,7 +2283,7 @@
    "town": "Eureka Springs",
    "ring": "far",
    "miles": 45,
-   "category": "Art & Museums",
+   "category": "Talks & Classes",
    "url": "https://www.visiteurekasprings.com/event/paint-pints-3/",
    "sources": [
     "eureka-springs"
@@ -2335,16 +2334,16 @@
    "dates": []
   },
   {
-   "id": "ff271e084330",
+   "id": "6f4a11ed7edb",
    "title": "Beloved Community Festival",
    "start": "2027-01-15T18:00",
    "end": null,
    "all_day": false,
-   "venue": null,
+   "venue": "Crystal Bridges",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Festivals & Markets",
+   "category": "Art & Museums",
    "url": "https://crystalbridges.org/calendar",
    "sources": [
     "crystal-bridges"
@@ -2376,7 +2375,7 @@
   },
   {
    "id": "85270da58640",
-   "title": "Happy hour concert with Nace Brothers",
+   "title": "Happy Hour Concert with Nace Brothers",
    "start": "2027-01-15T18:00",
    "end": null,
    "all_day": false,
@@ -2515,8 +2514,8 @@
    "dates": []
   },
   {
-   "id": "b442f762ffd4",
-   "title": "2nd Annual Stephanie Hager Memorial Scholarship Concert with Gone Country",
+   "id": "e5df7868086b",
+   "title": "2nd Annual Stephanie Hager Memorial Scholarship Concert",
    "start": "2027-01-16T20:00",
    "end": null,
    "all_day": false,
@@ -2695,8 +2694,8 @@
    "dates": []
   },
   {
-   "id": "08f47af2fcec",
-   "title": "Tiny Towns with Modeling & Frailstate",
+   "id": "41a2936a78f7",
+   "title": "Tiny Towns",
    "start": "2027-01-21T20:00",
    "end": null,
    "all_day": false,
@@ -2835,8 +2834,8 @@
    "dates": []
   },
   {
-   "id": "888851be8e4c",
-   "title": "The Phlegms with Frawg, Grocery Bag & Diet Riot",
+   "id": "e79d21830976",
+   "title": "The Phlegms",
    "start": "2027-01-23T20:00",
    "end": null,
    "all_day": false,
@@ -3009,16 +3008,16 @@
    "dates": []
   },
   {
-   "id": "3d77ab93d1da",
+   "id": "aeca34ef6668",
    "title": "Gardening in a Changing Climate: Water & Wildlife",
    "start": "2027-01-28T13:30",
    "end": null,
    "all_day": false,
-   "venue": null,
+   "venue": "Crystal Bridges",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Talks & Classes",
+   "category": "Art & Museums",
    "url": "https://crystalbridges.org/calendar",
    "sources": [
     "crystal-bridges"
@@ -3069,8 +3068,8 @@
    "dates": []
   },
   {
-   "id": "281e9cb7f7b3",
-   "title": "Malibu Moon with Mingo Drive",
+   "id": "f925d8e755e6",
+   "title": "Malibu Moon",
    "start": "2027-01-28T20:30",
    "end": null,
    "all_day": false,
@@ -3129,8 +3128,8 @@
    "dates": []
   },
   {
-   "id": "4fd840d286e9",
-   "title": "The Cate Brothers Last Dance with After Party hosts Dawn Cate Band",
+   "id": "61021dad4da2",
+   "title": "The Cate Brothers Last Dance",
    "start": "2027-01-29T18:00",
    "end": null,
    "all_day": false,
@@ -3409,8 +3408,8 @@
    "dates": []
   },
   {
-   "id": "d81e3763e6f3",
-   "title": "Jack Blocker with Keyland",
+   "id": "903c47dbc68d",
+   "title": "Jack Blocker",
    "start": "2027-02-03T20:00",
    "end": null,
    "all_day": false,
@@ -3569,8 +3568,8 @@
    "dates": []
   },
   {
-   "id": "8a7a8c944a3c",
-   "title": "Buster Clifton Davis & Jack Lindsey Band with Noah Gattis",
+   "id": "ac0bcd19b214",
+   "title": "Buster Clifton Davis & Jack Lindsey Band",
    "start": "2027-02-06T20:00",
    "end": null,
    "all_day": false,
@@ -3673,8 +3672,8 @@
    "dates": []
   },
   {
-   "id": "e7e4f5f6ad57",
-   "title": "Animal Arcade with Hound Hide",
+   "id": "e611341ff047",
+   "title": "Animal Arcade",
    "start": "2027-02-11T19:30",
    "end": null,
    "all_day": false,
@@ -3713,8 +3712,8 @@
    "dates": []
   },
   {
-   "id": "cd17e179f4ac",
-   "title": "Happy Hour Concert with Leah & the Mojo Dr's & Soul Merchant",
+   "id": "d3a5f0802595",
+   "title": "Happy Hour Concert with Leah & the Mojo Dr's",
    "start": "2027-02-12T18:00",
    "end": null,
    "all_day": false,
@@ -3733,8 +3732,8 @@
    "dates": []
   },
   {
-   "id": "ff7f8af5d7a5",
-   "title": "Tanner Usrey with Covington Creek",
+   "id": "ecfd303910e7",
+   "title": "Tanner Usrey",
    "start": "2027-02-12T21:00",
    "end": null,
    "all_day": false,
@@ -3793,8 +3792,8 @@
    "dates": []
   },
   {
-   "id": "9762d688221a",
-   "title": "Boogie Wonderland a Tribute to Earth Wind & Fire with The Bakbeatz",
+   "id": "a91264a51e73",
+   "title": "Boogie Wonderland: A Tribute to Earth Wind & Fire",
    "start": "2027-02-13T20:00",
    "end": null,
    "all_day": false,
@@ -3933,8 +3932,8 @@
    "dates": []
   },
   {
-   "id": "b9819f54b5d9",
-   "title": "Good GRRRL Fest with Avery Lee, Summer Meeting Autumn",
+   "id": "80f1c01d2d1e",
+   "title": "Good GRRRL Fest",
    "start": "2027-02-18T19:00",
    "end": null,
    "all_day": false,
@@ -4214,8 +4213,8 @@
    "dates": []
   },
   {
-   "id": "cf3ce03a79ff",
-   "title": "The Drunk Enough to Tour Tour with Cole Phillips, with Jack Lindsey Band",
+   "id": "2832469d6d27",
+   "title": "The Drunk Enough to Tour Tour with Cole Phillips",
    "start": "2027-02-25T20:00",
    "end": null,
    "all_day": false,
@@ -4334,8 +4333,8 @@
    "dates": []
   },
   {
-   "id": "d2fa380dbd2f",
-   "title": "The Droptines with Noah Gattis",
+   "id": "bdc12a4e916c",
+   "title": "The Droptines",
    "start": "2027-02-26T21:00",
    "end": null,
    "all_day": false,
@@ -4814,8 +4813,8 @@
    "dates": []
   },
   {
-   "id": "6f1a954b12f1",
-   "title": "James McMurtry with Bettysoo",
+   "id": "0ec6f659cc17",
+   "title": "James McMurtry",
    "start": "2027-03-13T20:00",
    "end": null,
    "all_day": false,
@@ -4874,8 +4873,8 @@
    "dates": []
   },
   {
-   "id": "cec7b8d3e7b6",
-   "title": "JOWLS with Hayfield, Death Penalty & Enter Oblivion",
+   "id": "472a59fa9fa0",
+   "title": "JOWLS with Hayfield",
    "start": "2027-03-14T20:00",
    "end": null,
    "all_day": false,
@@ -4974,12 +4973,12 @@
    "dates": []
   },
   {
-   "id": "bd9903720bc1",
+   "id": "6fd340d5594f",
    "title": "The National Geographic Photo Ark: Animals of Earth",
    "start": "2027-03-20T11:00",
    "end": null,
    "all_day": false,
-   "venue": null,
+   "venue": "Crystal Bridges",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -5114,8 +5113,8 @@
    "dates": []
   },
   {
-   "id": "7ea5869eb069",
-   "title": "Thoughts on Bowling and Dear Maryanne with Arcadia Grey + Summerbruise + Dover",
+   "id": "ea6945853952",
+   "title": "Thoughts on Bowling and Dear Maryanne",
    "start": "2027-03-31T19:30",
    "end": null,
    "all_day": false,
@@ -5675,12 +5674,12 @@
    "dates": []
   },
   {
-   "id": "894159cf1231",
+   "id": "ae76540eb2f0",
    "title": "Mind and Matter",
    "start": "2027-04-24T11:00",
    "end": null,
    "all_day": false,
-   "venue": null,
+   "venue": "Crystal Bridges",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -5975,8 +5974,8 @@
    "dates": []
   },
   {
-   "id": "0831f161f178",
-   "title": "Blake Whiten with Sunny Black",
+   "id": "88d2b6e030f7",
+   "title": "Blake Whiten",
    "start": "2027-05-06T20:30",
    "end": null,
    "all_day": false,
@@ -6015,12 +6014,12 @@
    "dates": []
   },
   {
-   "id": "a93c2d7a2f6f",
+   "id": "f6dc3fdb0d9f",
    "title": "State of the Art 2027",
    "start": "2027-05-15T11:00",
    "end": null,
    "all_day": false,
-   "venue": null,
+   "venue": "Crystal Bridges",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
