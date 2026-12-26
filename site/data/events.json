@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T11:27",
+ "generated": "2026-12-26T11:31",
  "events": [
   {
    "id": "fdddc20202fa",
@@ -74,6 +74,7 @@
    "category": "Art & Museums",
    "url": "https://www.visitbentonville.com/event/grandma-moses%3a-a-good-day%e2%80%99s-work/10624/",
    "sources": [
+    "crystal-bridges",
     "visit-bentonville"
    ],
    "first_seen": "2026-12-26",
@@ -502,8 +503,8 @@
    "dates": []
   },
   {
-   "id": "4e008537aa81",
-   "title": "Punks Feed People",
+   "id": "03d0a647d4ff",
+   "title": "Punks Feed People with Count Your Cards, Brutally Frank",
    "start": "2026-12-26T20:00",
    "end": null,
    "all_day": false,
@@ -515,26 +516,6 @@
    "url": "https://georgesmajesticlounge.com/shows/",
    "sources": [
     "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "3f0dd0022cdc",
-   "title": "Frank Lloyd Wright Tours - Guided",
-   "start": "2026-12-27T10:30",
-   "end": null,
-   "all_day": false,
-   "venue": "Frank Lloyd Wright House",
-   "town": "Bentonville",
-   "ring": "nwa",
-   "miles": 5,
-   "category": "Art & Museums",
-   "url": "https://crystalbridges.org/calendar",
-   "sources": [
-    "crystal-bridges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -602,8 +583,8 @@
    "dates": []
   },
   {
-   "id": "52d3afc24e6d",
-   "title": "Public Service Company of Oklahoma Tournament of Champions",
+   "id": "d20fe8f76bb3",
+   "title": "Tournament of Champions",
    "start": "2026-12-28",
    "end": null,
    "all_day": true,
@@ -802,6 +783,26 @@
    "dates": []
   },
   {
+   "id": "44600d9e5964",
+   "title": "Arkansauce Night One with Front Porch",
+   "start": "2026-12-30T20:30",
+   "end": null,
+   "all_day": false,
+   "venue": "George's Majestic Lounge",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://georgesmajesticlounge.com/shows/",
+   "sources": [
+    "georges"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "9503e8bf7b39",
    "title": "Noon Year's Eve",
    "start": "2026-12-31T10:00",
@@ -822,12 +823,12 @@
    "dates": []
   },
   {
-   "id": "555caeb96d35",
+   "id": "a4252110bef8",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2026-12-31T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Frank Lloyd Wright House",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1002,8 +1003,8 @@
    "dates": []
   },
   {
-   "id": "430ea0e99104",
-   "title": "Arkansauce NYE Night two",
+   "id": "6820e48a6fa6",
+   "title": "Arkansauce NYE Night two with Shakedown Strings",
    "start": "2026-12-31T20:00",
    "end": null,
    "all_day": false,
@@ -1162,12 +1163,12 @@
    "dates": []
   },
   {
-   "id": "d6595dc551b9",
+   "id": "99fa9ac42f8d",
    "title": "Frank Lloyd Wright Tours - Guided",
    "start": "2027-01-01T10:30",
    "end": null,
    "all_day": false,
-   "venue": "Frank Lloyd Wright House",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1182,12 +1183,12 @@
    "dates": []
   },
   {
-   "id": "f9e198b32e8e",
+   "id": "3ca1cf174d57",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2027-01-01T11:15",
    "end": null,
    "all_day": false,
-   "venue": "Frank Lloyd Wright House",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1271,12 +1272,12 @@
    ]
   },
   {
-   "id": "78d7009c3ed7",
+   "id": "050707f882e2",
    "title": "Frank Lloyd Wright Tours - Guided",
    "start": "2027-01-02T10:30",
    "end": null,
    "all_day": false,
-   "venue": "Frank Lloyd Wright House",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1291,32 +1292,12 @@
    "dates": []
   },
   {
-   "id": "a3e40dae158e",
-   "title": "Grandma Moses: A Good Day's Work",
-   "start": "2027-01-02T11:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Temporary Exhibition Gallery",
-   "town": "Bentonville",
-   "ring": "nwa",
-   "miles": 5,
-   "category": "Art & Museums",
-   "url": "https://crystalbridges.org/calendar",
-   "sources": [
-    "crystal-bridges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "836fcd3bfe06",
+   "id": "1f3ac4700d09",
    "title": "Keith Haring in 3D",
    "start": "2027-01-02T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Johnny Mike Walker Gallery",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1331,32 +1312,12 @@
    "dates": []
   },
   {
-   "id": "f78bc31fb53c",
+   "id": "cc576980da70",
    "title": "Winter Break Wonders",
    "start": "2027-01-02T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Museum Wide",
-   "town": "Bentonville",
-   "ring": "nwa",
-   "miles": 5,
-   "category": "Art & Museums",
-   "url": "https://crystalbridges.org/calendar",
-   "sources": [
-    "crystal-bridges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "3e5e39ff96e7",
-   "title": "Special Exhibition Tour: Grandma Moses: A Good Day's Work",
-   "start": "2027-01-02T13:00",
-   "end": null,
-   "all_day": false,
-   "venue": "South Exhibition Gallery",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1391,12 +1352,12 @@
    "dates": []
   },
   {
-   "id": "c47031c98cbd",
+   "id": "9ce7859ada31",
    "title": "Winter Lights & Market",
    "start": "2027-01-02T17:00",
    "end": null,
    "all_day": false,
-   "venue": "Ozark Discovery Canopy",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1411,8 +1372,8 @@
    "dates": []
   },
   {
-   "id": "73adf6b250ea",
-   "title": "New Year Still EMO",
+   "id": "3a151d0657d9",
+   "title": "New Year Still EMO with Ginger Giant + T0ade",
    "start": "2027-01-02T20:00",
    "end": null,
    "all_day": false,
@@ -1661,12 +1622,12 @@
    "dates": []
   },
   {
-   "id": "afdc6de91e57",
+   "id": "3772f6817548",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2027-01-07T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Frank Lloyd Wright House",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1769,12 +1730,12 @@
    "dates": []
   },
   {
-   "id": "e97eecbdd6a7",
+   "id": "ecc6971fbe41",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2027-01-08T11:15",
    "end": null,
    "all_day": false,
-   "venue": "Frank Lloyd Wright House",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1789,8 +1750,8 @@
    "dates": []
   },
   {
-   "id": "4eb8b2f96e07",
-   "title": "Ozark Blues Society Bound for Beale Happy Hour",
+   "id": "703305f60512",
+   "title": "Ozark Blues Society Bound for Beale Happy Hour with Gravel Road Serenade",
    "start": "2027-01-08T17:30",
    "end": null,
    "all_day": false,
@@ -1934,8 +1895,8 @@
    "dates": []
   },
   {
-   "id": "f786bf7e03ed",
-   "title": "Vore",
+   "id": "071b1c094dfb",
+   "title": "Vore with Haserot, Hoss, Subserviency",
    "start": "2027-01-09T20:00",
    "end": null,
    "all_day": false,
@@ -2154,8 +2115,8 @@
    "dates": []
   },
   {
-   "id": "5b8a0d56387e",
-   "title": "First Day Back",
+   "id": "ea7bbdf497ce",
+   "title": "First Day Back with My Point Of You, Dover",
    "start": "2027-01-12T19:30",
    "end": null,
    "all_day": false,
@@ -2554,8 +2515,8 @@
    "dates": []
   },
   {
-   "id": "e5df7868086b",
-   "title": "2nd Annual Stephanie Hager Memorial Scholarship Concert",
+   "id": "b442f762ffd4",
+   "title": "2nd Annual Stephanie Hager Memorial Scholarship Concert with Gone Country",
    "start": "2027-01-16T20:00",
    "end": null,
    "all_day": false,
@@ -2734,8 +2695,8 @@
    "dates": []
   },
   {
-   "id": "41a2936a78f7",
-   "title": "Tiny Towns",
+   "id": "08f47af2fcec",
+   "title": "Tiny Towns with Modeling & Frailstate",
    "start": "2027-01-21T20:00",
    "end": null,
    "all_day": false,
@@ -2874,8 +2835,8 @@
    "dates": []
   },
   {
-   "id": "e79d21830976",
-   "title": "The Phlegms",
+   "id": "888851be8e4c",
+   "title": "The Phlegms with Frawg, Grocery Bag & Diet Riot",
    "start": "2027-01-23T20:00",
    "end": null,
    "all_day": false,
@@ -3108,8 +3069,8 @@
    "dates": []
   },
   {
-   "id": "f925d8e755e6",
-   "title": "Malibu Moon",
+   "id": "281e9cb7f7b3",
+   "title": "Malibu Moon with Mingo Drive",
    "start": "2027-01-28T20:30",
    "end": null,
    "all_day": false,
@@ -3168,8 +3129,8 @@
    "dates": []
   },
   {
-   "id": "61021dad4da2",
-   "title": "The Cate Brothers Last Dance",
+   "id": "4fd840d286e9",
+   "title": "The Cate Brothers Last Dance with After Party hosts Dawn Cate Band",
    "start": "2027-01-29T18:00",
    "end": null,
    "all_day": false,
@@ -3448,8 +3409,8 @@
    "dates": []
   },
   {
-   "id": "903c47dbc68d",
-   "title": "Jack Blocker",
+   "id": "d81e3763e6f3",
+   "title": "Jack Blocker with Keyland",
    "start": "2027-02-03T20:00",
    "end": null,
    "all_day": false,
@@ -3608,8 +3569,8 @@
    "dates": []
   },
   {
-   "id": "ac0bcd19b214",
-   "title": "Buster Clifton Davis & Jack Lindsey Band",
+   "id": "8a7a8c944a3c",
+   "title": "Buster Clifton Davis & Jack Lindsey Band with Noah Gattis",
    "start": "2027-02-06T20:00",
    "end": null,
    "all_day": false,
@@ -3712,8 +3673,8 @@
    "dates": []
   },
   {
-   "id": "e611341ff047",
-   "title": "Animal Arcade",
+   "id": "e7e4f5f6ad57",
+   "title": "Animal Arcade with Hound Hide",
    "start": "2027-02-11T19:30",
    "end": null,
    "all_day": false,
@@ -3752,8 +3713,8 @@
    "dates": []
   },
   {
-   "id": "d3a5f0802595",
-   "title": "Happy Hour Concert with Leah & the Mojo Dr's",
+   "id": "cd17e179f4ac",
+   "title": "Happy Hour Concert with Leah & the Mojo Dr's & Soul Merchant",
    "start": "2027-02-12T18:00",
    "end": null,
    "all_day": false,
@@ -3772,8 +3733,8 @@
    "dates": []
   },
   {
-   "id": "ecfd303910e7",
-   "title": "Tanner Usrey",
+   "id": "ff7f8af5d7a5",
+   "title": "Tanner Usrey with Covington Creek",
    "start": "2027-02-12T21:00",
    "end": null,
    "all_day": false,
@@ -3832,8 +3793,8 @@
    "dates": []
   },
   {
-   "id": "a91264a51e73",
-   "title": "Boogie Wonderland a Tribute to Earth Wind & Fire",
+   "id": "9762d688221a",
+   "title": "Boogie Wonderland a Tribute to Earth Wind & Fire with The Bakbeatz",
    "start": "2027-02-13T20:00",
    "end": null,
    "all_day": false,
@@ -3972,8 +3933,8 @@
    "dates": []
   },
   {
-   "id": "80f1c01d2d1e",
-   "title": "Good GRRRL Fest",
+   "id": "b9819f54b5d9",
+   "title": "Good GRRRL Fest with Avery Lee, Summer Meeting Autumn",
    "start": "2027-02-18T19:00",
    "end": null,
    "all_day": false,
@@ -4253,8 +4214,8 @@
    "dates": []
   },
   {
-   "id": "0654f8f8fba8",
-   "title": "The Drunk Enough to Tour Tour",
+   "id": "cf3ce03a79ff",
+   "title": "The Drunk Enough to Tour Tour with Cole Phillips, with Jack Lindsey Band",
    "start": "2027-02-25T20:00",
    "end": null,
    "all_day": false,
@@ -4373,8 +4334,8 @@
    "dates": []
   },
   {
-   "id": "bdc12a4e916c",
-   "title": "The Droptines",
+   "id": "d2fa380dbd2f",
+   "title": "The Droptines with Noah Gattis",
    "start": "2027-02-26T21:00",
    "end": null,
    "all_day": false,
@@ -4822,7 +4783,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Music & Symphony",
+   "category": "Theater & Comedy",
    "url": "https://waltonartscenter.org/link/de813b134c7c40ecab5991a692c36e25.aspx?epslanguage=en&performanceId=33328",
    "sources": [
     "wac"
@@ -4853,8 +4814,8 @@
    "dates": []
   },
   {
-   "id": "0ec6f659cc17",
-   "title": "James McMurtry",
+   "id": "6f1a954b12f1",
+   "title": "James McMurtry with Bettysoo",
    "start": "2027-03-13T20:00",
    "end": null,
    "all_day": false,
@@ -4913,8 +4874,8 @@
    "dates": []
   },
   {
-   "id": "472a59fa9fa0",
-   "title": "JOWLS with Hayfield",
+   "id": "cec7b8d3e7b6",
+   "title": "JOWLS with Hayfield, Death Penalty & Enter Oblivion",
    "start": "2027-03-14T20:00",
    "end": null,
    "all_day": false,
@@ -5153,8 +5114,8 @@
    "dates": []
   },
   {
-   "id": "ea6945853952",
-   "title": "Thoughts on Bowling and Dear Maryanne",
+   "id": "7ea5869eb069",
+   "title": "Thoughts on Bowling and Dear Maryanne with Arcadia Grey + Summerbruise + Dover",
    "start": "2027-03-31T19:30",
    "end": null,
    "all_day": false,
@@ -6014,8 +5975,8 @@
    "dates": []
   },
   {
-   "id": "88d2b6e030f7",
-   "title": "Blake Whiten",
+   "id": "0831f161f178",
+   "title": "Blake Whiten with Sunny Black",
    "start": "2027-05-06T20:30",
    "end": null,
    "all_day": false,
