@@ -1,0 +1,44 @@
+from datetime import datetime
+
+from nwa.dedupe import merge
+from nwa.model import CHI, Event
+
+
+def ev(title, day, hour=None, venue="Walton Arts Center", source="x", url=None, town="Fayetteville"):
+    start = datetime(2027, 1, day, hour or 0, 30 if hour else 0, tzinfo=CHI)
+    return Event(id=f"{title}{day}{source}", title=title, start=start, end=None, all_day=hour is None, venue=venue,
+                 town=town, ring="nwa", miles=20, category="Music & Symphony", url=url or f"https://{source}/e",
+                 sources=[source])
+
+
+def test_merges_title_variants():
+    a = ev("Masterworks III", 14, 19, source="tm-rogers", url="https://ticketmaster.com/e")
+    b = ev("SoNA Masterworks III: Brahms", 14, None, source="sona", url="https://sona.example/brahms")
+    out = merge([a, b], venue_sources={"sona"})
+    assert len(out) == 1
+    m = out[0]
+    assert (m.start.hour, m.start.minute, m.all_day) == (19, 30, False)
+    assert m.url == "https://sona.example/brahms"
+    assert sorted(m.sources) == ["sona", "tm-rogers"]
+
+
+def test_different_days_not_merged():
+    assert len(merge([ev("Masterworks III", 14, 19), ev("Masterworks III", 16, 19)], set())) == 2
+
+
+def test_different_venues_not_merged():
+    a = ev("Jazz Night", 14, 19, venue="George's Majestic Lounge")
+    b = ev("Jazz Night", 14, 19, venue="The Momentary", town="Bentonville")
+    assert len(merge([a, b], set())) == 2
+
+
+def test_missing_venue_same_town_merges():
+    a = ev("Winter Lights Festival", 14, None, venue=None, source="visit")
+    b = ev("Winter Lights Festival", 14, None, venue="Downtown Square", source="downtown")
+    assert len(merge([a, b], set())) == 1
+
+
+def test_prefers_non_ticketmaster_url_without_venue_source():
+    a = ev("Comedy Night", 14, 20, source="tm-rogers", url="https://ticketmaster.com/c")
+    b = ev("Comedy Night", 14, 20, source="visit-rogers", url="https://visitrogers.example/c")
+    assert merge([a, b], set())[0].url == "https://visitrogers.example/c"
