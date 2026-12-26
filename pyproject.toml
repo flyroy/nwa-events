@@ -1,0 +1,25 @@
+[project]
+name = "nwa-events"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+  "requests", "icalendar", "recurring-ical-events", "extruct", "beautifulsoup4",
+  "python-dateutil", "rapidfuzz", "PyYAML", "anthropic",
+]
+
+[project.optional-dependencies]
+test = ["pytest", "responses"]
+
+[project.scripts]
+nwa = "nwa.pipeline:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["nwa", "nwa.readers"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

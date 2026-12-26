@@ -1,0 +1,27 @@
+# Town -> ring and approximate road miles from Rogers (rounded to 5).
+# ring: nwa = shown by default; far = shown with the Farther afield switch.
+towns:
+  Rogers: {ring: nwa, miles: 0}
+  Lowell: {ring: nwa, miles: 5}
+  Bentonville: {ring: nwa, miles: 5}
+  Cave Springs: {ring: nwa, miles: 5}
+  Bella Vista: {ring: nwa, miles: 15}
+  Pea Ridge: {ring: nwa, miles: 10}
+  Garfield: {ring: nwa, miles: 15}
+  Centerton: {ring: nwa, miles: 10}
+  Springdale: {ring: nwa, miles: 10}
+  Johnson: {ring: nwa, miles: 15}
+  Tontitown: {ring: nwa, miles: 15}
+  Fayetteville: {ring: nwa, miles: 20}
+  Goshen: {ring: nwa, miles: 25}
+  Elkins: {ring: nwa, miles: 30}
+  Farmington: {ring: nwa, miles: 25}
+  Prairie Grove: {ring: nwa, miles: 30}
+  West Fork: {ring: nwa, miles: 30}
+  Siloam Springs: {ring: nwa, miles: 30}
+  Gentry: {ring: nwa, miles: 25}
+  Gravette: {ring: nwa, miles: 25}
+  Eureka Springs: {ring: far, miles: 45}
+  Branson: {ring: far, miles: 85}
+  Fort Smith: {ring: far, miles: 80, aliases: ["Ft Smith", "Ft. Smith"]}
+  Tulsa: {ring: far, miles: 115}
