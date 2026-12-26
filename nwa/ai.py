@@ -89,7 +89,12 @@ def map_category(label) -> str | None:
     return None
 
 
+BATCH = 40
+
+
 def classify(items: list[dict]) -> list[dict]:
+    if len(items) > BATCH:
+        return [r for i in range(0, len(items), BATCH) for r in classify(items[i:i + BATCH])]
     blank = [{"exclude": False, "reason": "", "category": None} for _ in items]
     if not items:
         return blank

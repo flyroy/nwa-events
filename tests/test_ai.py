@@ -101,3 +101,17 @@ def test_classify_error_returns_blank(monkeypatch):
         raise RuntimeError("no credentials")
     monkeypatch.setattr(ai, "_complete", boom)
     assert ai.classify([{"title": "a"}]) == [{"exclude": False, "reason": "", "category": None}]
+
+
+def test_classify_batches_large_lists(monkeypatch):
+    calls = []
+
+    def fake(s, u):
+        n = len(json.loads(u))
+        calls.append(n)
+        return json.dumps([{"exclude": False, "reason": "", "category": "Sports"}] * n)
+
+    monkeypatch.setattr(ai, "_complete", fake)
+    out = ai.classify([{"title": str(i)} for i in range(100)])
+    assert len(out) == 100 and all(o["category"] == "Sports" for o in out)
+    assert max(calls) <= 40
