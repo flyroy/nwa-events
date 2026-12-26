@@ -1,0 +1,132 @@
+from nwa.model import RawEvent
+from nwa.rules import apply_rules
+
+DEFAULTS = {"src": {"town": "Rogers"}}
+
+
+def raw(title, start="2027-01-14T19:30", venue=None, town="Rogers", desc="", hint=None, end=None, source="src"):
+    return RawEvent(title=title, start=start, end=end, all_day=len(start) == 10, venue=venue, town=town,
+                    url="https://x", description=desc, source=source, category_hint=hint)
+
+
+class FakeClassify:
+    def __init__(self, result=None):
+        self.calls = []
+        self.result = result or {"exclude": False, "reason": "", "category": "Talks & Classes"}
+
+    def __call__(self, items):
+        self.calls.extend(items)
+        return [dict(self.result) for _ in items]
+
+
+def run(raws, classify=None):
+    return apply_rules(raws, DEFAULTS, classify=classify or FakeClassify())
+
+
+def test_excludes_church():
+    kept, dropped = run([raw("Christmas Cantata", venue="First Baptist Church")])
+    assert kept == [] and "church" in dropped[0]["reason"]
+
+
+def test_excludes_kids():
+    kept, dropped = run([raw("Toddler Story Time"), raw("Kids Summer Art Camp")])
+    assert kept == [] and len(dropped) == 2
+
+
+def test_excludes_trivia():
+    kept, _ = run([raw("Tuesday Trivia Night", venue="Bike Rack Brewing")])
+    assert kept == []
+
+
+def test_keeps_family_festival():
+    kept, _ = run([raw("Rogers Family Fall Festival")])
+    assert kept[0].category == "Festivals & Markets"
+
+
+def test_keeps_adult_class():
+    kept, _ = run([raw("Adult Wheel-Throwing Pottery Class")])
+    assert kept[0].category == "Talks & Classes"
+
+
+def test_symphony_keyword():
+    kept, _ = run([raw("SoNA Masterworks III", venue="Walton Arts Center", town="Fayetteville")])
+    assert kept[0].category == "Music & Symphony"
+    assert kept[0].ring == "nwa" and kept[0].miles == 20
+
+
+def test_venue_category():
+    kept, _ = run([raw("An Evening With Someone", venue="Walmart AMP")])
+    assert kept[0].category == "Music & Symphony"
+
+
+def test_category_hint_used():
+    kept, _ = run([raw("Razorbacks vs Tigers", hint="Sports", town="Fayetteville")])
+    assert kept[0].category == "Sports"
+
+
+def test_override_wins():
+    kept, _ = run([raw("Amazeum After Dark: Science of Cocktails", venue="Scott Family Amazeum", town="Bentonville")])
+    assert len(kept) == 1 and kept[0].category == "Food & Drink"
+
+
+def test_outside_area_dropped():
+    kept, dropped = run([raw("Concert", town="Little Rock")])
+    assert kept == [] and dropped[0]["reason"] == "outside area"
+
+
+def test_missing_town_uses_source_default():
+    kept, _ = run([raw("Concert at the park", town=None)])
+    assert kept[0].town == "Rogers"
+
+
+def test_far_ring():
+    kept, _ = run([raw("Big Tour", town="Tulsa", hint="Music")])
+    assert kept[0].ring == "far"
+
+
+def test_kind_ongoing():
+    kept, _ = run([raw("American Landscapes Exhibition", start="2027-01-10", end="2027-04-30", venue="Crystal Bridges", town="Bentonville")])
+    assert kept[0].kind == "ongoing"
+
+
+def test_kind_multi_day():
+    kept, _ = run([raw("Bikes Blues & BBQ Festival", start="2027-09-22", end="2027-09-25", town="Fayetteville")])
+    assert kept[0].kind == "multi_day"
+
+
+def test_kind_weekly_collapse():
+    raws = [raw("Downtown Farmers Market", start=f"2027-01-{d:02d}T08:00", venue="Railyard Park") for d in (2, 9, 16, 23)]
+    kept, _ = run(raws)
+    assert len(kept) == 1
+    ev = kept[0]
+    assert ev.kind == "weekly" and ev.weekday == 5
+    assert ev.dates == ["2027-01-02", "2027-01-09", "2027-01-16", "2027-01-23"]
+
+
+def test_weekly_id_stable_as_weeks_pass():
+    a, _ = run([raw("Open Mic", start=f"2027-01-{d:02d}T19:00", venue="Stage") for d in (4, 11, 18)])
+    b, _ = run([raw("Open Mic", start=f"2027-01-{d:02d}T19:00", venue="Stage") for d in (11, 18, 25)])
+    assert a[0].id == b[0].id
+
+
+def test_two_dates_not_weekly():
+    kept, _ = run([raw("Play", start=f"2027-01-{d:02d}T19:00", venue="Theater") for d in (2, 9)])
+    assert len(kept) == 2 and all(e.kind == "single" for e in kept)
+
+
+def test_classify_only_unclear():
+    fake = FakeClassify()
+    run([raw("SoNA Masterworks III", venue="Walton Arts Center", town="Fayetteville"), raw("Open Studio Night")], classify=fake)
+    assert [c["title"] for c in fake.calls] == ["Open Studio Night"]
+
+
+def test_classify_can_exclude():
+    fake = FakeClassify({"exclude": True, "reason": "kids event", "category": None})
+    kept, dropped = run([raw("Dino Discovery Morning")], classify=fake)
+    assert kept == [] and "kids" in dropped[0]["reason"]
+
+
+def test_kids_keyword_with_keep_keyword_goes_to_classifier():
+    fake = FakeClassify({"exclude": False, "reason": "", "category": "Food & Drink"})
+    kept, _ = run([raw("Adults Only Kids Menu Night")], classify=fake)
+    assert len(kept) == 1 and len(fake.calls) == 1

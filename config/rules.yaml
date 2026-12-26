@@ -1,0 +1,108 @@
+# Rules applied to every event. Fix wrong calls here (or in overrides), never in the page data.
+
+# Matched as whole words/phrases, case-insensitive.
+exclude_keywords:
+  church:   # matched in title and venue
+    - church
+    - worship
+    - vespers
+    - mass
+    - sermon
+    - bible study
+    - baptist
+    - methodist
+    - presbyterian
+    - lutheran
+    - catholic
+    - parish
+    - congregation
+    - ministry
+    - ministries
+    - revival
+    - cathedral
+    - chapel
+    - synagogue
+    - mosque
+  kids:     # matched in title only
+    - kids
+    - kid
+    - "kid's"
+    - "kids'"
+    - children
+    - "children's"
+    - toddler
+    - toddlers
+    - tots
+    - preschool
+    - preschoolers
+    - story time
+    - storytime
+    - baby
+    - babies
+    - little ones
+    - kids camp
+    - summer camp
+    - day camp
+    - homeschool
+    - teen
+    - teens
+    - tweens
+    - junior
+    - youth
+  trivia:   # matched in title only
+    - trivia
+
+exclude_venues: []
+
+# If one of these is present, a kids/church match is unclear and goes to the AI classifier.
+keep_keywords:
+  - adults only
+  - adult
+  - adults
+  - "21+"
+  - "18+"
+  - for grown-ups
+  - grown-ups
+
+# Venue name (substring, case-insensitive) -> category.
+venue_category:
+  walmart amp: Music & Symphony
+  george's majestic: Music & Symphony
+  "jj's live": Music & Symphony
+  temple live: Music & Symphony
+  theatresquared: Theater & Comedy
+  rogers little theater: Theater & Comedy
+  arkansas public theatre: Theater & Comedy
+  crystal bridges: Art & Museums
+  the momentary: Art & Museums
+  botanical garden of the ozarks: Outdoors
+  baum-walker: Sports
+  bud walton arena: Sports
+  donald w. reynolds razorback stadium: Sports
+
+# Source category hints (e.g. Ticketmaster segments) -> category.
+hint_category:
+  music: Music & Symphony
+  arts & theatre: Theater & Comedy
+  sports: Sports
+  film: Art & Museums
+
+# Checked in this order; first match wins. Matched in title, then description.
+category_keywords:
+  Talks & Classes: [class, classes, workshop, lecture, talk, seminar, course, lesson, lessons, book club, author, demonstration, tasting class]
+  Music & Symphony: [symphony, sona, orchestra, concert, jazz, quartet, choir, band, live music, opera, recital, philharmonic, bluegrass, dj]
+  Theater & Comedy: [theatre, theater, musical, play, comedy, comedian, stand-up, improv, ballet, dance, broadway, magic show]
+  Art & Museums: [exhibition, exhibit, gallery, art walk, museum, art show, film, screening, photography]
+  Festivals & Markets: [festival, fest, market, fair, parade, celebration, holiday lights, expo, craft show]
+  Food & Drink: [beer, wine, brewery, brewing, cocktail, cocktails, whiskey, tasting, dinner, brunch, food truck, chef]
+  Sports: [razorbacks, hogs, naturals, baseball, basketball, football, soccer, hockey, rodeo, race car, wrestling]
+  Outdoors: [hike, trail, trails, run, 5k, 10k, marathon, ride, cycling, bike, garden, nature, bird, kayak, paddle, outdoor]
+
+# Fallback when nothing else decides a category.
+default_category: Festivals & Markets
+
+# Fixes for specific events. match = regex on title (case-insensitive); venue optional (substring).
+# Either exclude: true, or category: <label>. Overrides skip the exclusion keywords.
+overrides:
+  - match: "amazeum after dark"
+    category: Food & Drink
