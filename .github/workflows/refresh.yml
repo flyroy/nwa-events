@@ -3,6 +3,15 @@ on:
   schedule:
     - cron: "0 10 * * 1"   # Mondays 10:00 UTC = 4 am (winter) / 5 am (summer) Central
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:   # a fix to sources, rules, code or the page republishes at once (data commits don't trigger this)
+      - "config/**"
+      - "nwa/**"
+      - "site/*.html"
+      - "site/*.js"
+      - "site/*.css"
+      - ".github/workflows/refresh.yml"
 
 permissions:
   contents: write
