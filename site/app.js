@@ -1,4 +1,4 @@
-import { range, visible, dotDays, ics, isNew, safeUrl, addDays, dow, WEEKDAYS } from "./logic.js";
+import { range, visible, dotDays, ics, isNew, safeUrl, shiftWeek, addDays, dow, WEEKDAYS } from "./logic.js";
 
 const CATS = ["Music & Symphony", "Theater & Comedy", "Art & Museums", "Festivals & Markets", "Food & Drink", "Sports", "Outdoors", "Talks & Classes"];
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -94,7 +94,13 @@ function renderList() {
     : `<p class="empty">Nothing listed for these dates${state.cats.size ? " in the chosen categories" : ""}. Try another week${state.far ? "" : ", or turn on Farther afield"}.</p>`;
 }
 
-function render() { renderChips(); renderModes(); renderCal(); renderList(); }
+function renderWeekNav() {
+  const { to } = current();
+  $("prev-week").disabled = addDays(to, -7) < today;
+  $("next-week").disabled = addDays(current().from, 7).slice(0, 7) > state.lastMonth;
+}
+
+function render() { renderChips(); renderModes(); renderCal(); renderList(); renderWeekNav(); }
 
 $("chips").addEventListener("click", (e) => {
   const b = e.target.closest(".chip"); if (!b) return;
@@ -118,6 +124,14 @@ $("grid").addEventListener("click", (e) => {
   } else state.anchor = d;
   render();
 });
+for (const [id, dir] of [["prev-week", -1], ["next-week", 1]]) {
+  $(id).addEventListener("click", () => {
+    Object.assign(state, shiftWeek(state, dir), { picking: false });
+    state.month = state.anchor.slice(0, 7);
+    render();
+    $("list").scrollIntoView({ block: "start" });
+  });
+}
 $("prev").addEventListener("click", () => { state.month = monthAdd(state.month, -1); renderCal(); });
 $("next").addEventListener("click", () => { state.month = monthAdd(state.month, 1); renderCal(); });
 $("far").addEventListener("change", (e) => { state.far = e.target.checked; store.set("far", state.far); renderCal(); renderList(); });

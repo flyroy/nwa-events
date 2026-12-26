@@ -64,6 +64,9 @@ button{font:inherit;color:inherit}
 .add{margin-left:auto;min-height:32px;padding:2px 10px;border-radius:8px;border:1px solid var(--line);background:none;font-size:13px;cursor:pointer}
 .empty{padding:24px 16px;color:var(--mute)}
 
+.weeknav{display:flex;gap:10px;padding:16px}
+.weeknav button{flex:1;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:16px;font-weight:700;cursor:pointer}
+.weeknav button:disabled{opacity:.35;cursor:default}
 .foot{padding:16px 16px 40px}
 .foot p{margin:0 0 8px;font-size:14px}
 #stale{color:var(--mute)}

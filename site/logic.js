@@ -24,6 +24,16 @@ export function range(mode, anchor, end) {
   return { from: anchor, to: end || addDays(anchor, 89) };
 }
 
+// Move the current selection a week forward (dir 1) or back (dir -1).
+export function shiftWeek(sel, dir) {
+  const n = 7 * dir;
+  if (sel.mode === "range") {
+    const { from, to } = range("range", sel.anchor, sel.rangeEnd || undefined);
+    return { anchor: addDays(from, n), rangeEnd: addDays(to, n) };
+  }
+  return { anchor: addDays(sel.anchor, n), rangeEnd: undefined };
+}
+
 const dateOf = (s) => s.slice(0, 10);
 const timeOf = (s) => (s.length > 10 ? s.slice(11, 16) : "");
 

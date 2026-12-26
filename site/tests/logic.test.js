@@ -105,3 +105,11 @@ test("ics strips line breaks from urls", () => {
   const s = ics({ ...base, id: "x", title: "T", start: "2027-03-20T19:30", kind: "single", url: "https://x\r\nATTENDEE:evil" });
   assert.doesNotMatch(s, /\r\nATTENDEE/);
 });
+
+import { shiftWeek } from "../logic.js";
+test("next and previous week move the selection by 7 days", () => {
+  assert.deepEqual(shiftWeek({ mode: "week", anchor: "2027-01-13" }, 1), { anchor: "2027-01-20", rangeEnd: undefined });
+  assert.deepEqual(shiftWeek({ mode: "weekend", anchor: "2027-01-13" }, -1), { anchor: "2027-01-06", rangeEnd: undefined });
+  assert.deepEqual(shiftWeek({ mode: "range", anchor: "2027-01-01", rangeEnd: "2027-01-10" }, 1), { anchor: "2027-01-08", rangeEnd: "2027-01-17" });
+  assert.deepEqual(shiftWeek({ mode: "range", anchor: "2027-01-01", rangeEnd: null }, 1), { anchor: "2027-01-08", rangeEnd: "2027-04-07" });
+});
