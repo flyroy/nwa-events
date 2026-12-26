@@ -65,3 +65,57 @@ def test_ticketmaster_missing_key_raises(monkeypatch):
     monkeypatch.delenv("TICKETMASTER_API_KEY", raising=False)
     with pytest.raises(ReaderError):
         READERS["ticketmaster"]({"name": "tm", "method": "ticketmaster", "params": {}}, lambda u: "{}", today=date(2027, 1, 1))
+
+
+def test_ace_reader():
+    src = {"name": "wac", "url": "https://waltonartscenter.org/ace-api/events", "method": "ace", "town": "Fayetteville"}
+    seen = []
+    out = READERS["ace"](src, lambda u: (seen.append(u), (FIX / "ace.json").read_text())[1], today=date(2027, 1, 1))
+    assert [e.title for e in out] == ["Dover Quartet"]
+    e = out[0]
+    assert e.start == "2027-01-07T19:00:00" and e.venue == "Walton Arts Center"
+    assert e.url == "https://waltonartscenter.org/link/abc.aspx?epslanguage=en&performanceId=33316"
+    assert e.town == "Fayetteville"
+    assert "startDate=2027-01-01" in seen[0] and "endDate=2027-06-30" in seen[0]
+
+
+def test_communico_reader_keeps_adult_only():
+    src = {"name": "faylib", "method": "communico", "params": {"base": "https://faylib.libnet.info"}, "town": "Fayetteville"}
+    seen = []
+    out = READERS["communico"](src, lambda u: (seen.append(u), (FIX / "communico.json").read_text())[1], today=date(2027, 1, 1))
+    assert [e.title for e in out] == ["Books & Brews (Flyway Brewing Co.)"]
+    e = out[0]
+    assert e.start == "2027-01-06T18:00:00" and e.end == "2027-01-06T19:00:00"
+    assert e.venue == "Flyway Brewing Company" and e.category_hint == "Talks & Classes"
+    assert "eeventcaldata" in seen[0] and "2027-01-01" in seen[0]
+
+
+def test_jsonld_unknown_town_kept_as_text():
+    html = """<script type="application/ld+json">{"@type":"SportsEvent","name":"Arkansas at Vanderbilt","startDate":"2027-01-05T20:00",
+    "location":{"@type":"Place","name":"Nashville, Tenn.","address":"Nashville, Tenn."}}</script>"""
+    src = {"name": "rz", "url": "https://x", "method": "jsonld", "town": "Fayetteville"}
+    out = READERS["jsonld"](src, lambda u: html, today=date(2027, 1, 1))
+    assert out[0].town == "Nashville, Tenn."
+
+
+def test_jsonld_place_name_with_town():
+    html = """<script type="application/ld+json">{"@type":"SportsEvent","name":"Arkansas vs. ULM","startDate":"2027-01-05T18:30",
+    "location":{"@type":"Place","name":"Fayetteville, Ark."}}</script>"""
+    out = READERS["jsonld"]({"name": "rz", "url": "https://x", "method": "jsonld", "town": "Fayetteville"}, lambda u: html, today=date(2027, 1, 1))
+    assert out[0].town == "Fayetteville"
+
+
+def test_communico_strips_registration_star():
+    import json as _j
+    data = [{"id": "9", "title": "CFI Orientation: Audio Studio * ", "raw_start_time": "2027-01-22 09:30:00", "agesArray": ["Adult"], "location": "FPL"}]
+    out = READERS["communico"]({"name": "l", "method": "communico", "params": {"base": "https://b"}, "town": "Fayetteville"},
+                               lambda u: _j.dumps(data), today=date(2027, 1, 1))
+    assert out[0].title == "CFI Orientation: Audio Studio"
+
+
+
+def test_jsonld_keeps_running_event_and_item_lists():
+    html = """<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ItemList","itemListElement":[
+    {"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Christmas Dinner Show","startDate":"2026-11-10","endDate":"2027-01-02"}}]}]}</script>"""
+    out = READERS["jsonld"]({"name": "b", "url": "https://x", "method": "jsonld", "town": "Branson"}, lambda u: html, today=date(2026, 12, 26))
+    assert [e.title for e in out] == ["Christmas Dinner Show"]

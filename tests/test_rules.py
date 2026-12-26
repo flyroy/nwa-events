@@ -135,3 +135,31 @@ def test_kids_keyword_with_keep_keyword_goes_to_classifier():
 def test_category_hint_exact_label():
     kept, _ = run([raw("Something Unusual", hint="Art & Museums")])
     assert kept[0].category == "Art & Museums"
+
+
+def test_classifier_short_result_keeps_events():
+    kept, _ = run([raw("Open Studio Night"), raw("Gallery Stroll Evening")], classify=lambda items: [])
+    assert len(kept) == 2 and all(e.category for e in kept)
+
+
+def test_daily_museum_tours_excluded():
+    kept, _ = run([raw("Drop-in Tour: Collection Highlights", venue="Crystal Bridges", town="Bentonville")])
+    assert kept == []
+
+
+def test_library_routine_services_excluded():
+    titles = ["ESL for Beginner, Intermediate & Advanced Levels", "Citizenship Class", "Clases de GED",
+              "Volunteer Genealogy Assistance with DAR Members", "Bookmobile Stop – Grandview Apartments"]
+    kept, _ = run([raw(t, venue="Fayetteville Public Library", town="Fayetteville") for t in titles])
+    assert kept == []
+
+
+def test_source_category_used_when_no_other_rule():
+    kept, _ = apply_rules([raw("Arkansas vs. Tennessee", source="rz", town="Fayetteville")],
+                          {"rz": {"town": "Fayetteville", "category": "Sports"}}, classify=FakeClassify())
+    assert kept[0].category == "Sports"
+
+
+def test_razorback_away_games_without_location_excluded():
+    kept, _ = run([raw("Arkansas at NCAA Regionals", town="Fayetteville"), raw("Arkansas vs. Missouri", venue="Bud Walton Arena", town="Fayetteville")])
+    assert [e.title for e in kept] == ["Arkansas vs. Missouri"]

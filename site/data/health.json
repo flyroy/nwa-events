@@ -1,0 +1,797 @@
+{
+ "sources": {
+  "wac": {
+   "status": "ok",
+   "count": 82,
+   "good_count": 82,
+   "last_ok": "2026-12-26",
+   "error": null
+  },
+  "faylib": {
+   "status": "ok",
+   "count": 246,
+   "good_count": 246,
+   "last_ok": "2026-12-26",
+   "error": null
+  },
+  "razorbacks-mbb": {
+   "status": "ok",
+   "count": 24,
+   "good_count": 24,
+   "last_ok": "2026-12-26",
+   "error": null
+  },
+  "razorbacks-wbb": {
+   "status": "ok",
+   "count": 19,
+   "good_count": 19,
+   "last_ok": "2026-12-26",
+   "error": null
+  },
+  "visit-bentonville": {
+   "status": "ok",
+   "count": 6,
+   "good_count": 6,
+   "last_ok": "2026-12-26",
+   "error": null
+  },
+  "eureka-springs": {
+   "status": "ok",
+   "count": 30,
+   "good_count": 30,
+   "last_ok": "2026-12-26",
+   "error": null
+  },
+  "branson-featured": {
+   "status": "ok",
+   "count": 10,
+   "good_count": 10,
+   "last_ok": "2026-12-26",
+   "error": null
+  }
+ },
+ "generated": "2026-12-26T10:47",
+ "event_count": 207,
+ "dropped": [
+  {
+   "title": "Volunteer Genealogy Assistance with DAR Members",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Citizenship Class",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Clases de GED",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Bookmobile Stop – Grand Village at Clear Creek",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Bookmobile Stop – Wedington Place Senior Apartments",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Bookmobile Stop – Hillcrest Towers",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Volunteer Genealogy Assistance with DAR Members",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Bookmobile Stop – Fayetteville Senior Center",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Bookmobile Stop – Arkansas Veterans Home",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Bookmobile Stop – Butterfield Trail Village",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Citizenship Class",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Clases de GED",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Bookmobile Stop – The Langford",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Citizenship Class",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Clases de GED",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Volunteer Genealogy Assistance with DAR Members",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Citizenship Class",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Clases de GED",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Citizenship Class",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Clases de GED",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Citizenship Class",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Clases de GED",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Citizenship Class",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Clases de GED",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Citizenship Class",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Clases de GED",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Citizenship Class",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Clases de GED",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Citizenship Class",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Clases de GED",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Clases de GED",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Clases de GED",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Citizenship Class",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Clases de GED",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Citizenship Class",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Clases de GED",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Citizenship Class",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Clases de GED",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Clases de GED",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
+   "title": "Arkansas at NCAA Final Four",
+   "source": "razorbacks-mbb",
+   "reason": "outside area"
+  },
+  {
+   "title": "Arkansas at South Carolina",
+   "source": "razorbacks-mbb",
+   "reason": "outside area"
+  },
+  {
+   "title": "Arkansas at Texas A&M",
+   "source": "razorbacks-mbb",
+   "reason": "outside area"
+  },
+  {
+   "title": "Arkansas at Tennessee",
+   "source": "razorbacks-mbb",
+   "reason": "outside area"
+  },
+  {
+   "title": "Arkansas at Texas",
+   "source": "razorbacks-mbb",
+   "reason": "outside area"
+  },
+  {
+   "title": "Arkansas at Vanderbilt",
+   "source": "razorbacks-mbb",
+   "reason": "outside area"
+  },
+  {
+   "title": "Arkansas at Alabama",
+   "source": "razorbacks-mbb",
+   "reason": "outside area"
+  },
+  {
+   "title": "Arkansas at Kentucky",
+   "source": "razorbacks-mbb",
+   "reason": "outside area"
+  },
+  {
+   "title": "Arkansas at Missouri",
+   "source": "razorbacks-mbb",
+   "reason": "outside area"
+  },
+  {
+   "title": "Arkansas at LSU",
+   "source": "razorbacks-mbb",
+   "reason": "outside area"
+  },
+  {
+   "title": "Arkansas at SEC Tournament",
+   "source": "razorbacks-mbb",
+   "reason": "outside area"
+  },
+  {
+   "title": "Arkansas at NCAA Final Four",
+   "source": "razorbacks-mbb",
+   "reason": "outside area"
+  },
+  {
+   "title": "Arkansas at SEC Tournament",
+   "source": "razorbacks-wbb",
+   "reason": "outside area"
+  },
+  {
+   "title": "Arkansas at Vanderbilt",
+   "source": "razorbacks-wbb",
+   "reason": "outside area"
+  },
+  {
+   "title": "Arkansas at South Carolina",
+   "source": "razorbacks-wbb",
+   "reason": "outside area"
+  },
+  {
+   "title": "Arkansas at Kentucky",
+   "source": "razorbacks-wbb",
+   "reason": "outside area"
+  },
+  {
+   "title": "Arkansas at Georgia",
+   "source": "razorbacks-wbb",
+   "reason": "outside area"
+  },
+  {
+   "title": "Arkansas at Auburn",
+   "source": "razorbacks-wbb",
+   "reason": "outside area"
+  },
+  {
+   "title": "Arkansas at Texas",
+   "source": "razorbacks-wbb",
+   "reason": "outside area"
+  },
+  {
+   "title": "Arkansas at Missouri",
+   "source": "razorbacks-wbb",
+   "reason": "outside area"
+  },
+  {
+   "title": "Arkansas at Mississippi State",
+   "source": "razorbacks-wbb",
+   "reason": "outside area"
+  },
+  {
+   "title": "Arkansas at SEC Tournament",
+   "source": "razorbacks-wbb",
+   "reason": "outside area"
+  },
+  {
+   "title": "Storytime! Coyote Christmas: A Lakota Story",
+   "source": "visit-bentonville",
+   "reason": "kids (storytime)"
+  },
+  {
+   "title": "Trivia Night!",
+   "source": "visit-bentonville",
+   "reason": "trivia"
+  },
+  {
+   "title": "Trivia Night at the Gravel Bar at Wanderoo Lodge",
+   "source": "eureka-springs",
+   "reason": "trivia"
+  }
+ ]
+}

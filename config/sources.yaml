@@ -1,0 +1,170 @@
+# Where events come from. Checked 26 Dec 2026.
+# method: ace | communico | ical | jsonld | ticketmaster | ai
+# render: true = page only shows events after JavaScript runs (headless browser)
+# venue: true = the venue's own site (its link is preferred when merging duplicates)
+# label = name shown on the page if this source is out of date
+sources:
+  # --- Northwest Arkansas: venues ---
+  - name: wac
+    label: Walton Arts Center
+    url: https://waltonartscenter.org/ace-api/events
+    method: ace
+    town: Fayetteville
+    venue: true
+  - name: sona
+    label: SoNA
+    url: https://www.sonamusic.org/2026-27-season-subscriber-series
+    method: ai
+    town: Fayetteville
+    venue: true
+    note: Update the season URL each summer (e.g. 2027-28-season-subscriber-series).
+  - name: sona-special
+    label: SoNA special events
+    url: https://www.sonamusic.org/special-events-1
+    method: ai
+    town: Fayetteville
+    venue: true
+  - name: amp
+    label: Walmart AMP
+    url: https://walmartamp.com/calendar
+    method: ai
+    render: true
+    town: Rogers
+    venue: true
+  - name: crystal-bridges
+    label: Crystal Bridges
+    url: https://crystalbridges.org/calendar
+    method: ai
+    town: Bentonville
+    venue: true
+  - name: momentary
+    label: The Momentary
+    url: https://themomentary.org/calendar/
+    method: ai
+    town: Bentonville
+    venue: true
+  - name: theatresquared
+    label: TheatreSquared
+    url: https://www.theatre2.org/events
+    method: ai
+    render: true
+    town: Fayetteville
+    venue: true
+  - name: georges
+    label: George's Majestic Lounge
+    url: https://georgesmajesticlounge.com/shows/
+    method: ai
+    town: Fayetteville
+    venue: true
+  - name: faylib
+    label: Fayetteville Public Library
+    method: communico
+    params: {base: "https://faylib.libnet.info"}
+    town: Fayetteville
+    venue: true
+  - name: razorbacks-mbb
+    category: Sports
+    label: Razorbacks men's basketball
+    url: https://arkansasrazorbacks.com/sports/m-baskbl/schedule/season/2026-27
+    method: jsonld
+    town: Fayetteville
+    note: Away games drop out (their towns are outside the area). Update the season each fall.
+  - name: razorbacks-wbb
+    category: Sports
+    label: Razorbacks women's basketball
+    url: https://arkansasrazorbacks.com/sports/w-baskbl/schedule/season/2026-27
+    method: jsonld
+    town: Fayetteville
+
+  # --- Northwest Arkansas: area calendars ---
+  - name: visit-bentonville
+    label: Visit Bentonville
+    url: https://www.visitbentonville.com/
+    method: jsonld
+    town: Bentonville
+  - name: downtown-bentonville
+    label: Downtown Bentonville
+    url: https://downtownbentonville.org/events/calendar
+    method: ai
+    town: Bentonville
+
+  # --- Farther afield ---
+  - name: eureka-springs
+    label: Eureka Springs
+    url: https://www.visiteurekasprings.com/events/?ical=1
+    method: ical
+    town: Eureka Springs
+  - name: branson
+    label: Explore Branson
+    url: https://www.explorebranson.com/events-branson/
+    method: ai
+    render: true
+    town: Branson
+  - name: branson-featured
+    label: Explore Branson (featured)
+    url: https://www.explorebranson.com/
+    method: jsonld
+    town: Branson
+  - name: bok-center
+    label: BOK Center
+    url: https://www.bokcenter.com/events
+    method: ai
+    town: Tulsa
+    venue: true
+  - name: tulsa-pac
+    label: Tulsa PAC
+    url: https://www.tulsapac.com/events
+    method: ai
+    render: true
+    town: Tulsa
+    venue: true
+
+  # --- Ticketmaster: turned off. Justin passed on it (its developer accounts need a company email).
+  # The reader still works; set enabled: true and add TICKETMASTER_API_KEY to switch it on. ---
+  - name: tm-rogers
+    enabled: false
+    label: Ticketmaster (NWA)
+    method: ticketmaster
+    params: {latlong: "36.3320,-94.1185", radius: 40}
+  - name: tm-tulsa
+    enabled: false
+    label: Ticketmaster (Tulsa)
+    method: ticketmaster
+    params: {latlong: "36.1540,-95.9928", radius: 15}
+  - name: tm-branson
+    enabled: false
+    label: Ticketmaster (Branson)
+    method: ticketmaster
+    params: {latlong: "36.6437,-93.2185", radius: 15}
+  - name: tm-fort-smith
+    enabled: false
+    label: Ticketmaster (Fort Smith)
+    method: ticketmaster
+    params: {latlong: "35.3859,-94.3985", radius: 15}
+
+  # --- Checked and left out ---
+  - name: experience-fayetteville
+    url: https://www.experiencefayetteville.com/events/
+    method: ai
+    enabled: false
+    note: Shows a "verify you are human" check to automated visits. Not worked around.
+  - name: destination-rogers
+    url: https://www.destinationrogers.com/events/
+    method: ai
+    enabled: false
+    note: Blocks automated visits (403 / timeout).
+  - name: botanical-garden
+    url: https://bgozarks.org/calendar/
+    method: ai
+    enabled: false
+    note: Calendar sits in a ticketing portal that refuses automated visits.
+  - name: amazeum
+    url: https://www.amazeum.org/events
+    method: ai
+    enabled: false
+    note: Children's museum; nearly all events would be excluded by the rules.
+  - name: fort-smith
+    url: https://www.fortsmithconventioncenter.com/events
+    method: ai
+    enabled: false
+    note: Refuses automated visits. No readable Fort Smith calendar found yet.

@@ -115,6 +115,8 @@ def apply_rules(raws: list[RawEvent], source_defaults: dict, classify=ai.classif
             drop(raw, f"church ({hit_church})" if hit_church else f"kids ({hit_kids})")
             continue
         cat = None if (hit_church or hit_kids) else _category(rules, raw)
+        if not cat and not (hit_church or hit_kids):
+            cat = (source_defaults.get(raw.source) or {}).get("category")
         if cat:
             ev.category = cat
             kept.append((raw, ev))
@@ -124,7 +126,9 @@ def apply_rules(raws: list[RawEvent], source_defaults: dict, classify=ai.classif
     if unclear:
         items = [{"title": r.title, "venue": r.venue, "town": e.town, "description": (r.description or "")[:300]}
                  for r, e in unclear]
-        results = classify(items)
+        results = list(classify(items) or [])
+        if len(results) != len(unclear):
+            results = [{"exclude": False, "reason": "", "category": None} for _ in unclear]
         for (raw, ev), res in zip(unclear, results):
             if res.get("exclude"):
                 drop(raw, f"ai: {res.get('reason', '')}".strip())

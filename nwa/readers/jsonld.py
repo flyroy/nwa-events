@@ -55,7 +55,12 @@ def read(source: dict, fetch, today: date) -> list[RawEvent]:
         venue = town = None
         if isinstance(loc, dict):
             venue = _text(loc.get("name")) or None
-            town = _town_from_address(loc.get("address"))
+            addr = loc.get("address")
+            town = _town_from_address(addr) or _town_from_address(venue)
+            if not town and isinstance(addr, str) and addr.strip():
+                town = addr.strip()  # unknown place: rules will drop it as outside the area
+            elif not town and venue and "," in venue:
+                town = venue
         all_day = len(start) == 10
         out.append(
             RawEvent(
@@ -70,4 +75,4 @@ def read(source: dict, fetch, today: date) -> list[RawEvent]:
                 source=source["name"],
             )
         )
-    return [e for e in out if e.title and e.start[:10] >= today.isoformat()]
+    return [e for e in out if e.title and (e.end or e.start)[:10] >= today.isoformat()]

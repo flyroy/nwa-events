@@ -106,3 +106,13 @@ default_category: Festivals & Markets
 overrides:
   - match: "amazeum after dark"
     category: Food & Drink
+  - match: "^drop-in tour"
+    exclude: true
+  - match: "^(exhibition|highlights?|docent|guided) tour\\b"
+    exclude: true
+  # Library routine services (not events)
+  - match: "\\besl\\b|english as a second language|citizenship|\\bged\\b|clases de|genealogy assistance|bookmobile|tax help|tech help|job help"
+    exclude: true
+  # Razorbacks away games whose location isn't listed yet
+  - match: "^arkansas at "
+    exclude: true

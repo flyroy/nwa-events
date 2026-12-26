@@ -1,0 +1,4194 @@
+{
+ "generated": "2026-12-26T10:47",
+ "events": [
+  {
+   "id": "fdddc20202fa",
+   "title": "Comedy Jamboree",
+   "start": "2026-02-11",
+   "end": "2027-01-02",
+   "all_day": true,
+   "venue": "Comedy Jamboree",
+   "town": "Branson",
+   "ring": "far",
+   "miles": 85,
+   "category": "Theater & Comedy",
+   "url": "https://www.explorebranson.com/event/comedy-jamboree/5430/",
+   "sources": [
+    "branson-featured"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "ongoing",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "cde5290a0de9",
+   "title": "Grand Jubilee",
+   "start": "2026-03-03",
+   "end": "2026-12-30",
+   "all_day": true,
+   "venue": "Grand Country Music Hall",
+   "town": "Branson",
+   "ring": "far",
+   "miles": 85,
+   "category": "Music & Symphony",
+   "url": "https://www.explorebranson.com/event/grand-jubilee/5505/",
+   "sources": [
+    "branson-featured"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "ongoing",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "99df1fc98e0c",
+   "title": "Opposites Abstract: A Mo Willems Exhibit",
+   "start": "2026-05-23",
+   "end": "2027-01-03",
+   "all_day": true,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://www.visitbentonville.com/event/opposites-abstract%3a-a-mo-willems-exhibit/10451/",
+   "sources": [
+    "visit-bentonville"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "ongoing",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "e37af17be416",
+   "title": "Grandma Moses: A Good Day’s Work",
+   "start": "2026-09-12",
+   "end": "2027-03-29",
+   "all_day": true,
+   "venue": "Crystal Bridges Museum of American Art",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://www.visitbentonville.com/event/grandma-moses%3a-a-good-day%e2%80%99s-work/10624/",
+   "sources": [
+    "visit-bentonville"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "ongoing",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "90a9ecab4508",
+   "title": "Branson's Christmas Wonderland",
+   "start": "2026-11-01",
+   "end": "2026-12-31",
+   "all_day": true,
+   "venue": "King's Castle Theatre",
+   "town": "Branson",
+   "ring": "far",
+   "miles": 85,
+   "category": "Festivals & Markets",
+   "url": "https://www.explorebranson.com/event/bransons-christmas-wonderland/5385/",
+   "sources": [
+    "branson-featured"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "ongoing",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "7009ad4cd2a4",
+   "title": "\"Let There Be Lights!\" Animals Sights & Christmas Lights",
+   "start": "2026-11-01",
+   "end": "2027-01-04",
+   "all_day": true,
+   "venue": "Branson's Promised Land Zoo",
+   "town": "Branson",
+   "ring": "far",
+   "miles": 85,
+   "category": "Festivals & Markets",
+   "url": "https://www.explorebranson.com/event/let-there-be-lights!-animals-sights-%26-christmas-lights/5585/",
+   "sources": [
+    "branson-featured"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "ongoing",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "1176f75cb82a",
+   "title": "Lights of Joy Christmas Drive Thru",
+   "start": "2026-11-01",
+   "end": "2027-01-03",
+   "all_day": true,
+   "venue": "Lights of Joy (Christmas Lights Drive-Through Display)",
+   "town": "Branson",
+   "ring": "far",
+   "miles": 85,
+   "category": "Festivals & Markets",
+   "url": "https://www.explorebranson.com/event/lights-of-joy-christmas-drive-thru/6024/",
+   "sources": [
+    "branson-featured"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "ongoing",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b9b8f02c8f8d",
+   "title": "Shepherd of the Hills Trail of Lights",
+   "start": "2026-11-06",
+   "end": "2027-01-02",
+   "all_day": true,
+   "venue": "Shepherd of the Hills",
+   "town": "Branson",
+   "ring": "far",
+   "miles": 85,
+   "category": "Outdoors",
+   "url": "https://www.explorebranson.com/event/shepherd-of-the-hills-trail-of-lights/5208/",
+   "sources": [
+    "branson-featured"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "ongoing",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "da5706b5eb8a",
+   "title": "Bentonville Farmers Market - Indoor Season",
+   "start": "2026-11-07",
+   "end": "2027-03-20",
+   "all_day": true,
+   "venue": "Record",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Festivals & Markets",
+   "url": "https://www.visitbentonville.com/event/bentonville-farmers-market-indoor-season/11012/",
+   "sources": [
+    "visit-bentonville"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "ongoing",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "693a43285dfb",
+   "title": "Christmas at Dolly Parton's Stampede Dinner Attraction",
+   "start": "2026-11-09",
+   "end": "2027-01-03",
+   "all_day": true,
+   "venue": "Dolly Parton's Stampede Dinner Attraction",
+   "town": "Branson",
+   "ring": "far",
+   "miles": 85,
+   "category": "Food & Drink",
+   "url": "https://www.explorebranson.com/event/christmas-at-dolly-partons-stampede-dinner-attraction/6075/",
+   "sources": [
+    "branson-featured"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "ongoing",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "3ebe0329122c",
+   "title": "An Old Trail Christmas Dinner Show",
+   "start": "2026-11-10",
+   "end": "2027-01-02",
+   "all_day": true,
+   "venue": "Shepherd of the Hills",
+   "town": "Branson",
+   "ring": "far",
+   "miles": 85,
+   "category": "Food & Drink",
+   "url": "https://www.explorebranson.com/event/an-old-trail-christmas-dinner-show/6073/",
+   "sources": [
+    "branson-featured"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "ongoing",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "4f4b1b970edd",
+   "title": "THE POLAR EXPRESS Train Ride",
+   "start": "2026-11-12",
+   "end": "2027-01-02",
+   "all_day": true,
+   "venue": "Branson Scenic Railway",
+   "town": "Branson",
+   "ring": "far",
+   "miles": 85,
+   "category": "Outdoors",
+   "url": "https://www.explorebranson.com/event/the-polar-express-train-ride/5293/",
+   "sources": [
+    "branson-featured"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "ongoing",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "e0e19e422aad",
+   "title": "The Rink at Lawrence Plaza",
+   "start": "2026-11-21",
+   "end": "2027-02-14",
+   "all_day": true,
+   "venue": "Lawrence Plaza",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Outdoors",
+   "url": "https://www.visitbentonville.com/event/the-rink-at-lawrence-plaza/11165/",
+   "sources": [
+    "visit-bentonville"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "ongoing",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "079df48ebf24",
+   "title": "Fritzmas",
+   "start": "2026-12-03",
+   "end": "2026-12-31",
+   "all_day": true,
+   "venue": "Fritz's Adventure, LLC.",
+   "town": "Branson",
+   "ring": "far",
+   "miles": 85,
+   "category": "Festivals & Markets",
+   "url": "https://www.explorebranson.com/event/fritzmas/6103/",
+   "sources": [
+    "branson-featured"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "ongoing",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b2969703baf4",
+   "title": "Jonivan Jones Live at Gotahold Brewing",
+   "start": "2026-12-26T17:00",
+   "end": "2026-12-26T19:30",
+   "all_day": false,
+   "venue": "Gotahold Brewing",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Food & Drink",
+   "url": "https://www.visiteurekasprings.com/event/jonivan-jones-live-at-gotahold-brewing-2/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "1b91d54aea22",
+   "title": "Intrigue Theater PORTAL – Transcending Magic in a one-of-a-kind Venue",
+   "start": "2026-12-26T17:45",
+   "end": "2026-12-26T19:45",
+   "all_day": false,
+   "venue": "Intrigue Theater",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Theater & Comedy",
+   "url": "https://www.visiteurekasprings.com/event/intrigue-theater-portal-transcending-magic-in-a-one-of-a-kind-venue/2026-12-26/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "6123610df947",
+   "title": "Christmas Lights Tram Tour",
+   "start": "2026-12-26T19:00",
+   "end": "2026-12-26T20:00",
+   "all_day": false,
+   "venue": "Eureka Springs",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Talks & Classes",
+   "url": "https://www.visiteurekasprings.com/event/christmas-lights-tram-tour/2026-12-26/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "3085669fa153",
+   "title": "Christmas with the Rosses",
+   "start": "2026-12-26T19:00",
+   "end": "2026-12-26T20:30",
+   "all_day": false,
+   "venue": "Melonlight Theater",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Theater & Comedy",
+   "url": "https://www.visiteurekasprings.com/event/christmas-with-the-rosses/2026-12-26/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "56a555fe06e9",
+   "title": "Sunday Sessions with Skye at Gravel Bar at Wanderoo Lodge",
+   "start": "2026-12-27T18:00",
+   "end": "2026-12-27T21:00",
+   "all_day": false,
+   "venue": "The Gravel Bar at Wanderoo",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://www.visiteurekasprings.com/event/sunday-sessions-with-skye-at-gravel-bar-at-wanderoo-lodge/2026-12-27/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "67301c534121",
+   "title": "Sprungbilly LIVE at the Gravel Bar at Wanderoo Lodge",
+   "start": "2026-12-28T18:00",
+   "end": "2026-12-28T21:00",
+   "all_day": false,
+   "venue": "The Gravel Bar at Wanderoo",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://www.visiteurekasprings.com/event/sprungbilly-live-at-the-gravel-bar-at-wanderoo-lodge/2026-12-28/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "20756186c118",
+   "title": "Arkansas vs. ULM",
+   "start": "2026-12-28T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Fayetteville, Ark.",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Sports",
+   "url": "https://arkansasrazorbacks.com/sports/w-baskbl/schedule/season/2026-27",
+   "sources": [
+    "razorbacks-wbb"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "729f37a8574f",
+   "title": "Arkansas vs. UT Rio Grande Valley",
+   "start": "2026-12-29T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Bud Walton Arena",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Sports",
+   "url": "https://arkansasrazorbacks.com/sports/m-baskbl/schedule/season/2026-27",
+   "sources": [
+    "razorbacks-mbb"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "4f1350975e3f",
+   "title": "Karaoke at the Gravel Bar at Wanderoo Lodge",
+   "start": "2026-12-29T19:00",
+   "end": "2026-12-29T21:00",
+   "all_day": false,
+   "venue": "The Gravel Bar at Wanderoo",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Food & Drink",
+   "url": "https://www.visiteurekasprings.com/event/karaoke-at-the-gravel-bar-at-wanderoo-lodge/2026-12-29/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "299ca2999233",
+   "title": "Christmas with the Rosses",
+   "start": "2026-12-30T19:00",
+   "end": "2026-12-30T20:30",
+   "all_day": false,
+   "venue": "Melonlight Theater",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Theater & Comedy",
+   "url": "https://www.visiteurekasprings.com/event/christmas-with-the-rosses/2026-12-30/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "2d8904a476a4",
+   "title": "Intrigue Theater – PERPLEXED: As Seen at Hollywood’s Members-Only Magic Castle",
+   "start": "2026-12-30T20:00",
+   "end": "2026-12-30T21:30",
+   "all_day": false,
+   "venue": "Intrigue Theater",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Theater & Comedy",
+   "url": "https://www.visiteurekasprings.com/event/intrigue-theater-perplexed-as-seen-at-hollywoods-members-only-magic-castle/2026-12-30/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "f701643aca5c",
+   "title": "New Year's Eve - March to August Live at Gotahold Brewing",
+   "start": "2026-12-31T17:00",
+   "end": "2026-12-31T19:30",
+   "all_day": false,
+   "venue": "Gotahold Brewing",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Food & Drink",
+   "url": "https://www.visiteurekasprings.com/event/new-years-eve-march-to-august-live-at-gotahold-brewing/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "ffa9d1a03967",
+   "title": "Los Roscoes LIVE at the Gravel Bar at Wanderoo Lodge",
+   "start": "2026-12-31T17:00",
+   "end": "2026-12-31T20:00",
+   "all_day": false,
+   "venue": "The Gravel Bar at Wanderoo",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://www.visiteurekasprings.com/event/los-roscoes-live-at-the-gravel-bar-at-wanderoo-lodge/2026-12-31/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "cbb97fc7650b",
+   "title": "Intrigue Theater PORTAL – Transcending Magic in a one-of-a-kind Venue",
+   "start": "2026-12-31T17:45",
+   "end": "2026-12-31T19:45",
+   "all_day": false,
+   "venue": "Intrigue Theater",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Theater & Comedy",
+   "url": "https://www.visiteurekasprings.com/event/intrigue-theater-portal-transcending-magic-in-a-one-of-a-kind-venue/2026-12-31/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "2a4e97ae5b1e",
+   "title": "Midnight in the Ozarks: New Year's Eve Party with Ultra Suede!",
+   "start": "2026-12-31T18:30",
+   "end": "2027-01-01T00:15",
+   "all_day": false,
+   "venue": "Inn of the Ozarks Convention Center",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://www.visiteurekasprings.com/event/new-years-eve-party-with-ultra-suede/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "bb5ca54647b4",
+   "title": "New Year's Eve at the Mansion",
+   "start": "2026-12-31T19:00",
+   "end": "2027-01-01T00:00",
+   "all_day": false,
+   "venue": "Lovell Estate",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://www.visiteurekasprings.com/event/new-years-eve-at-the-mansion/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9cfcf06c4796",
+   "title": "Wiggin Out New Years Eve at Eureka Live!",
+   "start": "2026-12-31T19:00",
+   "end": "2027-01-01T02:00",
+   "all_day": false,
+   "venue": "Eureka Live",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Theater & Comedy",
+   "url": "https://www.visiteurekasprings.com/event/60752/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b6131f544fb8",
+   "title": "New Year's at the Crescent Hotel",
+   "start": "2026-12-31T19:30",
+   "end": "2027-01-01T00:00",
+   "all_day": false,
+   "venue": "Crescent Hotel",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://www.visiteurekasprings.com/event/new-years-at-the-crescent-hotel/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "cf329b52fe0d",
+   "title": "New Year's Eve in Eureka Springs",
+   "start": "2026-12-31T20:00",
+   "end": "2027-01-01T00:15",
+   "all_day": false,
+   "venue": "Downtown",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://www.visiteurekasprings.com/event/52401/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "17ee395cd29e",
+   "title": "NYE at Missy's White Rabbit Lounge",
+   "start": "2026-12-31T20:00",
+   "end": "2027-01-01T01:00",
+   "all_day": false,
+   "venue": "Missy’s White Rabbit Lounge",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/nye-at-missys-white-rabbit-lounge/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "194d39838f06",
+   "title": "New Delhi Soiree with Pete, Dave, & Kara!",
+   "start": "2026-12-31T20:00",
+   "end": "2027-01-01T01:00",
+   "all_day": false,
+   "venue": "New Delhi",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://www.visiteurekasprings.com/event/new-delhi-soiree-with-pete-dave-kara/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "454320ab0aa6",
+   "title": "Big Joe & The Late Show",
+   "start": "2026-12-31T20:00",
+   "end": "2027-01-01T02:00",
+   "all_day": false,
+   "venue": "Rowdy Beaver Den",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Theater & Comedy",
+   "url": "https://www.visiteurekasprings.com/event/big-joe-the-late-show/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "a895c5d33908",
+   "title": "New Year's Eve with Jack Fancy at The Quarter",
+   "start": "2026-12-31T20:30",
+   "end": "2027-01-01T01:00",
+   "all_day": false,
+   "venue": "The Quarter",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://www.visiteurekasprings.com/event/new-years-eve-with-jack-fancy-at-the-quarter/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "65bb15c0f7eb",
+   "title": "New Year's Eve at Chelsea's!",
+   "start": "2026-12-31T21:00",
+   "end": "2027-01-01T02:00",
+   "all_day": false,
+   "venue": "Chelsea’s Corner Cafe",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/new-years-eve-at-chelseas/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "2d198ad4cc06",
+   "title": "Arkansas vs. Missouri",
+   "start": "2027-01-02T15:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Bud Walton Arena",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Sports",
+   "url": "https://arkansasrazorbacks.com/sports/m-baskbl/schedule/season/2026-27",
+   "sources": [
+    "razorbacks-mbb"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "6ddf5d815f2a",
+   "title": "Arkansas vs. Florida",
+   "start": "2027-01-03T13:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Fayetteville, Ark.",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Sports",
+   "url": "https://arkansasrazorbacks.com/sports/w-baskbl/schedule/season/2026-27",
+   "sources": [
+    "razorbacks-wbb"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "1293bb95ef0c",
+   "title": "Open Mic Night at Gotahold Brewing",
+   "start": "2027-01-03T16:00",
+   "end": "2027-01-03T18:00",
+   "all_day": false,
+   "venue": "Gotahold Brewing",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Food & Drink",
+   "url": "https://www.visiteurekasprings.com/event/open-mic-night-at-gotahold-brewing/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "326f8039af10",
+   "title": "Yoga @ FPL",
+   "start": "2027-01-04T18:00",
+   "end": "2027-01-04T19:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17922669",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "7cd3b4289752",
+   "title": "Mindfulness Meditation",
+   "start": "2027-01-05T17:30",
+   "end": "2027-04-20T17:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18223977",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "weekly",
+   "weekday": 1,
+   "dates": [
+    "2027-01-05",
+    "2027-01-12",
+    "2027-01-19",
+    "2027-01-26",
+    "2027-02-02",
+    "2027-02-09",
+    "2027-02-16",
+    "2027-02-23",
+    "2027-03-02",
+    "2027-03-09",
+    "2027-03-16",
+    "2027-03-23",
+    "2027-03-30",
+    "2027-04-06",
+    "2027-04-13",
+    "2027-04-20"
+   ]
+  },
+  {
+   "id": "bde3930dba74",
+   "title": "VariYoga Zen with Jen",
+   "start": "2027-01-06T10:00",
+   "end": "2027-01-06T11:15",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/16683029",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "8856297363a1",
+   "title": "Books & Brews (Flyway Brewing Co.)",
+   "start": "2027-01-06T18:00",
+   "end": "2027-01-06T19:00",
+   "all_day": false,
+   "venue": "Flyway Brewing Company",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18086146",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "d2b3764b41be",
+   "title": "Emerging Tech Breakfast Club – Fayetteville",
+   "start": "2027-01-07T08:30",
+   "end": "2027-03-25T08:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17922642",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "weekly",
+   "weekday": 3,
+   "dates": [
+    "2027-01-07",
+    "2027-01-14",
+    "2027-01-21",
+    "2027-01-28",
+    "2027-02-04",
+    "2027-02-11",
+    "2027-02-18",
+    "2027-02-25",
+    "2027-03-04",
+    "2027-03-11",
+    "2027-03-18",
+    "2027-03-25"
+   ]
+  },
+  {
+   "id": "e89beb00a60f",
+   "title": "CFI Learning Lab: 3D Printing (Ages 13+)",
+   "start": "2027-01-07T10:00",
+   "end": "2027-01-07T12:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17922688",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "e0ac97724cab",
+   "title": "Arkansas vs. Ole Miss",
+   "start": "2027-01-07T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Fayetteville, Ark.",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Sports",
+   "url": "https://arkansasrazorbacks.com/sports/w-baskbl/schedule/season/2026-27",
+   "sources": [
+    "razorbacks-wbb"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b6ab4bfccffc",
+   "title": "Dover Quartet",
+   "start": "2027-01-07T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://waltonartscenter.org/link/6510bbb636c84d91abb9d319478ecbce.aspx?epslanguage=en&performanceId=33316",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "2503ad6ebdc5",
+   "title": "Resume Help",
+   "start": "2027-01-08T10:00",
+   "end": "2027-01-08T12:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18109509",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "00d11e1994ff",
+   "title": "DIY Book Journals",
+   "start": "2027-01-09T10:00",
+   "end": "2027-01-09T12:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18110910",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "c21be6089d5e",
+   "title": "Arkansas vs. Alabama",
+   "start": "2027-01-09T13:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Bud Walton Arena",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Sports",
+   "url": "https://arkansasrazorbacks.com/sports/m-baskbl/schedule/season/2026-27",
+   "sources": [
+    "razorbacks-mbb"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "dcd6c8d698d7",
+   "title": "Library Card Bedazzling",
+   "start": "2027-01-09T14:00",
+   "end": "2027-01-09T16:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18110929",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "6282f30160ff",
+   "title": "Kings Day Kickoff",
+   "start": "2027-01-09T14:00",
+   "end": "2027-01-09T17:00",
+   "all_day": false,
+   "venue": "Crescent Hotel",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/kings-day-kickoff/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "25d58faa4230",
+   "title": "Haunted by  History",
+   "start": "2027-01-09T20:00",
+   "end": "2027-01-09T23:00",
+   "all_day": false,
+   "venue": "Eureka Springs Historical Museum",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Art & Museums",
+   "url": "https://www.visiteurekasprings.com/event/haunted-by-history/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "55402930324c",
+   "title": "Puzzle Swap",
+   "start": "2027-01-10T14:00",
+   "end": "2027-01-10T15:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/16859445",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "e2f6717eab61",
+   "title": "The Art of Cursive",
+   "start": "2027-01-10T14:00",
+   "end": "2027-01-10T15:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18105274",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "257b320a70e6",
+   "title": "Sip & Slow Stitch",
+   "start": "2027-01-10T15:00",
+   "end": "2027-01-10T16:00",
+   "all_day": false,
+   "venue": "Gotahold Brewing",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/sip-slow-stitch-2/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "fd75a338f6db",
+   "title": "ServSafe® Food Protection Manager Certification",
+   "start": "2027-01-11T10:00",
+   "end": "2027-01-11T16:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18105280",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "93d420b72c6b",
+   "title": "American Red Cross Blood Drive",
+   "start": "2027-01-11T12:30",
+   "end": "2027-01-11T17:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17882512",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "adc378caa040",
+   "title": "Book Talk",
+   "start": "2027-01-11T13:00",
+   "end": "2027-01-11T14:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18050565",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "efaa015d58fe",
+   "title": "Writer's Critique Group",
+   "start": "2027-01-11T17:30",
+   "end": "2027-01-11T19:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18105283",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "ba06e5eb0856",
+   "title": "Yoga @ FPL",
+   "start": "2027-01-11T18:00",
+   "end": "2027-01-11T19:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17922670",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "7ba19a9b0730",
+   "title": "CFI Workshop: The Wizarding World of 3D Printing",
+   "start": "2027-01-12T10:00",
+   "end": "2027-01-12T12:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18108907",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "0a016a9c1867",
+   "title": "ServSafe® Food Protection Manager Certification",
+   "start": "2027-01-12T10:00",
+   "end": "2027-01-12T16:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18105281",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "aca97e3bed90",
+   "title": "Books & Brews",
+   "start": "2027-01-12T18:00",
+   "end": "2027-01-12T19:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18065336",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "c778b6117a3c",
+   "title": "Genealogy Writing Workshop",
+   "start": "2027-01-13T12:30",
+   "end": "2027-01-13T14:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18105319",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "53ddf51d27d4",
+   "title": "Bad Art Night: Painting",
+   "start": "2027-01-13T17:00",
+   "end": "2027-01-13T19:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18105285",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "5330016768dc",
+   "title": "Understanding Human Trafficking",
+   "start": "2027-01-13T18:00",
+   "end": "2027-01-13T19:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18105300",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "2f4253dd0cbf",
+   "title": "Ozark Mountain Music Festival",
+   "start": "2027-01-14T00:00",
+   "end": "2027-01-14T23:59",
+   "all_day": false,
+   "venue": "Basin Park Hotel",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/ozark-mountain-music-festival/2027-01-14/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "83fff3f49add",
+   "title": "Crimes & Clues",
+   "start": "2027-01-14T09:30",
+   "end": "2027-01-14T11:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18110869",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "978248f3bacb",
+   "title": "CFI Learning Lab: Lasers (Ages 13+)",
+   "start": "2027-01-14T10:00",
+   "end": "2027-01-14T12:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18105491",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "249269627804",
+   "title": "Paint & Pints",
+   "start": "2027-01-14T17:00",
+   "end": "2027-01-14T19:00",
+   "all_day": false,
+   "venue": "Gotahold Brewing",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/paint-pints-3/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "1a29d4aac1b9",
+   "title": "Books, BITES & Crafts",
+   "start": "2027-01-14T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/bf615351ba4342d8a0d48b7631650687.aspx?epslanguage=en&performanceId=33768",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "055100ed20a9",
+   "title": "Starrlight Jazz Club: Huntertones",
+   "start": "2027-01-15T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://waltonartscenter.org/link/db0c6eff7a704884a76147be50dadccc.aspx?epslanguage=en&performanceId=33344",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "05d7b5a1a92c",
+   "title": "Beyond the Comfort Zone",
+   "start": "2027-01-16T14:00",
+   "end": "2027-01-16T15:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18105305",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "cba24207cfec",
+   "title": "El Book Club",
+   "start": "2027-01-16T14:00",
+   "end": "2027-01-16T15:00",
+   "all_day": false,
+   "venue": "Handshake",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17922741",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "1c7d0d817067",
+   "title": "Twilight in Concert",
+   "start": "2027-01-16T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://waltonartscenter.org/link/6712c467deb64b20a3bf1b4dccb1a9f7.aspx?epslanguage=en&performanceId=33399",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "a73a8a894a0d",
+   "title": "Arkansas vs. LSU",
+   "start": "2027-01-17T13:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Fayetteville, Ark.",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Sports",
+   "url": "https://arkansasrazorbacks.com/sports/w-baskbl/schedule/season/2026-27",
+   "sources": [
+    "razorbacks-wbb"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "a4d5b57ee5bf",
+   "title": "CFI Learning Lab: 3D Printing (Ages 13+)",
+   "start": "2027-01-19T17:30",
+   "end": "2027-01-19T19:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17890056",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "dbb40c556579",
+   "title": "Arkansas vs. Georgia",
+   "start": "2027-01-19T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Bud Walton Arena",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Sports",
+   "url": "https://arkansasrazorbacks.com/sports/m-baskbl/schedule/season/2026-27",
+   "sources": [
+    "razorbacks-mbb"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "5def3480d57f",
+   "title": "CFI Orientation: Video Studio",
+   "start": "2027-01-20T17:30",
+   "end": "2027-01-20T19:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18110143",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "440ba3e76574",
+   "title": "Find It, Fund It for Nonprofits",
+   "start": "2027-01-21T10:00",
+   "end": "2027-01-21T11:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18105310",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "160495c54659",
+   "title": "Community Coffee Hour",
+   "start": "2027-01-21T10:00",
+   "end": "2027-01-21T11:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18105343",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "7c629df40f26",
+   "title": "Charlie Berens",
+   "start": "2027-01-21T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/4a2fc9f2c8584a63af331dea1a40e954.aspx?epslanguage=en&performanceId=33726",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "441852159e56",
+   "title": "CreativeMornings/Fayetteville",
+   "start": "2027-01-22T07:45",
+   "end": "2027-01-22T09:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17682517",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "5422a49b24f7",
+   "title": "CFI Orientation: Audio Studio",
+   "start": "2027-01-22T09:30",
+   "end": "2027-01-22T11:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17976884",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "7e363110143b",
+   "title": "Bring Your Own Book (BYOB) Club",
+   "start": "2027-01-23T11:00",
+   "end": "2027-01-23T12:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18112098",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "f1891a411420",
+   "title": "Using American Quaker Records",
+   "start": "2027-01-23T14:00",
+   "end": "2027-01-23T15:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18105316",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "912699f2b633",
+   "title": "Conquer the Kitchen: When Life Gives You Lemons",
+   "start": "2027-01-23T14:00",
+   "end": "2027-01-23T16:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18105345",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "dca05b2aa5ce",
+   "title": "Yoga @ FPL",
+   "start": "2027-01-25T18:00",
+   "end": "2027-04-19T18:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17922671",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "weekly",
+   "weekday": 0,
+   "dates": [
+    "2027-01-25",
+    "2027-02-01",
+    "2027-02-08",
+    "2027-02-15",
+    "2027-02-22",
+    "2027-03-01",
+    "2027-03-08",
+    "2027-03-15",
+    "2027-03-22",
+    "2027-03-29",
+    "2027-04-05",
+    "2027-04-12",
+    "2027-04-19"
+   ]
+  },
+  {
+   "id": "4d9b99ba6d4e",
+   "title": "American Red Cross Blood Drive",
+   "start": "2027-01-26T11:00",
+   "end": "2027-01-26T17:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17156949",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "6b40729713b2",
+   "title": "Meteorites & Meteor-wrongs – Museum at the Library",
+   "start": "2027-01-26T15:30",
+   "end": "2027-01-26T17:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18179289",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "057c20eedd18",
+   "title": "CFI Learning Lab: Lasers (Ages 13+)",
+   "start": "2027-01-26T17:30",
+   "end": "2027-01-26T19:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18105493",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "45a1df8554ee",
+   "title": "Sleuth or Consequences",
+   "start": "2027-01-26T18:00",
+   "end": "2027-01-26T19:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18112154",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "21af325ea4df",
+   "title": "Arkansas vs. LSU",
+   "start": "2027-01-26T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Bud Walton Arena",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Sports",
+   "url": "https://arkansasrazorbacks.com/sports/m-baskbl/schedule/season/2026-27",
+   "sources": [
+    "razorbacks-mbb"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b2ccf53e9d7d",
+   "title": "Break Down Genealogy Brick Walls",
+   "start": "2027-01-27T03:00",
+   "end": "2027-01-27T16:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18199976",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "e9bf6592d6e5",
+   "title": "Qigong: Through the Seasons",
+   "start": "2027-01-27T18:00",
+   "end": "2027-01-27T19:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18105360",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "1ba05f4ea169",
+   "title": "The Pod Circle",
+   "start": "2027-01-28T18:00",
+   "end": "2027-01-28T19:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17758700",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "ec67d68243d0",
+   "title": "Arkansas vs. Mississippi State",
+   "start": "2027-01-28T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Fayetteville, Ark.",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Sports",
+   "url": "https://arkansasrazorbacks.com/sports/w-baskbl/schedule/season/2026-27",
+   "sources": [
+    "razorbacks-wbb"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "7ef16c901b05",
+   "title": "Entrepreneurial Law Project",
+   "start": "2027-01-29T12:00",
+   "end": "2027-01-29T15:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18111336",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "e5849396fcb1",
+   "title": "Resume Help",
+   "start": "2027-01-29T14:00",
+   "end": "2027-01-29T16:00",
+   "all_day": false,
+   "venue": "Sicarú Coffee",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18109510",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "51f331ad7fd7",
+   "title": "So You Want to Start a Book Club",
+   "start": "2027-01-30T14:00",
+   "end": "2027-01-30T15:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18105464",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "68e134a8a1c0",
+   "title": "STOMP",
+   "start": "2027-01-30T15:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/172a3947b4ba4347bfa27eea0123b0f7.aspx?epslanguage=en&performanceId=33534",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "71bc459bff46",
+   "title": "Arkansas vs. Mississippi State",
+   "start": "2027-01-30T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Bud Walton Arena",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Sports",
+   "url": "https://arkansasrazorbacks.com/sports/m-baskbl/schedule/season/2026-27",
+   "sources": [
+    "razorbacks-mbb"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "7308de177ec6",
+   "title": "Tales & Traditions – Ozark Devotional Folk Art",
+   "start": "2027-01-31T14:00",
+   "end": "2027-01-31T15:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18077773",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "26e128072d3c",
+   "title": "STOMP",
+   "start": "2027-01-31T14:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/172a3947b4ba4347bfa27eea0123b0f7.aspx?epslanguage=en&performanceId=33536",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "79ff358c2532",
+   "title": "Speed Friending",
+   "start": "2027-01-31T15:00",
+   "end": "2027-01-31T16:15",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18105369",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9e4903d5126c",
+   "title": "VariYoga Zen with Jen",
+   "start": "2027-02-03T10:00",
+   "end": "2027-02-03T11:15",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/16683030",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "2805f61383a9",
+   "title": "CFI Learning Lab: 3D Printing (Ages 13+)",
+   "start": "2027-02-04T10:00",
+   "end": "2027-02-04T12:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17922701",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "c95df4fa40bd",
+   "title": "Arkansas vs. Texas A&M",
+   "start": "2027-02-04T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Fayetteville, Ark.",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Sports",
+   "url": "https://arkansasrazorbacks.com/sports/w-baskbl/schedule/season/2026-27",
+   "sources": [
+    "razorbacks-wbb"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "a946065bb1e8",
+   "title": "CFI Orientation: Video Studio",
+   "start": "2027-02-05T09:30",
+   "end": "2027-02-05T11:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17977195",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "918084531bd9",
+   "title": "Hadestown",
+   "start": "2027-02-05T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/907c222fc4b94de1aaef9701c5886cb7.aspx?epslanguage=en&performanceId=33261",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "372e5ed30451",
+   "title": "Hadestown",
+   "start": "2027-02-06T14:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/907c222fc4b94de1aaef9701c5886cb7.aspx?epslanguage=en&performanceId=33262",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "8564234abb77",
+   "title": "Hadestown",
+   "start": "2027-02-07T14:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/907c222fc4b94de1aaef9701c5886cb7.aspx?epslanguage=en&performanceId=33264",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "33a1aee968dd",
+   "title": "ServSafe® Food Protection Manager Certification",
+   "start": "2027-02-08T10:00",
+   "end": "2027-02-08T16:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18117972",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "2db794f7298e",
+   "title": "ServSafe® Food Protection Manager Certification",
+   "start": "2027-02-09T10:00",
+   "end": "2027-02-09T16:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18117973",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "a21097b5a27f",
+   "title": "Beginning Beekeeping Classes",
+   "start": "2027-02-09T17:30",
+   "end": "2027-02-23T17:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18245921",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "weekly",
+   "weekday": 1,
+   "dates": [
+    "2027-02-09",
+    "2027-02-16",
+    "2027-02-23"
+   ]
+  },
+  {
+   "id": "fc517ea3e600",
+   "title": "Arkansas vs. Ole Miss",
+   "start": "2027-02-09T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Bud Walton Arena",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Sports",
+   "url": "https://arkansasrazorbacks.com/sports/m-baskbl/schedule/season/2026-27",
+   "sources": [
+    "razorbacks-mbb"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "5543d81468b1",
+   "title": "CFI Orientation: Audio Studio",
+   "start": "2027-02-10T17:30",
+   "end": "2027-02-10T19:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18064999",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "41b1f13194a1",
+   "title": "Arkansas vs. Oklahoma",
+   "start": "2027-02-11T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Fayetteville, Ark.",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Sports",
+   "url": "https://arkansasrazorbacks.com/sports/w-baskbl/schedule/season/2026-27",
+   "sources": [
+    "razorbacks-wbb"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "20b69fcf554f",
+   "title": "Entrepreneurial Law Project",
+   "start": "2027-02-12T12:00",
+   "end": "2027-02-12T15:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18111337",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "fe13584dcff7",
+   "title": "Arkansas vs. Alabama",
+   "start": "2027-02-14T14:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Fayetteville, Ark.",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Sports",
+   "url": "https://arkansasrazorbacks.com/sports/w-baskbl/schedule/season/2026-27",
+   "sources": [
+    "razorbacks-wbb"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "2a5324150c94",
+   "title": "CFI Learning Lab: 3D Printing (Ages 13+)",
+   "start": "2027-02-16T17:30",
+   "end": "2027-02-16T19:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17890136",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "2664d4a02dd9",
+   "title": "Arkansas vs. Auburn",
+   "start": "2027-02-16T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Bud Walton Arena",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Sports",
+   "url": "https://arkansasrazorbacks.com/sports/m-baskbl/schedule/season/2026-27",
+   "sources": [
+    "razorbacks-mbb"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "548459236f33",
+   "title": "CFI Orientation: Video Studio",
+   "start": "2027-02-17T17:30",
+   "end": "2027-02-17T19:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18080564",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b187d4e7ae5e",
+   "title": "Aquila Theatre’s Dr. Jekyll and Mr. Hyde",
+   "start": "2027-02-17T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Theater & Comedy",
+   "url": "https://waltonartscenter.org/link/244b0e65efdb442fa78c01458f4c2564.aspx?epslanguage=en&performanceId=33319",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "a2b94a2f01ae",
+   "title": "Starrlight Jazz Club: Noah Preminger Quartet",
+   "start": "2027-02-20T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://waltonartscenter.org/link/d4e71c1aa17a4d2a818c8a07c54aec23.aspx?epslanguage=en&performanceId=33347",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "d83b1f16f499",
+   "title": "SoNA: Fate & Triumph: Beethoven's Fifth",
+   "start": "2027-02-21T14:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://www.sonamusic.org/ticketed-performances/fate-triumph-beethovens-fifth",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "1458b30ba185",
+   "title": "Board Game Exchange",
+   "start": "2027-02-21T14:00",
+   "end": "2027-02-21T15:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18245816",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "5d1327cfeba3",
+   "title": "The Notebook",
+   "start": "2027-02-24T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32853",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "988f6b1808a7",
+   "title": "The Notebook",
+   "start": "2027-02-25T13:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32854",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "d43f95250410",
+   "title": "The Pod Circle",
+   "start": "2027-02-25T18:00",
+   "end": "2027-02-25T19:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17758701",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "383f3f4a41e0",
+   "title": "CreativeMornings/Fayetteville",
+   "start": "2027-02-26T07:45",
+   "end": "2027-02-26T09:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17682518",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "8ba6094ca1d0",
+   "title": "CFI Orientation: Audio Studio",
+   "start": "2027-02-26T09:30",
+   "end": "2027-02-26T11:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17976972",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "0c5b7a610673",
+   "title": "Entrepreneurial Law Project",
+   "start": "2027-02-26T12:00",
+   "end": "2027-02-26T15:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18111338",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "0eff4263de7d",
+   "title": "The Notebook Cocktail Class",
+   "start": "2027-02-26T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://waltonartscenter.org/link/47ca4c37f69a4fea8dcd078552cf3e70.aspx?epslanguage=en&performanceId=33094",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "499430cca5df",
+   "title": "Arkansas vs. Florida",
+   "start": "2027-02-27T14:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Bud Walton Arena",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Sports",
+   "url": "https://arkansasrazorbacks.com/sports/m-baskbl/schedule/season/2026-27",
+   "sources": [
+    "razorbacks-mbb"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "eb9066e53cc2",
+   "title": "The Notebook",
+   "start": "2027-02-27T14:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32857",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "3bff00ac6139",
+   "title": "Arkansas vs. Tennessee",
+   "start": "2027-02-28T14:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Fayetteville, Ark.",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Sports",
+   "url": "https://arkansasrazorbacks.com/sports/w-baskbl/schedule/season/2026-27",
+   "sources": [
+    "razorbacks-wbb"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "1bdc1a1a7f2a",
+   "title": "The Notebook",
+   "start": "2027-02-28T14:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32859",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "60108a7ff083",
+   "title": "VariYoga Zen with Jen",
+   "start": "2027-03-03T10:00",
+   "end": "2027-03-03T11:15",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/16683031",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b56a4ea26a5b",
+   "title": "CFI Learning Lab: 3D Printing (Ages 13+)",
+   "start": "2027-03-04T10:00",
+   "end": "2027-03-04T12:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17958092",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "2fa3540f57ca",
+   "title": "CFI Orientation: Video Studio",
+   "start": "2027-03-05T09:30",
+   "end": "2027-03-05T11:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17977228",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "4d7569280352",
+   "title": "Entrepreneurial Law Project",
+   "start": "2027-03-05T12:00",
+   "end": "2027-03-05T15:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18111339",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "ac87598b6f2d",
+   "title": "An Evening with Samara Joy",
+   "start": "2027-03-05T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/1618cb194b6048deb7a0111e09761242.aspx?epslanguage=en&performanceId=33493",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9299c09f27c0",
+   "title": "Arkansas vs. Oklahoma",
+   "start": "2027-03-06T11:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Bud Walton Arena",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Sports",
+   "url": "https://arkansasrazorbacks.com/sports/m-baskbl/schedule/season/2026-27",
+   "sources": [
+    "razorbacks-mbb"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "c22e5b694cee",
+   "title": "Long-Term Care Financial Education Workshop",
+   "start": "2027-03-06T13:00",
+   "end": "2027-03-06T14:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18243937",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "a4798ad08cc1",
+   "title": "CFI Orientation: Audio Studio",
+   "start": "2027-03-10T17:30",
+   "end": "2027-03-10T19:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18118011",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "090917546344",
+   "title": "Dr. Seuss’s The Cat in the Hat – Live on Stage!",
+   "start": "2027-03-10T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/81ea7d42f3ef44afb7fdad29c92e9aef.aspx?epslanguage=en&performanceId=33516",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "881fcf367797",
+   "title": "The Gruffalo",
+   "start": "2027-03-11T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/3069fc8afe2040109e55d47ec883e7a2.aspx?epslanguage=en&performanceId=33519",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "536152066735",
+   "title": "Piano Battle",
+   "start": "2027-03-12T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/de813b134c7c40ecab5991a692c36e25.aspx?epslanguage=en&performanceId=33328",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "0f6a1ba9c0ff",
+   "title": "Songbook Salon: Flying High: Big Band Canaries Who Soared",
+   "start": "2027-03-13T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://waltonartscenter.org/link/f61c35bb537942789d58fcbea9627da7.aspx?epslanguage=en&performanceId=33412",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "ebb1300ae472",
+   "title": "The Art of Cursive",
+   "start": "2027-03-14T14:00",
+   "end": "2027-03-14T15:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18105275",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "d185198b5ea0",
+   "title": "Cirque Kalabanté’s WOW (World of Words)",
+   "start": "2027-03-14T16:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/0dfbe3d14312427c97aafc08b9cece84.aspx?epslanguage=en&performanceId=33325",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b6a3fdb6a84e",
+   "title": "CFI Learning Lab: 3D Printing (Ages 13+)",
+   "start": "2027-03-16T17:30",
+   "end": "2027-03-16T19:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17890273",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "2c155c3297ef",
+   "title": "CFI Orientation: Video Studio",
+   "start": "2027-03-17T17:30",
+   "end": "2027-03-17T19:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18080586",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "4a3bcc5c8010",
+   "title": "Arkansas at NCAA 1st & 2nd Rds",
+   "start": "2027-03-18T00:00",
+   "end": null,
+   "all_day": false,
+   "venue": "TBA",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Sports",
+   "url": "https://arkansasrazorbacks.com/sports/m-baskbl/schedule/season/2026-27",
+   "sources": [
+    "razorbacks-mbb"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9055d7f2f7e5",
+   "title": "Entrepreneurial Law Project",
+   "start": "2027-03-19T12:00",
+   "end": "2027-03-19T15:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18111340",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "aebdef54a719",
+   "title": "American Red Cross Blood Drive",
+   "start": "2027-03-23T11:00",
+   "end": "2027-03-23T17:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17156950",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "52e0a5a740df",
+   "title": "Arkansas at NCAA Regionals",
+   "start": "2027-03-25T00:00",
+   "end": null,
+   "all_day": false,
+   "venue": "TBA",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Sports",
+   "url": "https://arkansasrazorbacks.com/sports/m-baskbl/schedule/season/2026-27",
+   "sources": [
+    "razorbacks-mbb"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "bd30e850f600",
+   "title": "The Pod Circle",
+   "start": "2027-03-25T18:00",
+   "end": "2027-03-25T19:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17758702",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "7b110d2d41bf",
+   "title": "CreativeMornings/Fayetteville",
+   "start": "2027-03-26T07:45",
+   "end": "2027-03-26T09:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17682519",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "12cfb0ea45f6",
+   "title": "CFI Orientation: Audio Studio",
+   "start": "2027-03-26T09:30",
+   "end": "2027-03-26T11:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17977011",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "986b42a873e4",
+   "title": "Chanticleer: A Cappella Classics",
+   "start": "2027-03-31T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/541fda44366040779f4dfc656ffe355c.aspx?epslanguage=en&performanceId=33322",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "2ef44a8391c5",
+   "title": "Tutti Frutti's The Boy Who Cried Wolf",
+   "start": "2027-04-01T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/2bf9de0247784adcbbf365b09dc83907.aspx?epslanguage=en&performanceId=33522",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "bb11f8db8721",
+   "title": "John Pizzarelli and Catherine Russell",
+   "start": "2027-04-02T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/19a8a6f0b0f74a9c96081772bd237f90.aspx?epslanguage=en&performanceId=33498",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "fe1a8870d30f",
+   "title": "West Street Live: Davina & the Vagabonds",
+   "start": "2027-04-03T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/8590de9a92554ddbbb2d119c6c6394a9.aspx?epslanguage=en&performanceId=33575",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "e3ea74e15ee9",
+   "title": "Parsons Dance",
+   "start": "2027-04-06T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Theater & Comedy",
+   "url": "https://waltonartscenter.org/link/8da724a513ea4e089ccd4ca6444b4c87.aspx?epslanguage=en&performanceId=33331",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "437502e0ca6a",
+   "title": "VariYoga Zen with Jen",
+   "start": "2027-04-07T10:00",
+   "end": "2027-04-07T11:15",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/16683032",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9e8505a70821",
+   "title": "Entrepreneurial Law Project",
+   "start": "2027-04-09T12:00",
+   "end": "2027-04-09T15:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18111341",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "d9e4c9a347e5",
+   "title": "SoNA: Eternal City: Pines of Rome",
+   "start": "2027-04-10T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://www.sonamusic.org/ticketed-performances/eternal-city-pines-of-rome",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "82461a860f8f",
+   "title": "Puzzle Swap",
+   "start": "2027-04-11T14:00",
+   "end": "2027-04-11T15:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/16859465",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "ce466e50a946",
+   "title": "The Sound of Music",
+   "start": "2027-04-13T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32839",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "da7a03c30c50",
+   "title": "The Sound of Music",
+   "start": "2027-04-14T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32840",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b2974e86ba4b",
+   "title": "The Sound of Music",
+   "start": "2027-04-15T13:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32841",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "6fc58ffdf7a4",
+   "title": "The Sound of Music",
+   "start": "2027-04-16T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32843",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "7a9d2650abfa",
+   "title": "The Sound of Music",
+   "start": "2027-04-17T14:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32844",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b2679f91cb5e",
+   "title": "The Sound of Music",
+   "start": "2027-04-18T14:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32846",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "126e3d70da9a",
+   "title": "The Pod Circle",
+   "start": "2027-04-22T18:00",
+   "end": "2027-04-22T19:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17758703",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "15b7080986c2",
+   "title": "CreativeMornings/Fayetteville",
+   "start": "2027-04-23T07:45",
+   "end": "2027-04-23T09:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/17682520",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "8d370a5cdfe0",
+   "title": "Entrepreneurial Law Project",
+   "start": "2027-04-23T12:00",
+   "end": "2027-04-23T15:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18111342",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9eea75bee89f",
+   "title": "Dusty Slay",
+   "start": "2027-04-23T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/aa56cc8e823e4bc69a42468dea78a71c.aspx?epslanguage=en&performanceId=33761",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "0871cbd45d3b",
+   "title": "Starrlight Jazz Club: Edward Simon Trio",
+   "start": "2027-04-23T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://waltonartscenter.org/link/466aa1cd445946948e54733b1221bf9f.aspx?epslanguage=en&performanceId=33350",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "97f51a191403",
+   "title": "West Street Live: Nashville Songwriters",
+   "start": "2027-04-24T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/989ca80058fd4c02abec6ff617b5f624.aspx?epslanguage=en&performanceId=33578",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "8c5f90321b87",
+   "title": "World on a String: Swinging Songs of Broadway",
+   "start": "2027-04-25T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Theater & Comedy",
+   "url": "https://waltonartscenter.org/link/7e499f7cef9e4766b62aa8eedc6797cc.aspx?epslanguage=en&performanceId=33402",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "11fef092f3be",
+   "title": "An Evening with David Sedaris",
+   "start": "2027-04-27T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/51be65a1d9984c7db4c5050521e41928.aspx?epslanguage=en&performanceId=33539",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9ec099f2caa4",
+   "title": "Kinky Boots Cocktail Class",
+   "start": "2027-04-30T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://waltonartscenter.org/link/6ab4524a78934984b56ef46a30728370.aspx?epslanguage=en&performanceId=33096",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "be1ecedf3348",
+   "title": "Kinky Boots",
+   "start": "2027-05-01T14:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/30567fcf2fa944da9585e2b0d0036b7b.aspx?epslanguage=en&performanceId=32849",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "f1c446f3dd69",
+   "title": "Kinky Boots",
+   "start": "2027-05-02T14:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/30567fcf2fa944da9585e2b0d0036b7b.aspx?epslanguage=en&performanceId=32851",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "75a9e78dfe96",
+   "title": "Songbook Salon: Let's Be Frank featuring Sachal Vasandani & The Christian Tamburr Trio",
+   "start": "2027-05-06T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/150a691a38d749769ece168097ec0b6f.aspx?epslanguage=en&performanceId=33409",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "a97126d7e939",
+   "title": "Operation Mincemeat: A New Musical",
+   "start": "2027-05-25T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Theater & Comedy",
+   "url": "https://waltonartscenter.org/link/8752e23ba4ed4023970fe835e602b636.aspx?epslanguage=en&performanceId=32879",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "c1227e16ad78",
+   "title": "Operation Mincemeat: A New Musical",
+   "start": "2027-05-26T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Theater & Comedy",
+   "url": "https://waltonartscenter.org/link/8752e23ba4ed4023970fe835e602b636.aspx?epslanguage=en&performanceId=32880",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "db954e85a431",
+   "title": "Operation Mincemeat: A New Musical",
+   "start": "2027-05-27T13:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Theater & Comedy",
+   "url": "https://waltonartscenter.org/link/8752e23ba4ed4023970fe835e602b636.aspx?epslanguage=en&performanceId=32881",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "5bf2339b88d0",
+   "title": "Operation Mincemeat: A New Musical",
+   "start": "2027-05-28T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Theater & Comedy",
+   "url": "https://waltonartscenter.org/link/8752e23ba4ed4023970fe835e602b636.aspx?epslanguage=en&performanceId=32883",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "13ac499243af",
+   "title": "Operation Mincemeat: A New Musical",
+   "start": "2027-05-29T14:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Theater & Comedy",
+   "url": "https://waltonartscenter.org/link/8752e23ba4ed4023970fe835e602b636.aspx?epslanguage=en&performanceId=32884",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "4ed5696a2bbb",
+   "title": "Operation Mincemeat: A New Musical",
+   "start": "2027-05-30T14:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Theater & Comedy",
+   "url": "https://waltonartscenter.org/link/8752e23ba4ed4023970fe835e602b636.aspx?epslanguage=en&performanceId=32886",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9fae976b365a",
+   "title": "Beetlejuice Cocktail Class",
+   "start": "2027-06-04T18:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://waltonartscenter.org/link/7d5292036c6443bfbc98b3337e5c2d78.aspx?epslanguage=en&performanceId=33099",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "1b66d6a57b7d",
+   "title": "Beetlejuice",
+   "start": "2027-06-05T14:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/66c073c614c946fb99ec9a0813d5cab2.aspx?epslanguage=en&performanceId=32889",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "0aecfb4b3ea7",
+   "title": "Beetlejuice",
+   "start": "2027-06-06T14:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/66c073c614c946fb99ec9a0813d5cab2.aspx?epslanguage=en&performanceId=32891",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "2a60efa7afb1",
+   "title": "Just In Time",
+   "start": "2027-07-06T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32929",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "39553c8e2160",
+   "title": "Just In Time",
+   "start": "2027-07-07T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32930",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "299c37cc25ce",
+   "title": "Just In Time",
+   "start": "2027-07-08T13:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32931",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "67899897da7e",
+   "title": "Just In Time",
+   "start": "2027-07-09T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32933",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "6836e053fbc6",
+   "title": "Just In Time",
+   "start": "2027-07-10T14:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32934",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "e0dd39ee0522",
+   "title": "Just In Time",
+   "start": "2027-07-11T14:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32936",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "7731a7896a12",
+   "title": "Ben Rector",
+   "start": "2027-11-13T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Festivals & Markets",
+   "url": "https://waltonartscenter.org/link/3161f52326154dd4a24963aed539bdd5.aspx?epslanguage=en&performanceId=33815",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  }
+ ],
+ "stale": []
+}

@@ -19,12 +19,14 @@ def http_fetch(url: str) -> str:
     return r.text
 
 
-from . import ical, jsonld, ticketmaster  # noqa: E402
+from . import ace, communico, ical, jsonld, ticketmaster  # noqa: E402
 
 READERS: dict[str, Callable] = {
     "ical": ical.read,
     "jsonld": jsonld.read,
     "ticketmaster": ticketmaster.read,
+    "ace": ace.read,
+    "communico": communico.read,
 }
 
 try:  # registered in Task 3
