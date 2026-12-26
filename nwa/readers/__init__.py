@@ -1,0 +1,35 @@
+"""Source readers. Each reader: read(source: dict, fetch: Fetcher, today: date) -> list[RawEvent]."""
+from __future__ import annotations
+
+from typing import Callable
+
+import requests
+
+Fetcher = Callable[[str], str]
+USER_AGENT = "nwa-events (+https://flyroy.github.io/nwa-events/)"
+
+
+class ReaderError(Exception):
+    """A source could not be read."""
+
+
+def http_fetch(url: str) -> str:
+    r = requests.get(url, timeout=20, headers={"User-Agent": USER_AGENT, "Accept-Language": "en-US"})
+    r.raise_for_status()
+    return r.text
+
+
+from . import ical, jsonld, ticketmaster  # noqa: E402
+
+READERS: dict[str, Callable] = {
+    "ical": ical.read,
+    "jsonld": jsonld.read,
+    "ticketmaster": ticketmaster.read,
+}
+
+try:  # registered in Task 3
+    from . import ai_extract  # noqa: E402
+
+    READERS["ai"] = ai_extract.read
+except ImportError:  # pragma: no cover
+    pass

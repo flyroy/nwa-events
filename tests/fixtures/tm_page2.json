@@ -1,0 +1,1 @@
+{"_embedded": {"events": [{"name": "Razorbacks Baseball", "url": "https://tm.example/3", "dates": {"start": {"localDate": "2027-04-10", "localTime": null, "dateTBD": false}}, "classifications": [{"segment": {"name": "Sports"}}], "_embedded": {"venues": [{"name": "Walmart AMP", "city": {"name": "Rogers"}}]}}]}, "page": {"size": 2, "totalPages": 2, "number": 1}}
