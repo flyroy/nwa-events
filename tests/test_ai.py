@@ -126,3 +126,22 @@ def test_far_future_year_dropped_and_unverified_end_removed(monkeypatch):
     out = READERS["ai"]({"name": "s", "url": "u", "method": "ai"}, lambda url: PAGE, today=date(2027, 1, 1))
     assert [e.title for e in out] == ["One Night"]
     assert out[0].end is None
+
+
+def test_complete_sends_only_supported_arguments(monkeypatch):
+    seen = {}
+
+    class Msgs:
+        def create(self, *, model, max_tokens, system, messages):
+            seen.update(model=model, system=system)
+
+            class R:
+                content = []
+            return R()
+
+    class Client:
+        messages = Msgs()
+
+    monkeypatch.setattr(ai, "_client", Client())
+    ai._complete("sys", "hello")
+    assert seen["model"] == ai.MODEL

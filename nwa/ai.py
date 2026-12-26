@@ -48,7 +48,6 @@ def _complete(system: str, user: str) -> str:
     msg = _get_client().messages.create(
         model=MODEL,
         max_tokens=4096,
-        temperature=0,
         system=system,
         messages=[{"role": "user", "content": user}],
     )
