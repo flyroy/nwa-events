@@ -1,11 +1,14 @@
 """Imperisoft class-registration pages (e.g. Eureka Springs School of the Arts workshops)."""
 from __future__ import annotations
 
+import logging
 import re
 from datetime import date, datetime
 
 from .ai_extract import page_text
 from ..model import RawEvent
+
+log = logging.getLogger(__name__)
 
 BLOCK = re.compile(
     r"(?P<title>[^|]{3,140}?)\s+Workshop \|\s*(?P<status>\w+).*?"
@@ -40,4 +43,6 @@ def read(source: dict, fetch, today: date) -> list[RawEvent]:
             source=source["name"],
             category_hint="Talks & Classes",
         ))
+    if not out and "Workshop |" not in text:
+        log.warning("%s: no workshop listings in page; page starts: %.300r", source["name"], text[:300])
     return out
