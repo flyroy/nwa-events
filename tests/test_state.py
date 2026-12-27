@@ -88,3 +88,17 @@ def test_issue_body_none_when_ok():
 def test_issue_body_lists_failed():
     body = issue_body({"sources": {"a": {"status": "failed", "count": 0, "good_count": 9, "last_ok": "2027-01-04", "error": "HTTP 403"}}})
     assert "a" in body and "HTTP 403" in body and "2027-01-04" in body
+
+
+def test_may_be_empty_source_with_nothing_upcoming_is_ok():
+    out, h = carry_forward({"a": []}, health("a", 0, status="failed", last_ok=None), [], TODAY,
+                           may_be_empty={"a"})
+    assert out["a"] == []
+    s = h["sources"]["a"]
+    assert s["status"] == "ok" and s["error"] is None and s["count"] == 0 and s["last_ok"] == TODAY.isoformat()
+
+
+def test_may_be_empty_source_still_fails_when_listed_events_vanish():
+    prev = [prev_event(1)]
+    out, h = carry_forward({"a": []}, health("a", 1), prev, TODAY, may_be_empty={"a"})
+    assert len(out["a"]) == 1 and h["sources"]["a"]["status"] == "failed"

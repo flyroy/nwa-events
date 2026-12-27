@@ -59,7 +59,8 @@ def run(config_dir: Path, out_dir: Path, today: date, fetch=http_fetch, classify
             log.warning("%s failed: %s", src["name"], exc)
             results[src["name"]] = exc
 
-    raws_by_source, health = carry_forward(results, prev_health, prev["events"], today)
+    raws_by_source, health = carry_forward(results, prev_health, prev["events"], today,
+                                           may_be_empty={s["name"] for s in sources if s.get("may_be_empty")})
     health["sources"].update(skipped)
 
     rules_file = Path(config_dir) / "rules.yaml"

@@ -28,7 +28,10 @@ def _to_raws(e: dict, source: str, today: date) -> list[RawEvent]:
     return [mk(e["start"], e.get("end"))]
 
 
-def carry_forward(results: dict, prev_health: dict, prev_events: list[dict], today: date):
+def carry_forward(results: dict, prev_health: dict, prev_events: list[dict], today: date,
+                  may_be_empty=frozenset()):
+    """may_be_empty: sources whose page is often empty between seasons. Zero events counts as ok
+    for them, unless events they listed last time are still upcoming (then the reader broke)."""
     prev_sources = (prev_health or {}).get("sources", {})
     out: dict[str, list[RawEvent]] = {}
     health: dict = {"sources": {}}
@@ -41,7 +44,9 @@ def carry_forward(results: dict, prev_health: dict, prev_events: list[dict], tod
         else:
             count = len(result)
             if count == 0:
-                error = "no events returned"
+                if not (name in may_be_empty and not any(
+                        name in e.get("sources", []) and _future(e, today) for e in prev_events)):
+                    error = "no events returned"
             elif good >= DROP_MIN and count < DROP_RATIO * good:
                 error = f"only {count} events (usually {good})"
         if error is None:
