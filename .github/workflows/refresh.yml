@@ -29,7 +29,7 @@ jobs:
     timeout-minutes: 30
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.redeploy.outputs.page_url || steps.deploy.outputs.page_url }}
     env:
       # Claude API sign-in without a stored key (Workload Identity Federation).
       # IDs from the Claude Console (rule nwa-events-main). They are identifiers, not secrets:
@@ -93,6 +93,13 @@ jobs:
         with:
           path: site
       - id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      # GitHub sometimes can't see the just-uploaded artifact; wait and publish once more.
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+      - id: redeploy
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
       - name: Alert if the run failed
