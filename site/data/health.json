@@ -141,8 +141,8 @@
    "error": null
   }
  },
- "generated": "2026-12-27T13:44",
- "event_count": 350,
+ "generated": "2026-12-27T13:48",
+ "event_count": 347,
  "dropped": [
   {
    "title": "Treaty Oak Revival",
@@ -150,12 +150,12 @@
    "reason": "church (revival)"
   },
   {
-   "title": "Drop-in Tour: Big Picture - Art, Architecture, and Nature",
+   "title": "Drop-in Tour: Architecture - Crystal Bridges",
    "source": "crystal-bridges",
    "reason": "override"
   },
   {
-   "title": "Drop-in Tour: Architecture - Crystal Bridges",
+   "title": "Drop-in Tour: Big Picture - Art, Architecture, and Nature",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -1237,17 +1237,22 @@
   {
    "title": "Dr. Seuss’s The Cat in the Hat – Live on Stage!",
    "source": "wac",
-   "reason": "ai: Aimed at young children (Cat in the Hat kids show)"
+   "reason": "ai: Aimed at young children (kids stage show)"
   },
   {
    "title": "The Gruffalo",
    "source": "wac",
-   "reason": "ai: Aimed at young children (Gruffalo children's show)"
+   "reason": "ai: Aimed at young children (kids story-based show)"
   },
   {
    "title": "Tutti Frutti's The Boy Who Cried Wolf",
    "source": "wac",
-   "reason": "ai: Aimed at young children (kids' puppet/theater show)"
+   "reason": "ai: Aimed at young children (children's theater production)"
+  },
+  {
+   "title": "New Year’s Eve at Chelsea’s!",
+   "source": "eureka-springs",
+   "reason": "ai: New Year's Eve party with live music at a bar-style cafe venue"
   },
   {
    "title": "Big Sassy Bingo",
