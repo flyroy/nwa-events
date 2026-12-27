@@ -153,10 +153,66 @@
    "good_count": 70,
    "last_ok": "2026-12-27",
    "error": null
+  },
+  "benton-fairgrounds": {
+   "status": "ok",
+   "count": 1,
+   "good_count": 1,
+   "last_ok": "2026-12-27",
+   "error": null
+  },
+  "washington-fairgrounds": {
+   "status": "ok",
+   "count": 1,
+   "good_count": 1,
+   "last_ok": "2026-12-27",
+   "error": null
+  },
+  "parsons-stadium": {
+   "status": "ok",
+   "count": 0,
+   "good_count": 0,
+   "last_ok": "2026-12-27",
+   "error": null
+  },
+  "rogers-convention": {
+   "status": "ok",
+   "count": 4,
+   "good_count": 4,
+   "last_ok": "2026-12-27",
+   "error": null
+  },
+  "springdale-convention": {
+   "status": "ok",
+   "count": 0,
+   "good_count": 0,
+   "last_ok": "2026-12-27",
+   "error": null
+  },
+  "rodeo-of-the-ozarks": {
+   "status": "ok",
+   "count": 0,
+   "good_count": 0,
+   "last_ok": "2026-12-27",
+   "error": null
+  },
+  "vintage-market-days": {
+   "status": "ok",
+   "count": 1,
+   "good_count": 1,
+   "last_ok": "2026-12-27",
+   "error": null
+  },
+  "boat-expo": {
+   "status": "ok",
+   "count": 1,
+   "good_count": 1,
+   "last_ok": "2026-12-27",
+   "error": null
   }
  },
- "generated": "2026-12-27T14:44",
- "event_count": 469,
+ "generated": "2026-12-27T14:58",
+ "event_count": 475,
  "dropped": [
   {
    "title": "Treaty Oak Revival",
@@ -164,7 +220,7 @@
    "reason": "church (revival)"
   },
   {
-   "title": "Frank Lloyd Wright Tours - Guided",
+   "title": "Drop-in Tour: Architecture - Crystal Bridges",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -174,12 +230,12 @@
    "reason": "override"
   },
   {
-   "title": "Drop-in Tour: Architecture - Crystal Bridges",
+   "title": "Drop-in Tour: Collection Highlights",
    "source": "crystal-bridges",
    "reason": "override"
   },
   {
-   "title": "Drop-in Tour: Collection Highlights",
+   "title": "Frank Lloyd Wright Tours - Guided",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -1266,22 +1322,17 @@
   {
    "title": "Dr. Seuss’s The Cat in the Hat – Live on Stage!",
    "source": "wac",
-   "reason": "ai: Children's stage show aimed at young kids"
+   "reason": "ai: Aimed at young children"
   },
   {
    "title": "The Gruffalo",
    "source": "wac",
-   "reason": "ai: Children's show aimed at young kids"
+   "reason": "ai: Aimed at young children"
   },
   {
    "title": "Tutti Frutti's The Boy Who Cried Wolf",
    "source": "wac",
-   "reason": "ai: Children's theater production aimed at young kids"
-  },
-  {
-   "title": "Ledger",
-   "source": "downtown-bentonville",
-   "reason": "ai: New Year's Eve nightlife party downtown, 8pm to 1am; club-style party night."
+   "reason": "ai: Children's theater production"
   },
   {
    "title": "Big Sassy Bingo",
