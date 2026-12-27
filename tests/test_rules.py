@@ -213,3 +213,8 @@ def test_end_before_start_is_dropped():
 def test_end_after_start_is_kept():
     kept, _ = run([raw("Gallery Talk", start="2027-01-14T10:00", end="2027-01-14T12:00")])
     assert kept[0].end is not None and kept[0].end.hour == 12
+
+
+def test_guided_house_tours_excluded():
+    kept, _ = run([raw("Frank Lloyd Wright Tours - Guided", venue="Frank Lloyd Wright House", town="Bentonville")])
+    assert kept == []

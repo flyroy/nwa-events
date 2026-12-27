@@ -6,16 +6,15 @@ const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 
-const store = {
-  get(k, d) { try { const v = localStorage.getItem("nwaev." + k); return v === null ? d : JSON.parse(v); } catch { return d; } },
-  set(k, v) { try { localStorage.setItem("nwaev." + k, JSON.stringify(v)); } catch { /* storage unavailable */ } },
-};
+// Every visit starts fresh: this week, all categories, NWA only.
+// Clear choices that older versions of the page saved.
+try { ["cats", "far", "mode"].forEach((k) => localStorage.removeItem("nwaev." + k)); } catch { /* storage unavailable */ }
 
 const state = {
   events: [], generated: "", stale: [],
-  cats: new Set(store.get("cats", []).filter((c) => CATS.includes(c))),
-  far: !!store.get("far", false),
-  mode: ["day", "week", "weekend", "range"].includes(store.get("mode")) ? store.get("mode") : "week",
+  cats: new Set(),
+  far: false,
+  mode: "week",
   anchor: today, rangeEnd: null, picking: false,
   month: today.slice(0, 7), lastMonth: today.slice(0, 7),
 };
@@ -106,11 +105,11 @@ $("chips").addEventListener("click", (e) => {
   const b = e.target.closest(".chip"); if (!b) return;
   const c = b.dataset.cat;
   if (!c) state.cats.clear(); else state.cats.has(c) ? state.cats.delete(c) : state.cats.add(c);
-  store.set("cats", [...state.cats]); render();
+  render();
 });
 $("modes").addEventListener("click", (e) => {
   const b = e.target.closest("button"); if (!b) return;
-  state.mode = b.dataset.mode; store.set("mode", state.mode);
+  state.mode = b.dataset.mode;
   state.picking = false;
   if (state.mode === "range") { state.anchor = state.anchor < today ? today : state.anchor; state.rangeEnd = null; }
   render();
@@ -134,7 +133,7 @@ for (const [id, dir] of [["prev-week", -1], ["next-week", 1]]) {
 }
 $("prev").addEventListener("click", () => { state.month = monthAdd(state.month, -1); renderCal(); });
 $("next").addEventListener("click", () => { state.month = monthAdd(state.month, 1); renderCal(); });
-$("far").addEventListener("change", (e) => { state.far = e.target.checked; store.set("far", state.far); renderCal(); renderList(); });
+$("far").addEventListener("change", (e) => { state.far = e.target.checked; renderCal(); renderList(); });
 $("list").addEventListener("click", (e) => {
   const b = e.target.closest(".add"); if (!b) return;
   const ev = state.events.find((x) => x.id === b.dataset.id); if (!ev) return;
