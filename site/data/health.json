@@ -139,10 +139,24 @@
    "good_count": 7,
    "last_ok": "2026-12-27",
    "error": null
+  },
+  "rogers-meetings": {
+   "status": "ok",
+   "count": 50,
+   "good_count": 50,
+   "last_ok": "2026-12-27",
+   "error": null
+  },
+  "bentonville-meetings": {
+   "status": "ok",
+   "count": 70,
+   "good_count": 70,
+   "last_ok": "2026-12-27",
+   "error": null
   }
  },
- "generated": "2026-12-27T14:22",
- "event_count": 347,
+ "generated": "2026-12-27T14:44",
+ "event_count": 469,
  "dropped": [
   {
    "title": "Treaty Oak Revival",
@@ -150,7 +164,7 @@
    "reason": "church (revival)"
   },
   {
-   "title": "Drop-in Tour: Architecture - Crystal Bridges",
+   "title": "Frank Lloyd Wright Tours - Guided",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -160,12 +174,12 @@
    "reason": "override"
   },
   {
-   "title": "Drop-in Tour: Collection Highlights",
+   "title": "Drop-in Tour: Architecture - Crystal Bridges",
    "source": "crystal-bridges",
    "reason": "override"
   },
   {
-   "title": "Frank Lloyd Wright Tours - Guided",
+   "title": "Drop-in Tour: Collection Highlights",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -1257,7 +1271,7 @@
   {
    "title": "The Gruffalo",
    "source": "wac",
-   "reason": "ai: Children's story-based show aimed at young kids"
+   "reason": "ai: Children's show aimed at young kids"
   },
   {
    "title": "Tutti Frutti's The Boy Who Cried Wolf",
@@ -1265,9 +1279,14 @@
    "reason": "ai: Children's theater production aimed at young kids"
   },
   {
+   "title": "Ledger",
+   "source": "downtown-bentonville",
+   "reason": "ai: New Year's Eve nightlife party downtown, 8pm to 1am; club-style party night."
+  },
+  {
    "title": "Big Sassy Bingo",
    "source": "eureka-springs",
-   "reason": "ai: Bar bingo night at a brewery"
+   "reason": "ai: Bar bingo night at a brewery."
   }
  ]
 }

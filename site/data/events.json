@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T14:22",
+ "generated": "2026-12-27T14:44",
  "events": [
   {
    "id": "5fef89c277b4",
@@ -74,7 +74,6 @@
    "category": "Art & Museums",
    "url": "https://www.visitbentonville.com/event/grandma-moses%3a-a-good-day%e2%80%99s-work/10624/",
    "sources": [
-    "crystal-bridges",
     "visit-bentonville"
    ],
    "first_seen": "2026-12-26",
@@ -264,7 +263,7 @@
   },
   {
    "id": "a94e1e8a6615",
-   "title": "Grandma Moses: A Good Day’s Work",
+   "title": "Grandma Moses: A Good Day's Work",
    "start": "2026-12-27T11:00",
    "end": "2026-12-27T18:00",
    "all_day": false,
@@ -366,7 +365,7 @@
    "id": "4e1229c392bc",
    "title": "Special Exhibition Tour: Grandma Moses: A Good Day's Work",
    "start": "2026-12-27T13:00",
-   "end": "2026-12-27T14:00",
+   "end": null,
    "all_day": false,
    "venue": "South Exhibition Gallery",
    "town": "Bentonville",
@@ -383,8 +382,8 @@
    "dates": []
   },
   {
-   "id": "52d3afc24e6d",
-   "title": "Public Service Company of Oklahoma Tournament of Champions",
+   "id": "88f7944e4d59",
+   "title": "PSO Tournament of Champions",
    "start": "2026-12-28",
    "end": null,
    "all_day": true,
@@ -583,7 +582,6 @@
    "url": "https://crystalbridges.org/calendar",
    "sources": [
     "crystal-bridges",
-    "downtown-bentonville",
     "visit-bentonville"
    ],
    "first_seen": "2026-12-27",
@@ -1002,6 +1000,46 @@
    "dates": []
   },
   {
+   "id": "5cb3c3a4195b",
+   "title": "Grandma Moses: A Good Day's Work",
+   "start": "2027-01-03T11:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Temporary Exhibition Gallery",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "60f532b64de8",
+   "title": "Keith Haring in 3D",
+   "start": "2027-01-03T11:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Johnny Mike Walker Gallery",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "4808abc79959",
    "title": "Winter Break Wonders",
    "start": "2027-01-03T11:00",
@@ -1042,12 +1080,12 @@
    "dates": []
   },
   {
-   "id": "60164ca8c5c0",
-   "title": "Keith Haring in 3D",
-   "start": "2027-01-03T11:00",
+   "id": "a7a86e410f4e",
+   "title": "Special Exhibition Tour: Grandma Moses: A Good Day's Work",
+   "start": "2027-01-03T13:00",
    "end": null,
    "all_day": false,
-   "venue": null,
+   "venue": "South Exhibition Gallery",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1142,6 +1180,46 @@
    "dates": []
   },
   {
+   "id": "a703e68e0bc4",
+   "title": "Traffic Safety and Signage Committee",
+   "start": "2027-01-04T14:00",
+   "end": "2027-01-04T15:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3225",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "0fd8a70555ff",
+   "title": "Parks and Recreation Advisory Board",
+   "start": "2027-01-04T17:00",
+   "end": "2027-01-04T18:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=4381",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "326f8039af10",
    "title": "Yoga @ FPL",
    "start": "2027-01-04T18:00",
@@ -1157,6 +1235,46 @@
     "faylib"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "c482104bfc35",
+   "title": "Planning Commission Meeting",
+   "start": "2027-01-05T16:30",
+   "end": "2027-01-05T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3317",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "0025710fda0a",
+   "title": "Historic District Commission Meeting",
+   "start": "2027-01-05T17:15",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4251",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -1199,6 +1317,46 @@
    ]
   },
   {
+   "id": "a21f893d1b08",
+   "title": "Board of Adjustments Meeting",
+   "start": "2027-01-05T17:30",
+   "end": "2027-01-05T18:30",
+   "all_day": false,
+   "venue": "City Hall Community Room",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=3654",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "7173b6fe7191",
+   "title": "Planning Commission Meeting",
+   "start": "2027-01-05T17:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4194",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "bde3930dba74",
    "title": "VariYoga Zen with Jen",
    "start": "2027-01-06T10:00",
@@ -1214,6 +1372,26 @@
     "faylib"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "f39a0b947fde",
+   "title": "Library Advisory Board Meeting",
+   "start": "2027-01-06T17:00",
+   "end": "2027-01-06T18:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3294",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -1325,6 +1503,26 @@
    "url": "https://crystalbridges.org/calendar",
    "sources": [
     "crystal-bridges"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "29b41f3a4548",
+   "title": "Airport Advisory Board Meeting",
+   "start": "2027-01-07T15:00",
+   "end": "2027-01-07T16:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3280",
+   "sources": [
+    "bentonville-meetings"
    ],
    "first_seen": "2026-12-27",
    "kind": "single",
@@ -1726,6 +1924,26 @@
    "dates": []
   },
   {
+   "id": "7648bdc59548",
+   "title": "Finance Committee Meeting",
+   "start": "2027-01-12T16:30",
+   "end": "2027-01-12T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=2478",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "aca97e3bed90",
    "title": "Books & Brews",
    "start": "2027-01-12T18:00",
@@ -1746,6 +1964,26 @@
    "dates": []
   },
   {
+   "id": "2d639f228d8c",
+   "title": "Combined Committee of the Whole & City Council Meeting",
+   "start": "2027-01-12T18:00",
+   "end": "2027-01-12T19:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3193",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "e0e704aa4e49",
    "title": "The Mediterranean Bistro",
    "start": "2027-01-12T18:30",
@@ -1759,6 +1997,26 @@
    "url": "https://honeycombkitchenshop.com/products/public-cooking-classes-the-mediterranean-bistro-january-12",
    "sources": [
     "honeycomb"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "8bf83a24c964",
+   "title": "Rogers City Council Meeting",
+   "start": "2027-01-12T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4272",
+   "sources": [
+    "rogers-meetings"
    ],
    "first_seen": "2026-12-27",
    "kind": "single",
@@ -1786,6 +2044,26 @@
    "dates": []
   },
   {
+   "id": "6e03bd04aafa",
+   "title": "Advertising and Promotions Commission Meeting",
+   "start": "2027-01-13T11:00",
+   "end": "2027-01-13T12:00",
+   "all_day": false,
+   "venue": "Rogers/Lowell Chamber of Commerce Conference Room",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4093",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "c778b6117a3c",
    "title": "Genealogy Writing Workshop",
    "start": "2027-01-13T12:30",
@@ -1801,6 +2079,26 @@
     "faylib"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "794f72055f46",
+   "title": "Board of Adjustment",
+   "start": "2027-01-13T16:00",
+   "end": "2027-01-13T17:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3344",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -1915,7 +2213,7 @@
    "town": "Eureka Springs",
    "ring": "far",
    "miles": 45,
-   "category": "Art & Museums",
+   "category": "Talks & Classes",
    "url": "https://www.visiteurekasprings.com/event/paint-pints-3/",
    "sources": [
     "eureka-springs"
@@ -1955,7 +2253,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Talks & Classes",
+   "category": "Food & Drink",
    "url": "https://waltonartscenter.org/link/bf615351ba4342d8a0d48b7631650687.aspx?epslanguage=en&performanceId=33768",
    "sources": [
     "wac"
@@ -2287,12 +2585,32 @@
    "dates": []
   },
   {
-   "id": "c29eec4444e2",
+   "id": "7820c6b64be4",
+   "title": "Rogers Water Utilities Commission Meeting",
+   "start": "2027-01-18",
+   "end": null,
+   "all_day": true,
+   "venue": "Rogers Water Utilities",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4369",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "070c213e93fc",
    "title": "Building Better Brains: A Year of Progress, A Future of Possibilities",
    "start": "2027-01-19",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater: A Center for the Study of Food",
+   "venue": "Brightwater",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -2300,6 +2618,66 @@
    "url": "https://brightwater.nwacc.edu/corecommunityclasses/index.html",
    "sources": [
     "brightwater"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "01bccfc8297b",
+   "title": "Active Transportation Advisory Board",
+   "start": "2027-01-19T12:00",
+   "end": "2027-01-19T13:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=4373",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "2135993e0e19",
+   "title": "Planning Commission Meeting",
+   "start": "2027-01-19T16:30",
+   "end": "2027-01-19T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3329",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "da46addae674",
+   "title": "Historic District Commission Meeting",
+   "start": "2027-01-19T17:15",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4214",
+   "sources": [
+    "rogers-meetings"
    ],
    "first_seen": "2026-12-27",
    "kind": "single",
@@ -2322,6 +2700,26 @@
     "faylib"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "4cc383904777",
+   "title": "Board of Adjustments Meeting",
+   "start": "2027-01-19T17:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4231",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -2643,6 +3041,26 @@
    "dates": []
   },
   {
+   "id": "1100586b27b5",
+   "title": "Finance Committee Meeting",
+   "start": "2027-01-26T16:30",
+   "end": "2027-01-26T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=2474",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "057c20eedd18",
    "title": "CFI Learning Lab: Lasers (Ages 13+)",
    "start": "2027-01-26T17:30",
@@ -2658,6 +3076,26 @@
     "faylib"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "55b754e119c7",
+   "title": "Combined Committee of the Whole & City Council Meeting",
+   "start": "2027-01-26T18:00",
+   "end": "2027-01-26T19:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3205",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -2696,6 +3134,26 @@
    "url": "https://northwestarkansas.org/event/reader-rendezvous-adult-book-club-at-peel-museum/2027-01-26/",
    "sources": [
     "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "6cba8b5dc2a0",
+   "title": "Rogers City Council Meeting",
+   "start": "2027-01-26T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4337",
+   "sources": [
+    "rogers-meetings"
    ],
    "first_seen": "2026-12-27",
    "kind": "single",
@@ -2743,6 +3201,26 @@
    "dates": []
   },
   {
+   "id": "1388c98a085d",
+   "title": "Board of Adjustment",
+   "start": "2027-01-27T16:00",
+   "end": "2027-01-27T17:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3357",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "e9bf6592d6e5",
    "title": "Qigong: Through the Seasons",
    "start": "2027-01-27T18:00",
@@ -2772,7 +3250,7 @@
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Outdoors",
+   "category": "Talks & Classes",
    "url": "https://crystalbridges.org/calendar",
    "sources": [
     "crystal-bridges"
@@ -3163,6 +3641,126 @@
    "dates": []
   },
   {
+   "id": "35b0f25a291c",
+   "title": "Traffic Safety and Signage Committee",
+   "start": "2027-02-01T14:00",
+   "end": "2027-02-01T15:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3226",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b28b5896c7be",
+   "title": "Parks and Recreation Advisory Board",
+   "start": "2027-02-01T17:00",
+   "end": "2027-02-01T18:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=4382",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b5cd4b17e169",
+   "title": "Planning Commission Meeting",
+   "start": "2027-02-02T16:30",
+   "end": "2027-02-02T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3318",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "37b529c86dd7",
+   "title": "Historic District Commission Meeting",
+   "start": "2027-02-02T17:15",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4252",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "46e69cb04b52",
+   "title": "Board of Adjustments Meeting",
+   "start": "2027-02-02T17:30",
+   "end": "2027-02-02T18:30",
+   "all_day": false,
+   "venue": "City Hall Community Room",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=3655",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "91af34b97e2e",
+   "title": "Planning Commission Meeting",
+   "start": "2027-02-02T17:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4195",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "a1f0dd89c1ba",
    "title": "Cowboys & East Indians",
    "start": "2027-02-03",
@@ -3203,6 +3801,26 @@
    "dates": []
   },
   {
+   "id": "5aef87f2e4a1",
+   "title": "Library Advisory Board Meeting",
+   "start": "2027-02-03T17:00",
+   "end": "2027-02-03T18:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3295",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "5ce95987f5b9",
    "title": "Be Mine, Sweet Valentine Treats!",
    "start": "2027-02-03T18:30",
@@ -3238,6 +3856,26 @@
     "faylib"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "dc655158704b",
+   "title": "Airport Advisory Board Meeting",
+   "start": "2027-02-04T15:00",
+   "end": "2027-02-04T16:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3281",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -3405,6 +4043,26 @@
    "dates": []
   },
   {
+   "id": "b6354880d080",
+   "title": "Finance Committee Meeting",
+   "start": "2027-02-09T16:30",
+   "end": "2027-02-09T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=2479",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "a21097b5a27f",
    "title": "Beginning Beekeeping Classes",
    "start": "2027-02-09T17:30",
@@ -3429,6 +4087,46 @@
    ]
   },
   {
+   "id": "1f604d743716",
+   "title": "Combined Committee of the Whole & City Council Meeting",
+   "start": "2027-02-09T18:00",
+   "end": "2027-02-09T19:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3194",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "88ac82ab7978",
+   "title": "Rogers City Council Meeting",
+   "start": "2027-02-09T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4273",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "fc517ea3e600",
    "title": "Arkansas vs. Ole Miss",
    "start": "2027-02-09T20:00",
@@ -3444,6 +4142,26 @@
     "razorbacks-mbb"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "bb976448b070",
+   "title": "Board of Adjustment",
+   "start": "2027-02-10T16:00",
+   "end": "2027-02-10T17:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3345",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -3629,6 +4347,26 @@
    "dates": []
   },
   {
+   "id": "4c19800d03e0",
+   "title": "Rogers Water Utilities Commission Meeting",
+   "start": "2027-02-15",
+   "end": null,
+   "all_day": true,
+   "venue": "Rogers Water Utilities",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4370",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "9345d61033b5",
    "title": "AILEY II — The Next Generation of Dance",
    "start": "2027-02-15T19:00",
@@ -3642,6 +4380,66 @@
    "url": "https://tulsapac.com/tpac-presents",
    "sources": [
     "tulsa-pac"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "8effa4a39174",
+   "title": "Active Transportation Advisory Board",
+   "start": "2027-02-16T12:00",
+   "end": "2027-02-16T13:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=4374",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "acc28a225d3d",
+   "title": "Planning Commission Meeting",
+   "start": "2027-02-16T16:30",
+   "end": "2027-02-16T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3330",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "1823db092e16",
+   "title": "Historic District Commission Meeting",
+   "start": "2027-02-16T17:15",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4215",
+   "sources": [
+    "rogers-meetings"
    ],
    "first_seen": "2026-12-27",
    "kind": "single",
@@ -3664,6 +4462,26 @@
     "faylib"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "ad494ce9ddfe",
+   "title": "Board of Adjustments Meeting",
+   "start": "2027-02-16T17:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4232",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -3830,12 +4648,12 @@
    "dates": []
   },
   {
-   "id": "364ff21d9f33",
+   "id": "527bb9e7c588",
    "title": "Nourishing the Brain and Body: Lifestyle Medicine for Lifelong Brain Health",
    "start": "2027-02-22",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater: A Center for the Study of Food",
+   "venue": "Brightwater",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -3843,6 +4661,46 @@
    "url": "https://brightwater.nwacc.edu/corecommunityclasses/index.html",
    "sources": [
     "brightwater"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "45f07cc022e8",
+   "title": "Finance Committee Meeting",
+   "start": "2027-02-23T16:30",
+   "end": "2027-02-23T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=4406",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "e3478783475c",
+   "title": "Combined Committee of the Whole & City Council Meeting",
+   "start": "2027-02-23T18:00",
+   "end": "2027-02-23T19:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3206",
+   "sources": [
+    "bentonville-meetings"
    ],
    "first_seen": "2026-12-27",
    "kind": "single",
@@ -3863,6 +4721,46 @@
    "url": "https://northwestarkansas.org/event/reader-rendezvous-adult-book-club-at-peel-museum/2027-02-23/",
    "sources": [
     "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "fd5ea9569adf",
+   "title": "Rogers City Council Meeting",
+   "start": "2027-02-23T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4338",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "686d016a1dbd",
+   "title": "Board of Adjustment",
+   "start": "2027-02-24T16:00",
+   "end": "2027-02-24T17:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3358",
+   "sources": [
+    "bentonville-meetings"
    ],
    "first_seen": "2026-12-27",
    "kind": "single",
@@ -3990,6 +4888,106 @@
    "dates": []
   },
   {
+   "id": "1e65b1d5b85c",
+   "title": "Parks and Recreation Advisory Board",
+   "start": "2027-03-01T17:00",
+   "end": "2027-03-01T18:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=4383",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "3fca2b53cbdb",
+   "title": "Planning Commission Meeting",
+   "start": "2027-03-02T16:30",
+   "end": "2027-03-02T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3319",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "59e7bcb9b695",
+   "title": "Historic District Commission Meeting",
+   "start": "2027-03-02T17:15",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4253",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "7d40cfdbeef7",
+   "title": "Board of Adjustments Meeting",
+   "start": "2027-03-02T17:30",
+   "end": "2027-03-02T18:30",
+   "all_day": false,
+   "venue": "City Hall Community Room",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=3656",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "4359bc775197",
+   "title": "Planning Commission Meeting",
+   "start": "2027-03-02T17:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4196",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "60108a7ff083",
    "title": "VariYoga Zen with Jen",
    "start": "2027-03-03T10:00",
@@ -4045,6 +5043,26 @@
     "faylib"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "2524265dad0b",
+   "title": "Airport Advisory Board Meeting",
+   "start": "2027-03-04T15:00",
+   "end": "2027-03-04T16:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3282",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -4190,8 +5208,68 @@
    "dates": []
   },
   {
-   "id": "bc40168dd1c7",
-   "title": "The Musicians of Bremen, LIVE! (morning show)",
+   "id": "576dbb9e3b6c",
+   "title": "Finance Committee Meeting",
+   "start": "2027-03-09T16:30",
+   "end": "2027-03-09T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=2480",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b96c1ddf0fee",
+   "title": "Combined Committee of the Whole & City Council Meeting",
+   "start": "2027-03-09T18:00",
+   "end": "2027-03-09T19:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3195",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "02ed1ca7491b",
+   "title": "Rogers City Council Meeting",
+   "start": "2027-03-09T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4274",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "e621f526a30e",
+   "title": "The Musicians of Bremen, LIVE! (9:30 a.m. show)",
    "start": "2027-03-10T09:30",
    "end": null,
    "all_day": false,
@@ -4199,7 +5277,7 @@
    "town": "Tulsa",
    "ring": "far",
    "miles": 115,
-   "category": "Music & Symphony",
+   "category": "Theater & Comedy",
    "url": "https://tulsapac.com/tpac-presents",
    "sources": [
     "tulsa-pac"
@@ -4210,8 +5288,8 @@
    "dates": []
   },
   {
-   "id": "8f98bdb365ff",
-   "title": "The Musicians of Bremen, LIVE! (late-morning show)",
+   "id": "aa4a3f50f994",
+   "title": "The Musicians of Bremen, LIVE! (11:30 a.m. show)",
    "start": "2027-03-10T11:30",
    "end": null,
    "all_day": false,
@@ -4219,7 +5297,7 @@
    "town": "Tulsa",
    "ring": "far",
    "miles": 115,
-   "category": "Music & Symphony",
+   "category": "Theater & Comedy",
    "url": "https://tulsapac.com/tpac-presents",
    "sources": [
     "tulsa-pac"
@@ -4230,8 +5308,28 @@
    "dates": []
   },
   {
-   "id": "ed7c1b8843e5",
-   "title": "The Musicians of Bremen, LIVE! (evening show)",
+   "id": "a25f8379cae8",
+   "title": "Board of Adjustment",
+   "start": "2027-03-10T16:00",
+   "end": "2027-03-10T17:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3346",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "74bd4645bad7",
+   "title": "The Musicians of Bremen, LIVE! (6:30 p.m. show)",
    "start": "2027-03-10T18:30",
    "end": null,
    "all_day": false,
@@ -4239,10 +5337,30 @@
    "town": "Tulsa",
    "ring": "far",
    "miles": 115,
-   "category": "Music & Symphony",
+   "category": "Theater & Comedy",
    "url": "https://tulsapac.com/tpac-presents",
    "sources": [
     "tulsa-pac"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "3893f778e7f8",
+   "title": "Public Arts Commission",
+   "start": "2027-03-11T16:30",
+   "end": null,
+   "all_day": false,
+   "venue": null,
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=2640",
+   "sources": [
+    "rogers-meetings"
    ],
    "first_seen": "2026-12-27",
    "kind": "single",
@@ -4279,7 +5397,7 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Theater & Comedy",
+   "category": "Music & Symphony",
    "url": "https://waltonartscenter.org/link/de813b134c7c40ecab5991a692c36e25.aspx?epslanguage=en&performanceId=33328",
    "sources": [
     "wac"
@@ -4391,12 +5509,32 @@
    "dates": []
   },
   {
-   "id": "ce1e54d0aad7",
+   "id": "fd6e0eaa2e11",
+   "title": "Rogers Water Utilities Commission Meeting",
+   "start": "2027-03-15",
+   "end": null,
+   "all_day": true,
+   "venue": "Rogers Water Utilities",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4371",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "7ac4fcceb8c7",
    "title": "The Female Brain: Protecting, Optimizing, and Thriving Across the Lifespan",
    "start": "2027-03-16",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater: A Center for the Study of Food",
+   "venue": "Brightwater",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -4404,6 +5542,66 @@
    "url": "https://brightwater.nwacc.edu/corecommunityclasses/index.html",
    "sources": [
     "brightwater"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "ab7f91b39b42",
+   "title": "Active Transportation Advisory Board",
+   "start": "2027-03-16T12:00",
+   "end": "2027-03-16T13:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=4375",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "f5ef3a577e92",
+   "title": "Planning Commission Meeting",
+   "start": "2027-03-16T16:30",
+   "end": "2027-03-16T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3331",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9f86f1c3a2bc",
+   "title": "Historic District Commission Meeting",
+   "start": "2027-03-16T17:15",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4216",
+   "sources": [
+    "rogers-meetings"
    ],
    "first_seen": "2026-12-27",
    "kind": "single",
@@ -4426,6 +5624,26 @@
     "faylib"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "11fe0eb9cd50",
+   "title": "Board of Adjustments Meeting",
+   "start": "2027-03-16T17:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4233",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -4574,6 +5792,46 @@
    "dates": []
   },
   {
+   "id": "f64e73d9b3b9",
+   "title": "Finance Committee Meeting",
+   "start": "2027-03-23T16:30",
+   "end": "2027-03-23T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=4407",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "2fa0bdc1fdf1",
+   "title": "Combined Committee of the Whole & City Council Meeting",
+   "start": "2027-03-23T18:00",
+   "end": "2027-03-23T19:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3207",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "c4a5f2156de6",
    "title": "Reader Rendezvous: Adult Book Club at Peel Museum",
    "start": "2027-03-23T18:00",
@@ -4587,6 +5845,46 @@
    "url": "https://northwestarkansas.org/event/reader-rendezvous-adult-book-club-at-peel-museum/2027-03-23/",
    "sources": [
     "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "48896dcdd38d",
+   "title": "Rogers City Council Meeting",
+   "start": "2027-03-23T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4339",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "6348a3322e04",
+   "title": "Board of Adjustment",
+   "start": "2027-03-24T16:00",
+   "end": "2027-03-24T17:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3359",
+   "sources": [
+    "bentonville-meetings"
    ],
    "first_seen": "2026-12-27",
    "kind": "single",
@@ -4836,6 +6134,26 @@
    "dates": []
   },
   {
+   "id": "78c5a1714885",
+   "title": "Airport Advisory Board Meeting",
+   "start": "2027-04-01T15:00",
+   "end": "2027-04-01T16:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3283",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "2338ca128ca0",
    "title": "Spring Diversity Weekend",
    "start": "2027-04-02",
@@ -5077,6 +6395,106 @@
    "dates": []
   },
   {
+   "id": "48025e8065be",
+   "title": "Parks and Recreation Advisory Board",
+   "start": "2027-04-05T17:00",
+   "end": "2027-04-05T18:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=4384",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "45879309d2df",
+   "title": "Planning Commission Meeting",
+   "start": "2027-04-06T16:30",
+   "end": "2027-04-06T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3320",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "5d5030574210",
+   "title": "Historic District Commission Meeting",
+   "start": "2027-04-06T17:15",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4254",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "922cdfa50165",
+   "title": "Board of Adjustments Meeting",
+   "start": "2027-04-06T17:30",
+   "end": "2027-04-06T18:30",
+   "all_day": false,
+   "venue": "City Hall Community Room",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=3657",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "902a46478fbb",
+   "title": "Planning Commission Meeting",
+   "start": "2027-04-06T17:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4197",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "e3ea74e15ee9",
    "title": "Parsons Dance",
    "start": "2027-04-06T19:00",
@@ -5171,6 +6589,26 @@
    "sources": [
     "eureka-springs",
     "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "98c71aac9a6f",
+   "title": "City of Bentonville Spring Tree Giveaway",
+   "start": "2027-04-10T07:30",
+   "end": "2027-04-10T10:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=4447",
+   "sources": [
+    "bentonville-meetings"
    ],
    "first_seen": "2026-12-27",
    "kind": "single",
@@ -5282,6 +6720,66 @@
    "dates": []
   },
   {
+   "id": "add34da723b6",
+   "title": "Finance Committee Meeting",
+   "start": "2027-04-13T16:30",
+   "end": "2027-04-13T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=2481",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "5155064d79d0",
+   "title": "Combined Committee of the Whole & City Council Meeting",
+   "start": "2027-04-13T18:00",
+   "end": "2027-04-13T19:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3196",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "8bc0a777c6d4",
+   "title": "Rogers City Council Meeting",
+   "start": "2027-04-13T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4275",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "ce466e50a946",
    "title": "The Sound of Music",
    "start": "2027-04-13",
@@ -5298,6 +6796,26 @@
    ],
    "first_seen": "2026-12-26",
    "kind": "ongoing",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "022ead1b330e",
+   "title": "Board of Adjustment",
+   "start": "2027-04-14T16:00",
+   "end": "2027-04-14T17:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3347",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
    "weekday": null,
    "dates": []
   },
@@ -5378,6 +6896,126 @@
    ],
    "first_seen": "2026-12-27",
    "kind": "multi_day",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "c621a8a7b86a",
+   "title": "2027 Spring Clean the Streets Day",
+   "start": "2027-04-17T09:00",
+   "end": "2027-04-17T12:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=4421",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "6e1d76e719e4",
+   "title": "Rogers Water Utilities Commission Meeting",
+   "start": "2027-04-19",
+   "end": null,
+   "all_day": true,
+   "venue": "Rogers Water Utilities",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4372",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "10ac7fff1ac1",
+   "title": "Active Transportation Advisory Board",
+   "start": "2027-04-20T12:00",
+   "end": "2027-04-20T13:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=4376",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "f87149ef9ea9",
+   "title": "Planning Commission Meeting",
+   "start": "2027-04-20T16:30",
+   "end": "2027-04-20T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3332",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "6cf005c40161",
+   "title": "Historic District Commission Meeting",
+   "start": "2027-04-20T17:15",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4217",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9eda1bd525be",
+   "title": "Board of Adjustments Meeting",
+   "start": "2027-04-20T17:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4234",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
    "weekday": null,
    "dates": []
   },
@@ -5803,12 +7441,12 @@
    "dates": []
   },
   {
-   "id": "d8e8ab3294eb",
+   "id": "429a505ba99b",
    "title": "Beauty Begins in the Brain: The Skin-Brain Connection",
    "start": "2027-04-27",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater: A Center for the Study of Food",
+   "venue": "Brightwater",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -5816,6 +7454,46 @@
    "url": "https://brightwater.nwacc.edu/corecommunityclasses/index.html",
    "sources": [
     "brightwater"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "1e76b4b64285",
+   "title": "Finance Committee Meeting",
+   "start": "2027-04-27T16:30",
+   "end": "2027-04-27T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=4393",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "8e58e724a2fc",
+   "title": "Combined Committee of the Whole & City Council Meeting",
+   "start": "2027-04-27T18:00",
+   "end": "2027-04-27T19:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3208",
+   "sources": [
+    "bentonville-meetings"
    ],
    "first_seen": "2026-12-27",
    "kind": "single",
@@ -5843,6 +7521,26 @@
    "dates": []
   },
   {
+   "id": "8a896d09dc31",
+   "title": "Rogers City Council Meeting",
+   "start": "2027-04-27T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4340",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "11fef092f3be",
    "title": "An Evening with David Sedaris",
    "start": "2027-04-27T19:00",
@@ -5863,12 +7561,32 @@
    "dates": []
   },
   {
-   "id": "5def0d216b3a",
+   "id": "5e7f2fa3b77a",
+   "title": "Board of Adjustment",
+   "start": "2027-04-28T16:00",
+   "end": "2027-04-28T17:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3360",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "4aa83e50233a",
    "title": "The Brain-Body Connection: Prevention, Resilience and Healthy Aging",
    "start": "2027-04-29",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater: A Center for the Study of Food",
+   "venue": "Brightwater",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -6043,12 +7761,12 @@
    "dates": []
   },
   {
-   "id": "ae36e405c672",
+   "id": "094642ac9792",
    "title": "Brain-Healthy Brunch & BHI Mindful Triathlon",
    "start": "2027-05-01",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater: A Center for the Study of Food",
+   "venue": "Brightwater",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -6284,6 +8002,106 @@
    "dates": []
   },
   {
+   "id": "aded091c7e87",
+   "title": "Parks and Recreation Advisory Board",
+   "start": "2027-05-03T17:00",
+   "end": "2027-05-03T18:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=4385",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "40210138bcf3",
+   "title": "Planning Commission Meeting",
+   "start": "2027-05-04T16:30",
+   "end": "2027-05-04T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3321",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "6a236392b6ce",
+   "title": "Historic District Commission Meeting",
+   "start": "2027-05-04T17:15",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4255",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "f8a9b68ae6ff",
+   "title": "Board of Adjustments Meeting",
+   "start": "2027-05-04T17:30",
+   "end": "2027-05-04T18:30",
+   "all_day": false,
+   "venue": "City Hall Community Room",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=3658",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "4eddab0ade95",
+   "title": "Planning Commission Meeting",
+   "start": "2027-05-04T17:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4198",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "1cdf5dabd789",
    "title": "Brown Bag It: Randy Wimer",
    "start": "2027-05-05T12:10",
@@ -6344,6 +8162,86 @@
    "dates": []
   },
   {
+   "id": "8a65e68d9cb7",
+   "title": "Finance Committee Meeting",
+   "start": "2027-05-11T16:30",
+   "end": "2027-05-11T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=2482",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "e17077d2c5be",
+   "title": "Combined Committee of the Whole & City Council Meeting",
+   "start": "2027-05-11T18:00",
+   "end": "2027-05-11T19:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3197",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "5eabe6ddc9a4",
+   "title": "Rogers City Council Meeting",
+   "start": "2027-05-11T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4276",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b8b87c247215",
+   "title": "Board of Adjustment",
+   "start": "2027-05-12T16:00",
+   "end": "2027-05-12T17:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3348",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "a93c2d7a2f6f",
    "title": "State of the Art 2027",
    "start": "2027-05-15T11:00",
@@ -6357,6 +8255,146 @@
    "url": "https://crystalbridges.org/calendar",
    "sources": [
     "crystal-bridges"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "6e70c8576ebd",
+   "title": "Rogers Water Utilities Commission Meeting",
+   "start": "2027-05-17",
+   "end": null,
+   "all_day": true,
+   "venue": "Rogers Water Utilities",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4373",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "6234e7d88b89",
+   "title": "Active Transportation Advisory Board",
+   "start": "2027-05-18T12:00",
+   "end": "2027-05-18T13:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=4377",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "5a82c2b9ab23",
+   "title": "Planning Commission Meeting",
+   "start": "2027-05-18T16:30",
+   "end": "2027-05-18T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3333",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "041131619238",
+   "title": "Historic District Commission Meeting",
+   "start": "2027-05-18T17:15",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4218",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9112f6ee5b6b",
+   "title": "Board of Adjustments Meeting",
+   "start": "2027-05-18T17:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4235",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "4f5fcc09f7f8",
+   "title": "Finance Committee Meeting",
+   "start": "2027-05-25T16:30",
+   "end": "2027-05-25T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=4394",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "384872640833",
+   "title": "Combined Committee of the Whole & City Council Meeting",
+   "start": "2027-05-25T18:00",
+   "end": "2027-05-25T19:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3209",
+   "sources": [
+    "bentonville-meetings"
    ],
    "first_seen": "2026-12-27",
    "kind": "single",
@@ -6384,6 +8422,26 @@
    "dates": []
   },
   {
+   "id": "bd86f2558d21",
+   "title": "Rogers City Council Meeting",
+   "start": "2027-05-25T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4341",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "a97126d7e939",
    "title": "Operation Mincemeat: A New Musical",
    "start": "2027-05-25",
@@ -6400,6 +8458,106 @@
    ],
    "first_seen": "2026-12-26",
    "kind": "ongoing",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "ed17aa7a1fac",
+   "title": "Board of Adjustment",
+   "start": "2027-05-26T16:00",
+   "end": "2027-05-26T17:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3361",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "fa4a69f17619",
+   "title": "Planning Commission Meeting",
+   "start": "2027-06-01T16:30",
+   "end": "2027-06-01T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3322",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "bb949c92a6a0",
+   "title": "Historic District Commission Meeting",
+   "start": "2027-06-01T17:15",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4256",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "6326acdad6ce",
+   "title": "Board of Adjustments Meeting",
+   "start": "2027-06-01T17:30",
+   "end": "2027-06-01T18:30",
+   "all_day": false,
+   "venue": "City Hall Community Room",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=3659",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "6b0849b5cbdc",
+   "title": "Planning Commission Meeting",
+   "start": "2027-06-01T17:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4199",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
    "weekday": null,
    "dates": []
   },
@@ -6704,6 +8862,106 @@
    "dates": []
   },
   {
+   "id": "c9e0275dd4a5",
+   "title": "Parks and Recreation Advisory Board",
+   "start": "2027-06-07T17:00",
+   "end": "2027-06-07T18:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=4386",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "89184a0bebb4",
+   "title": "Finance Committee Meeting",
+   "start": "2027-06-08T16:30",
+   "end": "2027-06-08T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=2483",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "80f83ddcb178",
+   "title": "Combined Committee of the Whole & City Council Meeting",
+   "start": "2027-06-08T18:00",
+   "end": "2027-06-08T19:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3198",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "8cf75235f8ed",
+   "title": "Rogers City Council Meeting",
+   "start": "2027-06-08T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4277",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "70077e794cba",
+   "title": "Board of Adjustment",
+   "start": "2027-06-09T16:00",
+   "end": "2027-06-09T17:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3349",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "cd47e274f4be",
    "title": "Eureka Springs Pride Festival",
    "start": "2027-06-10T10:00",
@@ -6864,6 +9122,86 @@
    "dates": []
   },
   {
+   "id": "710ed1e745ad",
+   "title": "Active Transportation Advisory Board",
+   "start": "2027-06-15T12:00",
+   "end": "2027-06-15T13:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=4378",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "10c91152e184",
+   "title": "Planning Commission Meeting",
+   "start": "2027-06-15T16:30",
+   "end": "2027-06-15T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3334",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "872180accb22",
+   "title": "Historic District Commission Meeting",
+   "start": "2027-06-15T17:15",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4219",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "50ace292e59b",
+   "title": "Board of Adjustments Meeting",
+   "start": "2027-06-15T17:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4236",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "34e00a45c39d",
    "title": "Matchbox Twenty",
    "start": "2027-06-20T19:30",
@@ -6884,6 +9222,66 @@
    "dates": []
   },
   {
+   "id": "c7cb888a2241",
+   "title": "Rogers Water Utilities Commission Meeting",
+   "start": "2027-06-21",
+   "end": null,
+   "all_day": true,
+   "venue": "Rogers Water Utilities",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4374",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "25d08c961e26",
+   "title": "Finance Committee Meeting",
+   "start": "2027-06-22T16:30",
+   "end": "2027-06-22T17:30",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=4395",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "58d0b8475b87",
+   "title": "Combined Committee of the Whole & City Council Meeting",
+   "start": "2027-06-22T18:00",
+   "end": "2027-06-22T19:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3210",
+   "sources": [
+    "bentonville-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "32ea20004e93",
    "title": "Reader Rendezvous: Adult Book Club at Peel Museum",
    "start": "2027-06-22T18:00",
@@ -6897,6 +9295,46 @@
    "url": "https://northwestarkansas.org/event/reader-rendezvous-adult-book-club-at-peel-museum/2027-06-22/",
    "sources": [
     "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "4c85d532b0ad",
+   "title": "Rogers City Council Meeting",
+   "start": "2027-06-22T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4342",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "ed1bb88f71d3",
+   "title": "Board of Adjustment",
+   "start": "2027-06-23T16:00",
+   "end": "2027-06-23T17:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "City Meetings",
+   "url": "https://www.bentonville.ar.gov/calendar.aspx?EID=3362",
+   "sources": [
+    "bentonville-meetings"
    ],
    "first_seen": "2026-12-27",
    "kind": "single",
