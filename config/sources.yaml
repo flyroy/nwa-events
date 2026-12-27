@@ -295,6 +295,13 @@ sources:
     method: ai
     note: Page carries unrelated foreign spam links, so it may be hacked; no dated events listed.
 
+  # --- Local news round-up (Justin asked, 27 Dec 2026) ---
+  - name: nwa-daily
+    label: NWA Daily
+    url: https://events.nwadaily.com/events
+    method: ai
+    render: true
+
   # --- Ticketmaster: turned off. Justin passed on it (its developer accounts need a company email).
   # The reader still works; set enabled: true and add TICKETMASTER_API_KEY to switch it on. ---
   - name: tm-rogers
