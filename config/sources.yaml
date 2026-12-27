@@ -167,6 +167,7 @@ sources:
     label: Eureka Springs School of the Arts workshops
     url: https://reg131.imperisoft.com/essa-art/Search/Registration.aspx
     method: imperisoft
+    render: true
     town: Eureka Springs
     venue: true
     category: Talks & Classes

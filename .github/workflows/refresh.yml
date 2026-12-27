@@ -69,8 +69,11 @@ jobs:
           git add site/data
           if git diff --cached --quiet; then echo "No changes"; else
             git commit -m "weekly refresh $(TZ=America/Chicago date +%Y-%m-%d)"
-            git pull --rebase origin main
-            git push
+            # Another run may have saved data first; this run's fresh data wins.
+            for attempt in 1 2 3; do
+              git pull --rebase -X theirs origin main && git push && break
+              sleep 5
+            done
           fi
 
       - name: Report source health
