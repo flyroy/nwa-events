@@ -208,6 +208,87 @@ sources:
     town: Bentonville
     category: City Meetings
 
+  # --- Fairgrounds, rodeo and convention centers ---
+  - name: benton-fairgrounds
+    label: Benton County Fairgrounds
+    url: https://www.belocalnwa.com/venue/benton-county-fair-grounds/
+    method: ai
+    town: Bentonville
+    may_be_empty: true
+  - name: washington-fairgrounds
+    label: Washington County Fairgrounds
+    url: https://www.belocalnwa.com/venue/washington-county-fairgrounds/
+    method: ai
+    town: Fayetteville
+    may_be_empty: true
+  - name: parsons-stadium
+    label: Parsons Stadium
+    url: https://www.belocalnwa.com/venue/parsons-stadium/
+    method: ai
+    town: Springdale
+    may_be_empty: true
+  - name: rogers-convention
+    label: Rogers Convention Center
+    url: https://www.belocalnwa.com/venue/rogers-convention-center/
+    method: ai
+    town: Rogers
+    may_be_empty: true
+  - name: springdale-convention
+    label: Springdale convention center
+    url: https://www.belocalnwa.com/venue/holiday-inn-and-northwest-arkansas-convention-center/
+    method: ai
+    town: Springdale
+    may_be_empty: true
+  - name: rodeo-of-the-ozarks
+    label: Rodeo of the Ozarks
+    url: https://springdalebenevolentfoundation.com/
+    method: ai
+    town: Springdale
+    may_be_empty: true
+    venue: true
+    note: 2027 dates not posted yet (27 Dec 2026).
+  - name: vintage-market-days
+    label: Vintage Market Days
+    url: https://www.vintagemarketdays.com/market/nw-arkansas/index.php
+    method: ai
+    town: Bentonville
+    may_be_empty: true
+    venue: true
+  - name: boat-expo
+    label: NWA Boat & Outdoor Expo
+    url: https://www.nwaboatoutdoorexpo.com/
+    method: ai
+    town: Rogers
+    may_be_empty: true
+    venue: true
+
+  # --- Looked at 27 Dec 2026 and left off (blocks are not worked around) ---
+  - name: washington-fair-park
+    enabled: false
+    label: Washington County Fair Park
+    url: https://www.wcfairpark.com/events/list/
+    method: jsonld
+    town: Fayetteville
+    note: Shows a "your request is being verified" check to automated visits.
+  - name: knwa-calendar
+    enabled: false
+    label: KNWA community calendar
+    url: https://www.nwahomepage.com/community-calendar/
+    method: ai
+    note: Shows a human-verification check.
+  - name: democrat-gazette-calendar
+    enabled: false
+    label: NWA Democrat-Gazette calendar
+    url: https://www.nwaonline.com/calendar/
+    method: ai
+    note: The site's robots rules tell automated readers to stay off this calendar.
+  - name: benton-fair-official
+    enabled: false
+    label: Benton County Fair (official site)
+    url: https://bentoncountyfairar.org/home/
+    method: ai
+    note: Page carries unrelated foreign spam links, so it may be hacked; no dated events listed.
+
   # --- Ticketmaster: turned off. Justin passed on it (its developer accounts need a company email).
   # The reader still works; set enabled: true and add TICKETMASTER_API_KEY to switch it on. ---
   - name: tm-rogers
