@@ -105,34 +105,6 @@
    "last_ok": "2026-12-27",
    "error": null
   },
-  "eventbrite-fayetteville": {
-   "status": "failed",
-   "count": 0,
-   "good_count": 0,
-   "last_ok": null,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ar--fayetteville/classes/"
-  },
-  "eventbrite-bentonville": {
-   "status": "failed",
-   "count": 0,
-   "good_count": 0,
-   "last_ok": null,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ar--bentonville/classes/"
-  },
-  "eventbrite-rogers": {
-   "status": "failed",
-   "count": 0,
-   "good_count": 0,
-   "last_ok": null,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ar--rogers/classes/"
-  },
-  "eventbrite-springdale": {
-   "status": "failed",
-   "count": 0,
-   "good_count": 0,
-   "last_ok": null,
-   "error": "HTTPError: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ar--springdale/classes/"
-  },
   "eureka-springs": {
    "status": "ok",
    "count": 84,
@@ -176,8 +148,8 @@
    "error": "no events returned"
   }
  },
- "generated": "2026-12-27T13:07",
- "event_count": 337,
+ "generated": "2026-12-27T13:12",
+ "event_count": 333,
  "dropped": [
   {
    "title": "Treaty Oak Revival",
@@ -185,12 +157,12 @@
    "reason": "church (revival)"
   },
   {
-   "title": "Drop-in Tour: Big Picture - Art, Architecture, and Nature",
+   "title": "Drop-in Tour: Architecture - Crystal Bridges",
    "source": "crystal-bridges",
    "reason": "override"
   },
   {
-   "title": "Drop-in Tour: Architecture - Crystal Bridges",
+   "title": "Drop-in Tour: Big Picture - Art, Architecture, and Nature",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -1265,19 +1237,24 @@
    "reason": "trivia"
   },
   {
+   "title": "Books, BITES & Crafts",
+   "source": "wac",
+   "reason": "ai: Likely a children's family program (books and crafts), not clearly adult-oriented"
+  },
+  {
    "title": "Dr. Seuss’s The Cat in the Hat – Live on Stage!",
    "source": "wac",
-   "reason": "ai: Children's stage show aimed at young kids"
+   "reason": "ai: Aimed at young children (Dr. Seuss kids' show)"
   },
   {
    "title": "The Gruffalo",
    "source": "wac",
-   "reason": "ai: Children's theater aimed at young kids"
+   "reason": "ai: Aimed at young children (children's theater)"
   },
   {
    "title": "Tutti Frutti's The Boy Who Cried Wolf",
    "source": "wac",
-   "reason": "ai: Children's theater show aimed at young kids"
+   "reason": "ai: Aimed at young children (kids' puppet/theater show)"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T13:07",
+ "generated": "2026-12-27T13:12",
  "events": [
   {
    "id": "5fef89c277b4",
@@ -74,6 +74,7 @@
    "category": "Art & Museums",
    "url": "https://www.visitbentonville.com/event/grandma-moses%3a-a-good-day%e2%80%99s-work/10624/",
    "sources": [
+    "crystal-bridges",
     "visit-bentonville"
    ],
    "first_seen": "2026-12-26",
@@ -305,7 +306,7 @@
    "id": "e459c3be8657",
    "title": "Keith Haring in 3D",
    "start": "2026-12-27T11:00",
-   "end": "2026-12-27T18:00",
+   "end": "2026-12-27T16:00",
    "all_day": false,
    "venue": "Johnny Mike Walker Gallery",
    "town": "Bentonville",
@@ -325,7 +326,7 @@
    "id": "77e3e1bedbe5",
    "title": "Winter Break Wonders",
    "start": "2026-12-27T11:00",
-   "end": "2026-12-27T16:00",
+   "end": null,
    "all_day": false,
    "venue": "Museum Wide",
    "town": "Bentonville",
@@ -382,8 +383,8 @@
    "dates": []
   },
   {
-   "id": "52d3afc24e6d",
-   "title": "Public Service Company of Oklahoma Tournament of Champions",
+   "id": "d20fe8f76bb3",
+   "title": "Tournament of Champions",
    "start": "2026-12-28",
    "end": null,
    "all_day": true,
@@ -402,12 +403,12 @@
    "dates": []
   },
   {
-   "id": "a543405930b2",
+   "id": "01b193272eeb",
    "title": "Many Ways of Seeing: The Alfred Stieglitz Collection",
    "start": "2026-12-28T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -416,27 +417,27 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
   },
   {
-   "id": "3ae4316b0068",
+   "id": "c0462092ec6a",
    "title": "Nature Adorned: The Artistry of Tiffany & Co. and the American Imagination",
    "start": "2026-12-28T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Art & Museums",
+   "category": "Outdoors",
    "url": "https://crystalbridges.org/calendar",
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -569,32 +570,34 @@
    "dates": []
   },
   {
-   "id": "7aef7013431f",
+   "id": "9503e8bf7b39",
    "title": "Noon Year's Eve",
    "start": "2026-12-31T10:00",
-   "end": null,
+   "end": "2026-12-31T00:00",
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": "Ledger",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
    "category": "Art & Museums",
    "url": "https://crystalbridges.org/calendar",
    "sources": [
-    "crystal-bridges"
+    "crystal-bridges",
+    "downtown-bentonville",
+    "visit-bentonville"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
   },
   {
-   "id": "555caeb96d35",
+   "id": "a4252110bef8",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2026-12-31T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Frank Lloyd Wright House",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -603,22 +606,22 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
   },
   {
-   "id": "0a1cbfe293c3",
+   "id": "ad977437f579",
    "title": "Winter Lights & Market",
    "start": "2026-12-31T17:00",
    "end": null,
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Art & Museums",
+   "category": "Festivals & Markets",
    "url": "https://crystalbridges.org/calendar",
    "sources": [
     "crystal-bridges"
@@ -745,27 +748,6 @@
     "explore-nwa"
    ],
    "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "f0990241f727",
-   "title": "Downtown Bentonville’s New Year’s Eve Party!",
-   "start": "2026-12-31T20:00",
-   "end": "2026-12-31T00:00",
-   "all_day": false,
-   "venue": "Ledger",
-   "town": "Bentonville",
-   "ring": "nwa",
-   "miles": 5,
-   "category": "Music & Symphony",
-   "url": "https://www.visitbentonville.com/event/downtown-bentonville%e2%80%99s-new-year%e2%80%99s-eve-party!/10886/",
-   "sources": [
-    "downtown-bentonville",
-    "visit-bentonville"
-   ],
-   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -931,12 +913,12 @@
    "dates": []
   },
   {
-   "id": "f9e198b32e8e",
+   "id": "3ca1cf174d57",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2027-01-01T11:15",
    "end": null,
    "all_day": false,
-   "venue": "Frank Lloyd Wright House",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -945,7 +927,7 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -1020,12 +1002,12 @@
    ]
   },
   {
-   "id": "e253efdb2b9f",
+   "id": "2254faa784f0",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2027-01-02T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Frank Lloyd Wright House",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1060,12 +1042,12 @@
    "dates": []
   },
   {
-   "id": "673e8ea59b83",
+   "id": "7ddecc4b650e",
    "title": "Frank Lloyd Wright Tours - Guided",
    "start": "2027-01-03T10:30",
-   "end": "2027-01-03T14:30",
+   "end": null,
    "all_day": false,
-   "venue": "Frank Lloyd Wright House",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1080,32 +1062,12 @@
    "dates": []
   },
   {
-   "id": "5cb3c3a4195b",
-   "title": "Grandma Moses: A Good Day's Work",
-   "start": "2027-01-03T11:00",
-   "end": "2027-01-03T18:00",
-   "all_day": false,
-   "venue": "Temporary Exhibition Gallery",
-   "town": "Bentonville",
-   "ring": "nwa",
-   "miles": 5,
-   "category": "Art & Museums",
-   "url": "https://crystalbridges.org/calendar",
-   "sources": [
-    "crystal-bridges"
-   ],
-   "first_seen": "2026-12-27",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "60f532b64de8",
+   "id": "60164ca8c5c0",
    "title": "Keith Haring in 3D",
    "start": "2027-01-03T11:00",
-   "end": "2027-01-03T18:00",
+   "end": null,
    "all_day": false,
-   "venue": "Johnny Mike Walker Gallery",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1120,32 +1082,12 @@
    "dates": []
   },
   {
-   "id": "4808abc79959",
+   "id": "2d9f6e599445",
    "title": "Winter Break Wonders",
    "start": "2027-01-03T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Museum Wide",
-   "town": "Bentonville",
-   "ring": "nwa",
-   "miles": 5,
-   "category": "Art & Museums",
-   "url": "https://crystalbridges.org/calendar",
-   "sources": [
-    "crystal-bridges"
-   ],
-   "first_seen": "2026-12-27",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "a7a86e410f4e",
-   "title": "Special Exhibition Tour: Grandma Moses: A Good Day's Work",
-   "start": "2027-01-03T13:00",
-   "end": "2027-01-03T14:00",
-   "all_day": false,
-   "venue": "South Exhibition Gallery",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1200,12 +1142,12 @@
    "dates": []
   },
   {
-   "id": "4af26dae34cd",
+   "id": "a58cf3fb27be",
    "title": "Many Ways of Seeing: The Alfred Stieglitz Collection",
    "start": "2027-01-04T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1214,27 +1156,27 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
   },
   {
-   "id": "ca8d4f1924f6",
+   "id": "527c3b2b880f",
    "title": "Nature Adorned: The Artistry of Tiffany & Co. and the American Imagination",
    "start": "2027-01-04T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Art & Museums",
+   "category": "Outdoors",
    "url": "https://crystalbridges.org/calendar",
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -1410,12 +1352,12 @@
    "dates": []
   },
   {
-   "id": "afdc6de91e57",
+   "id": "3772f6817548",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2027-01-07T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Frank Lloyd Wright House",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1424,7 +1366,7 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -1518,12 +1460,12 @@
    "dates": []
   },
   {
-   "id": "e97eecbdd6a7",
+   "id": "ecc6971fbe41",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2027-01-08T11:15",
    "end": null,
    "all_day": false,
-   "venue": "Frank Lloyd Wright House",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1532,7 +1474,7 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -2044,26 +1986,6 @@
    "dates": []
   },
   {
-   "id": "1a29d4aac1b9",
-   "title": "Books, BITES & Crafts",
-   "start": "2027-01-14T18:30",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Clubs & Meetups",
-   "url": "https://waltonartscenter.org/link/bf615351ba4342d8a0d48b7631650687.aspx?epslanguage=en&performanceId=33768",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "9c1bf862cc70",
    "title": "Ozark Mountain Music Festival",
    "start": "2027-01-15",
@@ -2104,21 +2026,21 @@
    "dates": []
   },
   {
-   "id": "6f4a11ed7edb",
+   "id": "ff271e084330",
    "title": "Beloved Community Festival",
    "start": "2027-01-15T18:00",
    "end": null,
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Art & Museums",
+   "category": "Festivals & Markets",
    "url": "https://crystalbridges.org/calendar",
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -2385,12 +2307,12 @@
    "dates": []
   },
   {
-   "id": "070c213e93fc",
+   "id": "c29eec4444e2",
    "title": "Building Better Brains: A Year of Progress, A Future of Possibilities",
    "start": "2027-01-19",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater",
+   "venue": "Brightwater: A Center for the Study of Food",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -2881,21 +2803,21 @@
    "dates": []
   },
   {
-   "id": "aeca34ef6668",
+   "id": "3d77ab93d1da",
    "title": "Gardening in a Changing Climate: Water & Wildlife",
    "start": "2027-01-28T13:30",
    "end": null,
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Art & Museums",
+   "category": "Outdoors",
    "url": "https://crystalbridges.org/calendar",
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -3848,12 +3770,12 @@
    "dates": []
   },
   {
-   "id": "527bb9e7c588",
+   "id": "364ff21d9f33",
    "title": "Nourishing the Brain and Body: Lifestyle Medicine for Lifelong Brain Health",
    "start": "2027-02-22",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater",
+   "venue": "Brightwater: A Center for the Study of Food",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -4309,12 +4231,12 @@
    "dates": []
   },
   {
-   "id": "7ac4fcceb8c7",
+   "id": "ce1e54d0aad7",
    "title": "The Female Brain: Protecting, Optimizing, and Thriving Across the Lifespan",
    "start": "2027-03-16",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater",
+   "venue": "Brightwater: A Center for the Study of Food",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -4432,12 +4354,12 @@
    "dates": []
   },
   {
-   "id": "6fd340d5594f",
+   "id": "bd9903720bc1",
    "title": "The National Geographic Photo Ark: Animals of Earth",
    "start": "2027-03-20T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -4446,7 +4368,7 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -5500,12 +5422,12 @@
    "dates": []
   },
   {
-   "id": "ae76540eb2f0",
+   "id": "894159cf1231",
    "title": "Mind and Matter",
    "start": "2027-04-24T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -5514,7 +5436,7 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -5621,12 +5543,12 @@
    "dates": []
   },
   {
-   "id": "429a505ba99b",
+   "id": "d8e8ab3294eb",
    "title": "Beauty Begins in the Brain: The Skin-Brain Connection",
    "start": "2027-04-27",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater",
+   "venue": "Brightwater: A Center for the Study of Food",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -5681,12 +5603,12 @@
    "dates": []
   },
   {
-   "id": "4aa83e50233a",
+   "id": "5def0d216b3a",
    "title": "The Brain-Body Connection: Prevention, Resilience and Healthy Aging",
    "start": "2027-04-29",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater",
+   "venue": "Brightwater: A Center for the Study of Food",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -5861,12 +5783,12 @@
    "dates": []
   },
   {
-   "id": "094642ac9792",
+   "id": "ae36e405c672",
    "title": "Brain-Healthy Brunch & BHI Mindful Triathlon™",
    "start": "2027-05-01",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater",
+   "venue": "Brightwater: A Center for the Study of Food",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -6142,12 +6064,12 @@
    "dates": []
   },
   {
-   "id": "f6dc3fdb0d9f",
+   "id": "a93c2d7a2f6f",
    "title": "State of the Art 2027",
    "start": "2027-05-15T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -6156,7 +6078,7 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -6869,22 +6791,6 @@
   },
   {
    "name": "Eureka Springs School of the Arts workshops",
-   "last_ok": null
-  },
-  {
-   "name": "Eventbrite classes (Bentonville)",
-   "last_ok": null
-  },
-  {
-   "name": "Eventbrite classes (Fayetteville)",
-   "last_ok": null
-  },
-  {
-   "name": "Eventbrite classes (Rogers)",
-   "last_ok": null
-  },
-  {
-   "name": "Eventbrite classes (Springdale)",
    "last_ok": null
   },
   {
