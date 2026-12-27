@@ -28,6 +28,17 @@ def _to_raws(e: dict, source: str, today: date) -> list[RawEvent]:
     return [mk(e["start"], e.get("end"))]
 
 
+def on_venue(prev_events: list[dict], only_venue: dict[str, str]) -> list[dict]:
+    """Forget what a venue-only source listed last time at other places, so it isn't restored."""
+    out = []
+    for e in prev_events:
+        venue = (e.get("venue") or "").lower()
+        sources = [n for n in e.get("sources", []) if n not in only_venue or only_venue[n].lower() in venue]
+        if sources:
+            out.append({**e, "sources": sources})
+    return out
+
+
 def carry_forward(results: dict, prev_health: dict, prev_events: list[dict], today: date,
                   may_be_empty=frozenset()):
     """may_be_empty: sources whose page is often empty between seasons. Zero events counts as ok

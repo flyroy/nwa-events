@@ -102,3 +102,10 @@ def test_may_be_empty_source_still_fails_when_listed_events_vanish():
     prev = [prev_event(1)]
     out, h = carry_forward({"a": []}, health("a", 1), prev, TODAY, may_be_empty={"a"})
     assert len(out["a"]) == 1 and h["sources"]["a"]["status"] == "failed"
+
+
+def test_off_venue_leftovers_are_not_carried_forward():
+    from nwa.state import on_venue
+    prev = [prev_event(1, venue=None), prev_event(2, venue="NWA Convention Center")]
+    kept = on_venue(prev, {"a": "Convention"})
+    assert [e["id"] for e in kept] == ["id2"]

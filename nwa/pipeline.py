@@ -15,7 +15,7 @@ from .dedupe import merge
 from .model import CHI, Event
 from .readers import READERS, http_fetch
 from .rules import apply_rules, load_rules
-from .state import carry_forward, issue_body, stamp_first_seen
+from .state import carry_forward, issue_body, stamp_first_seen, on_venue
 
 log = logging.getLogger("nwa")
 ROOT = Path(__file__).resolve().parent.parent
@@ -59,7 +59,8 @@ def run(config_dir: Path, out_dir: Path, today: date, fetch=http_fetch, classify
             log.warning("%s failed: %s", src["name"], exc)
             results[src["name"]] = exc
 
-    raws_by_source, health = carry_forward(results, prev_health, prev["events"], today,
+    kept_prev = on_venue(prev["events"], {s["name"]: s["only_venue"] for s in sources if s.get("only_venue")})
+    raws_by_source, health = carry_forward(results, prev_health, kept_prev, today,
                                            may_be_empty={s["name"] for s in sources if s.get("may_be_empty")})
     health["sources"].update(skipped)
 
