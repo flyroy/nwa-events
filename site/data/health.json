@@ -183,11 +183,11 @@
    "error": null
   },
   "springdale-convention": {
-   "status": "ok",
-   "count": 5,
+   "status": "failed",
+   "count": 0,
    "good_count": 5,
    "last_ok": "2026-12-27",
-   "error": null
+   "error": "no events returned"
   },
   "rodeo-of-the-ozarks": {
    "status": "ok",
@@ -218,8 +218,8 @@
    "error": null
   }
  },
- "generated": "2026-12-27T15:10",
- "event_count": 482,
+ "generated": "2026-12-27T15:15",
+ "event_count": 480,
  "dropped": [
   {
    "title": "Treaty Oak Revival",
@@ -227,7 +227,7 @@
    "reason": "church (revival)"
   },
   {
-   "title": "Drop-in Tour: Architecture - Crystal Bridges",
+   "title": "Frank Lloyd Wright Tours - Guided",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -237,12 +237,12 @@
    "reason": "override"
   },
   {
-   "title": "Drop-in Tour: Collection Highlights",
+   "title": "Drop-in Tour: Architecture - Crystal Bridges",
    "source": "crystal-bridges",
    "reason": "override"
   },
   {
-   "title": "Frank Lloyd Wright Tours - Guided",
+   "title": "Drop-in Tour: Collection Highlights",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -1342,39 +1342,34 @@
    "reason": "outside area"
   },
   {
+   "title": "New Year's Eve Party at Pub on the Bricks",
+   "source": "nwa-daily",
+   "reason": "excluded venue"
+  },
+  {
    "title": "Dr. Seuss’s The Cat in the Hat – Live on Stage!",
    "source": "wac",
-   "reason": "ai: Aimed at young children (Dr. Seuss kids show)"
+   "reason": "ai: Children's stage show aimed at young kids"
   },
   {
    "title": "The Gruffalo",
    "source": "wac",
-   "reason": "ai: Aimed at young children (kids' theater)"
+   "reason": "ai: Children's show aimed at young children"
   },
   {
    "title": "Tutti Frutti's The Boy Who Cried Wolf",
    "source": "wac",
-   "reason": "ai: Aimed at young children (kids' theater)"
+   "reason": "ai: Children's theater show aimed at young kids"
   },
   {
    "title": "Big Sassy Bingo",
    "source": "eureka-springs",
-   "reason": "ai: Bar bingo night at a brewery"
-  },
-  {
-   "title": "Ring In 2027 in Your Best at Ozark Music Hall's Black Opal Ball",
-   "source": "springdale-convention",
-   "reason": "ai: New Year's Eve ball at a music venue, party and nightlife style"
+   "reason": "ai: Bar bingo night at a brewery, explicitly excluded."
   },
   {
    "title": "Downtown Bentonville Inc.'s New Year's Eve: Ultimate House Party",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve house party, club-style party night"
-  },
-  {
-   "title": "Topgolf Rogers New Year's Eve 2027",
-   "source": "nwa-daily",
-   "reason": "ai: New Year's Eve party night at a nightlife entertainment venue"
+   "reason": "ai: New Year's Eve house party at a venue; party event excluded."
   }
  ]
 }
