@@ -85,11 +85,11 @@
    "error": null
   },
   "explore-nwa": {
-   "status": "ok",
-   "count": 126,
+   "status": "failed",
+   "count": 0,
    "good_count": 126,
    "last_ok": "2026-12-27",
-   "error": null
+   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   "honeycomb": {
    "status": "ok",
@@ -148,8 +148,8 @@
    "error": "no events returned"
   }
  },
- "generated": "2026-12-27T13:12",
- "event_count": 333,
+ "generated": "2026-12-27T13:16",
+ "event_count": 336,
  "dropped": [
   {
    "title": "Treaty Oak Revival",
@@ -157,12 +157,12 @@
    "reason": "church (revival)"
   },
   {
-   "title": "Drop-in Tour: Architecture - Crystal Bridges",
+   "title": "Drop-in Tour: Big Picture - Art, Architecture, and Nature",
    "source": "crystal-bridges",
    "reason": "override"
   },
   {
-   "title": "Drop-in Tour: Big Picture - Art, Architecture, and Nature",
+   "title": "Drop-in Tour: Architecture - Crystal Bridges",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -1027,186 +1027,6 @@
    "reason": "trivia"
   },
   {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "The Sequoyah Ukulele Society",
-   "source": "explore-nwa",
-   "reason": "outside area"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Intro to Wheel Throwing (6-Week Series)",
-   "source": "explore-nwa",
-   "reason": "outside area"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "The Sequoyah Ukulele Society",
-   "source": "explore-nwa",
-   "reason": "outside area"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Intro to Wheel Throwing (6-Week Series)",
-   "source": "explore-nwa",
-   "reason": "outside area"
-  },
-  {
-   "title": "The Sequoyah Ukulele Society",
-   "source": "explore-nwa",
-   "reason": "outside area"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "The Sequoyah Ukulele Society",
-   "source": "explore-nwa",
-   "reason": "outside area"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Intro to Wheel Throwing (6-Week Series)",
-   "source": "explore-nwa",
-   "reason": "outside area"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "The Sequoyah Ukulele Society",
-   "source": "explore-nwa",
-   "reason": "outside area"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "The Sequoyah Ukulele Society",
-   "source": "explore-nwa",
-   "reason": "outside area"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Annual Berryville Ice Cream Social Sponsored by Tyson Foods and Hiland Dairy",
-   "source": "explore-nwa",
-   "reason": "outside area"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
    "title": "Sunday Sessions with Skye at Gravel Bar at Wanderoo Lodge",
    "source": "eureka-springs",
    "reason": "override"
@@ -1237,24 +1057,19 @@
    "reason": "trivia"
   },
   {
-   "title": "Books, BITES & Crafts",
-   "source": "wac",
-   "reason": "ai: Likely a children's family program (books and crafts), not clearly adult-oriented"
-  },
-  {
    "title": "Dr. Seuss’s The Cat in the Hat – Live on Stage!",
    "source": "wac",
-   "reason": "ai: Aimed at young children (Dr. Seuss kids' show)"
+   "reason": "ai: Children's stage show aimed at young kids"
   },
   {
    "title": "The Gruffalo",
    "source": "wac",
-   "reason": "ai: Aimed at young children (children's theater)"
+   "reason": "ai: Children's theater show aimed at young kids"
   },
   {
    "title": "Tutti Frutti's The Boy Who Cried Wolf",
    "source": "wac",
-   "reason": "ai: Aimed at young children (kids' puppet/theater show)"
+   "reason": "ai: Children's puppet/theater show aimed at kids"
   }
  ]
 }
