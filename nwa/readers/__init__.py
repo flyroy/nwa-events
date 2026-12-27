@@ -19,7 +19,7 @@ def http_fetch(url: str) -> str:
     return r.text
 
 
-from . import ace, communico, ical, jsonld, shopify, ticketmaster, tribe  # noqa: E402
+from . import ace, communico, ical, imperisoft, jsonld, shopify, ticketmaster, tribe  # noqa: E402
 
 READERS: dict[str, Callable] = {
     "ical": ical.read,
@@ -29,6 +29,7 @@ READERS: dict[str, Callable] = {
     "communico": communico.read,
     "tribe": tribe.read,
     "shopify": shopify.read,
+    "imperisoft": imperisoft.read,
 }
 
 try:  # registered in Task 3

@@ -177,3 +177,13 @@ def test_jsonld_skips_online_only_events():
     {"@type":"Event","name":"Photo Walk","startDate":"2027-01-06T09:00-06:00","location":{"@type":"Place","name":"Crystal Bridges","address":{"addressLocality":"Bentonville"}}}]</script>"""
     out = READERS["jsonld"]({"name": "m", "url": "https://x", "method": "jsonld", "town": "Fayetteville"}, lambda u: html, today=date(2027, 1, 1))
     assert [e.title for e in out] == ["Photo Walk"]
+
+
+def test_imperisoft_workshop_reader():
+    src = {"name": "essa", "url": "https://reg.example/essa-art/Search/Registration.aspx", "method": "imperisoft", "town": "Eureka Springs"}
+    out = READERS["imperisoft"](src, lambda u: (FIX / "imperisoft.html").read_text(), today=date(2027, 1, 1))
+    assert [e.title for e in out] == ["Intro to Drawing at the ESCC", "Scandinavian Bentwood Boxes"]
+    a, b = out
+    assert a.start == "2027-02-06T09:30:00" and a.end is None and a.venue == "Eureka Springs Community Center"
+    assert b.start == "2027-03-18T09:00:00" and b.end == "2027-03-21T16:00:00" and b.venue == "Wood Studio"
+    assert a.category_hint == "Talks & Classes" and a.url == src["url"]

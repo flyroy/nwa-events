@@ -116,24 +116,32 @@ sources:
     label: Eventbrite classes (Fayetteville)
     url: https://www.eventbrite.com/d/ar--fayetteville/classes/
     method: jsonld
+    enabled: false
+    note: Eventbrite refuses requests from GitHub's servers (HTTP 405, 27 Dec 2026). Not worked around.
     town: Fayetteville
     category: Talks & Classes
   - name: eventbrite-bentonville
     label: Eventbrite classes (Bentonville)
     url: https://www.eventbrite.com/d/ar--bentonville/classes/
     method: jsonld
+    enabled: false
+    note: Eventbrite refuses requests from GitHub's servers (HTTP 405, 27 Dec 2026). Not worked around.
     town: Bentonville
     category: Talks & Classes
   - name: eventbrite-rogers
     label: Eventbrite classes (Rogers)
     url: https://www.eventbrite.com/d/ar--rogers/classes/
     method: jsonld
+    enabled: false
+    note: Eventbrite refuses requests from GitHub's servers (HTTP 405, 27 Dec 2026). Not worked around.
     town: Rogers
     category: Talks & Classes
   - name: eventbrite-springdale
     label: Eventbrite classes (Springdale)
     url: https://www.eventbrite.com/d/ar--springdale/classes/
     method: jsonld
+    enabled: false
+    note: Eventbrite refuses requests from GitHub's servers (HTTP 405, 27 Dec 2026). Not worked around.
     town: Springdale
     category: Talks & Classes
 
@@ -158,7 +166,7 @@ sources:
   - name: essa
     label: Eureka Springs School of the Arts workshops
     url: https://reg131.imperisoft.com/essa-art/Search/Registration.aspx
-    method: ai
+    method: imperisoft
     town: Eureka Springs
     venue: true
     category: Talks & Classes
