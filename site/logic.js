@@ -121,3 +121,11 @@ export function safeUrl(u) {
 }
 
 export const isNew = (ev, generated) => !!generated && ev.first_seen === generated.slice(0, 10);
+
+// A home-screen app can sit in the background for days and come back showing old data.
+// Reload when it returns after 30+ minutes away or on a new Chicago day.
+export function shouldReload(hiddenAt, now, loadedDay) {
+  if (hiddenAt == null) return false;
+  const day = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(now));
+  return now - hiddenAt >= 30 * 60e3 || day !== loadedDay;
+}

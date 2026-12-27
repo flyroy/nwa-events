@@ -118,3 +118,12 @@ import { CATEGORIES } from "../logic.js";
 test("page knows the clubs category", () => {
   assert.ok(CATEGORIES.includes("Clubs & Meetups"));
 });
+
+test("home-screen app reloads after a long time away or on a new day", async () => {
+  const { shouldReload } = await import("../logic.js");
+  const t = Date.parse("2027-01-13T15:00:00Z"); // 9 am Chicago
+  assert.equal(shouldReload(t, t + 5 * 60e3, "2027-01-13"), false);
+  assert.equal(shouldReload(t, t + 31 * 60e3, "2027-01-13"), true);
+  assert.equal(shouldReload(Date.parse("2027-01-14T05:50:00Z"), Date.parse("2027-01-14T06:05:00Z"), "2027-01-13"), true);
+  assert.equal(shouldReload(null, t, "2027-01-13"), false);
+});

@@ -1,4 +1,4 @@
-import { range, visible, dotDays, ics, isNew, safeUrl, shiftWeek, addDays, dow, WEEKDAYS, CATEGORIES } from "./logic.js";
+import { range, visible, dotDays, ics, isNew, safeUrl, shiftWeek, addDays, dow, WEEKDAYS, CATEGORIES, shouldReload } from "./logic.js";
 
 const CATS = CATEGORIES;
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -164,3 +164,13 @@ async function load() {
   render();
 }
 load();
+
+let hiddenAt = null;
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "hidden") { hiddenAt = Date.now(); return; }
+  if (shouldReload(hiddenAt, Date.now(), today)) location.reload();
+  hiddenAt = null;
+});
+window.addEventListener("pageshow", (e) => {
+  if (e.persisted && shouldReload(hiddenAt ?? 0, Date.now(), today)) location.reload();
+});
