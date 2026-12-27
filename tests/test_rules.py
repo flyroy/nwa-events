@@ -203,3 +203,13 @@ def test_bar_nights_excluded():
 def test_jazz_club_concert_is_not_a_club_meeting():
     kept, _ = run([raw("Starrlight Jazz Club: Huntertones", venue="Walton Arts Center", town="Fayetteville")])
     assert kept[0].category == "Music & Symphony"
+
+
+def test_end_before_start_is_dropped():
+    kept, _ = run([raw("Noon Year's Eve Party", start="2026-12-31T10:00", end="2026-12-31T00:00")])
+    assert len(kept) == 1 and kept[0].end is None
+
+
+def test_end_after_start_is_kept():
+    kept, _ = run([raw("Gallery Talk", start="2027-01-14T10:00", end="2027-01-14T12:00")])
+    assert kept[0].end is not None and kept[0].end.hour == 12

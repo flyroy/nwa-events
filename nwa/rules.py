@@ -82,6 +82,8 @@ def apply_rules(raws: list[RawEvent], source_defaults: dict, classify=ai.classif
         except Exception:  # one bad record never stops the run
             drop(raw, "bad date")
             continue
+        if end and end < start:  # e.g. "10am-12" read as midnight; keep the start, lose the bad end
+            end = None
         place = _resolve_town(raw, source_defaults)
         if not place:
             drop(raw, "outside area")
