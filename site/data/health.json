@@ -135,8 +135,8 @@
   },
   "tulsa-pac": {
    "status": "ok",
-   "count": 7,
-   "good_count": 7,
+   "count": 5,
+   "good_count": 5,
    "last_ok": "2026-12-27",
    "error": null
   },
@@ -183,11 +183,11 @@
    "error": null
   },
   "springdale-convention": {
-   "status": "failed",
+   "status": "ok",
    "count": 0,
-   "good_count": 5,
+   "good_count": 0,
    "last_ok": "2026-12-27",
-   "error": "no events returned"
+   "error": null
   },
   "rodeo-of-the-ozarks": {
    "status": "ok",
@@ -218,8 +218,8 @@
    "error": null
   }
  },
- "generated": "2026-12-27T15:15",
- "event_count": 480,
+ "generated": "2026-12-27T15:19",
+ "event_count": 475,
  "dropped": [
   {
    "title": "Treaty Oak Revival",
@@ -227,12 +227,12 @@
    "reason": "church (revival)"
   },
   {
-   "title": "Frank Lloyd Wright Tours - Guided",
+   "title": "Drop-in Tour: Big Picture - Art, Architecture, and Nature",
    "source": "crystal-bridges",
    "reason": "override"
   },
   {
-   "title": "Drop-in Tour: Big Picture - Art, Architecture, and Nature",
+   "title": "Frank Lloyd Wright Tours - Guided",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -267,12 +267,12 @@
    "reason": "override"
   },
   {
-   "title": "Drop-in Tour: Collection Highlights",
+   "title": "Frank Lloyd Wright Tours - Guided",
    "source": "crystal-bridges",
    "reason": "override"
   },
   {
-   "title": "Frank Lloyd Wright Tours - Guided",
+   "title": "Drop-in Tour: Collection Highlights",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -1349,27 +1349,27 @@
   {
    "title": "Dr. Seuss’s The Cat in the Hat – Live on Stage!",
    "source": "wac",
-   "reason": "ai: Children's stage show aimed at young kids"
+   "reason": "ai: Aimed at young children"
   },
   {
    "title": "The Gruffalo",
    "source": "wac",
-   "reason": "ai: Children's show aimed at young children"
+   "reason": "ai: Aimed at young children"
   },
   {
    "title": "Tutti Frutti's The Boy Who Cried Wolf",
    "source": "wac",
-   "reason": "ai: Children's theater show aimed at young kids"
+   "reason": "ai: Aimed at young children"
   },
   {
    "title": "Big Sassy Bingo",
    "source": "eureka-springs",
-   "reason": "ai: Bar bingo night at a brewery, explicitly excluded."
+   "reason": "ai: Bar bingo night at a brewery."
   },
   {
    "title": "Downtown Bentonville Inc.'s New Year's Eve: Ultimate House Party",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve house party at a venue; party event excluded."
+   "reason": "ai: New Year's Eve house party, a club-style party event."
   }
  ]
 }
