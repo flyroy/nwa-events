@@ -211,8 +211,8 @@
    "error": null
   }
  },
- "generated": "2026-12-27T14:58",
- "event_count": 475,
+ "generated": "2026-12-27T15:03",
+ "event_count": 473,
  "dropped": [
   {
    "title": "Treaty Oak Revival",
@@ -220,7 +220,7 @@
    "reason": "church (revival)"
   },
   {
-   "title": "Drop-in Tour: Architecture - Crystal Bridges",
+   "title": "Frank Lloyd Wright Tours - Guided",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -230,12 +230,12 @@
    "reason": "override"
   },
   {
-   "title": "Drop-in Tour: Collection Highlights",
+   "title": "Drop-in Tour: Architecture - Crystal Bridges",
    "source": "crystal-bridges",
    "reason": "override"
   },
   {
-   "title": "Frank Lloyd Wright Tours - Guided",
+   "title": "Drop-in Tour: Collection Highlights",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -255,17 +255,17 @@
    "reason": "override"
   },
   {
+   "title": "Frank Lloyd Wright Tours - Guided",
+   "source": "crystal-bridges",
+   "reason": "override"
+  },
+  {
    "title": "Drop-in Tour: Big Picture - Art, Architecture, and Nature",
    "source": "crystal-bridges",
    "reason": "override"
   },
   {
    "title": "Drop-in Tour: Collection Highlights",
-   "source": "crystal-bridges",
-   "reason": "override"
-  },
-  {
-   "title": "Frank Lloyd Wright Tours - Guided",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -1322,17 +1322,17 @@
   {
    "title": "Dr. Seuss’s The Cat in the Hat – Live on Stage!",
    "source": "wac",
-   "reason": "ai: Aimed at young children"
+   "reason": "ai: Children's stage show aimed at young kids"
   },
   {
    "title": "The Gruffalo",
    "source": "wac",
-   "reason": "ai: Aimed at young children"
+   "reason": "ai: Children's story-based show aimed at young kids"
   },
   {
    "title": "Tutti Frutti's The Boy Who Cried Wolf",
    "source": "wac",
-   "reason": "ai: Children's theater production"
+   "reason": "ai: Children's theater show aimed at young kids"
   },
   {
    "title": "Big Sassy Bingo",

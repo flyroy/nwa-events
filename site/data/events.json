@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T14:58",
+ "generated": "2026-12-27T15:03",
  "events": [
   {
    "id": "5fef89c277b4",
@@ -92,7 +92,7 @@
    "town": "Branson",
    "ring": "far",
    "miles": 85,
-   "category": "Theater & Comedy",
+   "category": "Music & Symphony",
    "url": "https://www.explorebranson.com/event/best-of-dean-martin/5338/",
    "sources": [
     "branson-featured"
@@ -286,7 +286,7 @@
    "id": "e459c3be8657",
    "title": "Keith Haring in 3D",
    "start": "2026-12-27T11:00",
-   "end": "2026-12-27T16:00",
+   "end": "2026-12-27T18:00",
    "all_day": false,
    "venue": "Johnny Mike Walker Gallery",
    "town": "Bentonville",
@@ -913,8 +913,8 @@
    "dates": []
   },
   {
-   "id": "0695bf8fe87b",
-   "title": "Tulsa Oilers Hockey vs. Kansas City Mavericks",
+   "id": "ffd13f6ef1fe",
+   "title": "Tulsa Oilers vs. Kansas City Mavericks",
    "start": "2027-01-02",
    "end": null,
    "all_day": true,
@@ -1986,8 +1986,8 @@
    "dates": []
   },
   {
-   "id": "b85195c56d64",
-   "title": "Tulsa Oilers Hockey vs. Idaho Steelheads",
+   "id": "274056c11262",
+   "title": "Tulsa Oilers vs. Idaho Steelheads",
    "start": "2027-01-13",
    "end": null,
    "all_day": true,
@@ -2126,26 +2126,6 @@
    "dates": []
   },
   {
-   "id": "aafea71b1713",
-   "title": "NWA Boat and Outdoor Expo",
-   "start": "2027-01-14",
-   "end": null,
-   "all_day": true,
-   "venue": "Rogers Convention Center",
-   "town": "Rogers",
-   "ring": "nwa",
-   "miles": 0,
-   "category": "Festivals & Markets",
-   "url": "https://www.nwaboatoutdoorexpo.com/",
-   "sources": [
-    "boat-expo"
-   ],
-   "first_seen": "2026-12-27",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "83fff3f49add",
    "title": "Crimes & Clues",
    "start": "2027-01-14T09:30",
@@ -2186,8 +2166,8 @@
    "dates": []
   },
   {
-   "id": "7bab4a6aa77d",
-   "title": "Get a Head Start on Lake Season at the Rogers Convention Center",
+   "id": "aafea71b1713",
+   "title": "NWA Boat and Outdoor Expo",
    "start": "2027-01-14T15:00",
    "end": null,
    "all_day": false,
@@ -2196,8 +2176,9 @@
    "ring": "nwa",
    "miles": 0,
    "category": "Festivals & Markets",
-   "url": "https://www.belocalnwa.com/venue/rogers-convention-center/",
+   "url": "https://www.nwaboatoutdoorexpo.com/",
    "sources": [
+    "boat-expo",
     "rogers-convention"
    ],
    "first_seen": "2026-12-27",
@@ -2286,8 +2267,8 @@
    "dates": []
   },
   {
-   "id": "6441c78804e4",
-   "title": "Tulsa Oilers Hockey vs. Idaho Steelheads",
+   "id": "08eb9136e32c",
+   "title": "Tulsa Oilers vs. Idaho Steelheads",
    "start": "2027-01-15",
    "end": null,
    "all_day": true,
@@ -2386,8 +2367,8 @@
    "dates": []
   },
   {
-   "id": "a97c1301f846",
-   "title": "Tulsa Oilers Hockey vs. Idaho Steelheads",
+   "id": "269901fee237",
+   "title": "Tulsa Oilers vs. Idaho Steelheads",
    "start": "2027-01-16",
    "end": null,
    "all_day": true,
@@ -2527,8 +2508,8 @@
    "dates": []
   },
   {
-   "id": "62ca8e11f3c1",
-   "title": "Tulsa Oilers Hockey vs. Wichita Thunder",
+   "id": "623bb7d52670",
+   "title": "Tulsa Oilers vs. Wichita Thunder",
    "start": "2027-01-17",
    "end": null,
    "all_day": true,
@@ -3964,8 +3945,8 @@
    "dates": []
   },
   {
-   "id": "65d0fba7695b",
-   "title": "Sip Beer Outdoors in February at Frost Fest in Fayetteville",
+   "id": "58ed0bc25142",
+   "title": "Frost Fest Outdoor Beer Festival",
    "start": "2027-02-06T13:00",
    "end": null,
    "all_day": false,
@@ -4229,8 +4210,8 @@
    "dates": []
   },
   {
-   "id": "5f25be5b4431",
-   "title": "Score Show-Only Deals From 125+ Exhibitors at Rogers Convention Center",
+   "id": "b07d9e1e9008",
+   "title": "NWA Home & Outdoor Living Expo",
    "start": "2027-02-12",
    "end": null,
    "all_day": true,
@@ -5050,8 +5031,8 @@
    "dates": []
   },
   {
-   "id": "2a81bc64d05c",
-   "title": "Brown Bag It: Finnegans Awake",
+   "id": "d9ec736f3ef6",
+   "title": "Finnegans Awake",
    "start": "2027-03-03T12:10",
    "end": null,
    "all_day": false,
@@ -5310,8 +5291,8 @@
    "dates": []
   },
   {
-   "id": "bc40168dd1c7",
-   "title": "The Musicians of Bremen, LIVE! (morning show)",
+   "id": "1320b27a9d99",
+   "title": "The Musicians of Bremen, LIVE!",
    "start": "2027-03-10T09:30",
    "end": null,
    "all_day": false,
@@ -5319,7 +5300,7 @@
    "town": "Tulsa",
    "ring": "far",
    "miles": 115,
-   "category": "Music & Symphony",
+   "category": "Theater & Comedy",
    "url": "https://tulsapac.com/tpac-presents",
    "sources": [
     "tulsa-pac"
@@ -5330,8 +5311,8 @@
    "dates": []
   },
   {
-   "id": "8f98bdb365ff",
-   "title": "The Musicians of Bremen, LIVE! (late morning show)",
+   "id": "1320b27a9d99",
+   "title": "The Musicians of Bremen, LIVE!",
    "start": "2027-03-10T11:30",
    "end": null,
    "all_day": false,
@@ -5339,7 +5320,7 @@
    "town": "Tulsa",
    "ring": "far",
    "miles": 115,
-   "category": "Music & Symphony",
+   "category": "Theater & Comedy",
    "url": "https://tulsapac.com/tpac-presents",
    "sources": [
     "tulsa-pac"
@@ -5370,8 +5351,8 @@
    "dates": []
   },
   {
-   "id": "ed7c1b8843e5",
-   "title": "The Musicians of Bremen, LIVE! (evening show)",
+   "id": "1320b27a9d99",
+   "title": "The Musicians of Bremen, LIVE!",
    "start": "2027-03-10T18:30",
    "end": null,
    "all_day": false,
@@ -5379,7 +5360,7 @@
    "town": "Tulsa",
    "ring": "far",
    "miles": 115,
-   "category": "Music & Symphony",
+   "category": "Theater & Comedy",
    "url": "https://tulsapac.com/tpac-presents",
    "sources": [
     "tulsa-pac"
@@ -5814,8 +5795,8 @@
    "dates": []
   },
   {
-   "id": "e23aab0f0287",
-   "title": "Geek Out for Two Days at Northwest Arkansas Comic Con in Rogers",
+   "id": "98fad5d4003b",
+   "title": "Northwest Arkansas Comic Con",
    "start": "2027-03-20T10:00",
    "end": "2027-03-21T00:00",
    "all_day": false,
@@ -6336,8 +6317,8 @@
    "dates": []
   },
   {
-   "id": "460c572748b6",
-   "title": "Shop Retro Racks at the Time Travelers Vintage Expo in Rogers",
+   "id": "14c9df956fde",
+   "title": "Time Travelers Vintage Expo",
    "start": "2027-04-03",
    "end": null,
    "all_day": true,
@@ -6637,8 +6618,8 @@
    "dates": []
   },
   {
-   "id": "b4484f89a0b9",
-   "title": "Hunt for Treasure at Vintage Market Days at the Benton County Fairgrounds",
+   "id": "d8916630903e",
+   "title": "Vintage Market Days of NW Arkansas",
    "start": "2027-04-09T10:00",
    "end": "2027-04-11T00:00",
    "all_day": false,
@@ -6647,28 +6628,9 @@
    "ring": "nwa",
    "miles": 5,
    "category": "Festivals & Markets",
-   "url": "https://www.belocalnwa.com/venue/benton-county-fair-grounds/",
-   "sources": [
-    "benton-fairgrounds"
-   ],
-   "first_seen": "2026-12-27",
-   "kind": "multi_day",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "d8916630903e",
-   "title": "Vintage Market Days of NW Arkansas",
-   "start": "2027-04-09T10:00",
-   "end": "2027-04-11T16:00",
-   "all_day": false,
-   "venue": "Benton County Fairgrounds",
-   "town": "Bentonville",
-   "ring": "nwa",
-   "miles": 5,
-   "category": "Festivals & Markets",
    "url": "https://www.vintagemarketdays.com/market/nw-arkansas/index.php",
    "sources": [
+    "benton-fairgrounds",
     "vintage-market-days"
    ],
    "first_seen": "2026-12-27",
@@ -7884,7 +7846,7 @@
   },
   {
    "id": "ae36e405c672",
-   "title": "Brain-Healthy Brunch & BHI Mindful Triathlon",
+   "title": "Brain-Healthy Brunch & BHI Mindful Triathlon™",
    "start": "2027-05-01",
    "end": null,
    "all_day": true,
@@ -8224,8 +8186,8 @@
    "dates": []
   },
   {
-   "id": "1cdf5dabd789",
-   "title": "Brown Bag It: Randy Wimer",
+   "id": "1e53d8c70dbf",
+   "title": "Randy Wimer",
    "start": "2027-05-05T12:10",
    "end": null,
    "all_day": false,
