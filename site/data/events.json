@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T13:24",
+ "generated": "2026-12-27T13:44",
  "events": [
   {
    "id": "5fef89c277b4",
@@ -382,8 +382,8 @@
    "dates": []
   },
   {
-   "id": "d20fe8f76bb3",
-   "title": "Tournament of Champions",
+   "id": "52d3afc24e6d",
+   "title": "Public Service Company of Oklahoma Tournament of Champions",
    "start": "2026-12-28",
    "end": null,
    "all_day": true,
@@ -591,12 +591,12 @@
    "dates": []
   },
   {
-   "id": "555caeb96d35",
+   "id": "a4252110bef8",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2026-12-31T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Frank Lloyd Wright House",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -872,12 +872,12 @@
    "dates": []
   },
   {
-   "id": "d6595dc551b9",
+   "id": "99fa9ac42f8d",
    "title": "Frank Lloyd Wright Tours - Guided",
    "start": "2027-01-01T10:30",
    "end": null,
    "all_day": false,
-   "venue": "Frank Lloyd Wright House",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -886,18 +886,18 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
   },
   {
-   "id": "f9e198b32e8e",
+   "id": "3ca1cf174d57",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2027-01-01T11:15",
    "end": null,
    "all_day": false,
-   "venue": "Frank Lloyd Wright House",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -981,12 +981,12 @@
    ]
   },
   {
-   "id": "e253efdb2b9f",
+   "id": "2254faa784f0",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2027-01-02T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Frank Lloyd Wright House",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1021,12 +1021,12 @@
    "dates": []
   },
   {
-   "id": "673e8ea59b83",
+   "id": "7ddecc4b650e",
    "title": "Frank Lloyd Wright Tours - Guided",
    "start": "2027-01-03T10:30",
    "end": null,
    "all_day": false,
-   "venue": "Frank Lloyd Wright House",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1371,12 +1371,12 @@
    "dates": []
   },
   {
-   "id": "afdc6de91e57",
+   "id": "3772f6817548",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2027-01-07T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Frank Lloyd Wright House",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1479,12 +1479,12 @@
    "dates": []
   },
   {
-   "id": "e97eecbdd6a7",
+   "id": "ecc6971fbe41",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2027-01-08T11:15",
    "end": null,
    "all_day": false,
-   "venue": "Frank Lloyd Wright House",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -3628,6 +3628,26 @@
    "dates": []
   },
   {
+   "id": "a0735ee7b51d",
+   "title": "John Lloyd Young's Broadway",
+   "start": "2027-02-13T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Liddy Doenges Theatre",
+   "town": "Tulsa",
+   "ring": "far",
+   "miles": 115,
+   "category": "Theater & Comedy",
+   "url": "https://tulsapac.com/tpac-presents",
+   "sources": [
+    "tulsa-pac"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "2de7eb304a1b",
    "title": "Candlelight Concert: Valentine's Day Special",
    "start": "2027-02-13T20:30",
@@ -3663,6 +3683,26 @@
     "razorbacks-wbb"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9345d61033b5",
+   "title": "AILEY II — The Next Generation of Dance",
+   "start": "2027-02-15T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "John H. Williams Theatre",
+   "town": "Tulsa",
+   "ring": "far",
+   "miles": 115,
+   "category": "Theater & Comedy",
+   "url": "https://tulsapac.com/tpac-presents",
+   "sources": [
+    "tulsa-pac"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -4029,6 +4069,26 @@
    "dates": []
   },
   {
+   "id": "2a81bc64d05c",
+   "title": "Brown Bag It: Finnegans Awake",
+   "start": "2027-03-03T12:10",
+   "end": null,
+   "all_day": false,
+   "venue": "Westby Pavilion",
+   "town": "Tulsa",
+   "ring": "far",
+   "miles": 115,
+   "category": "Music & Symphony",
+   "url": "https://tulsapac.com/tpac-presents",
+   "sources": [
+    "tulsa-pac"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "b56a4ea26a5b",
    "title": "CFI Learning Lab: 3D Printing (Ages 13+)",
    "start": "2027-03-04T10:00",
@@ -4184,6 +4244,66 @@
     "momentary"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "e621f526a30e",
+   "title": "The Musicians of Bremen, LIVE! (9:30 a.m. show)",
+   "start": "2027-03-10T09:30",
+   "end": null,
+   "all_day": false,
+   "venue": "John H. Williams Theatre",
+   "town": "Tulsa",
+   "ring": "far",
+   "miles": 115,
+   "category": "Music & Symphony",
+   "url": "https://tulsapac.com/tpac-presents",
+   "sources": [
+    "tulsa-pac"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "aa4a3f50f994",
+   "title": "The Musicians of Bremen, LIVE! (11:30 a.m. show)",
+   "start": "2027-03-10T11:30",
+   "end": null,
+   "all_day": false,
+   "venue": "John H. Williams Theatre",
+   "town": "Tulsa",
+   "ring": "far",
+   "miles": 115,
+   "category": "Music & Symphony",
+   "url": "https://tulsapac.com/tpac-presents",
+   "sources": [
+    "tulsa-pac"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "74bd4645bad7",
+   "title": "The Musicians of Bremen, LIVE! (6:30 p.m. show)",
+   "start": "2027-03-10T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "John H. Williams Theatre",
+   "town": "Tulsa",
+   "ring": "far",
+   "miles": 115,
+   "category": "Music & Symphony",
+   "url": "https://tulsapac.com/tpac-presents",
+   "sources": [
+    "tulsa-pac"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -5983,7 +6103,7 @@
   },
   {
    "id": "094642ac9792",
-   "title": "Brain-Healthy Brunch & BHI Mindful Triathlon™",
+   "title": "Brain-Healthy Brunch & BHI Mindful Triathlon",
    "start": "2027-05-01",
    "end": null,
    "all_day": true,
@@ -6223,6 +6343,26 @@
    "dates": []
   },
   {
+   "id": "1cdf5dabd789",
+   "title": "Brown Bag It: Randy Wimer",
+   "start": "2027-05-05T12:10",
+   "end": null,
+   "all_day": false,
+   "venue": "Westby Pavilion",
+   "town": "Tulsa",
+   "ring": "far",
+   "miles": 115,
+   "category": "Music & Symphony",
+   "url": "https://tulsapac.com/tpac-presents",
+   "sources": [
+    "tulsa-pac"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "75a9e78dfe96",
    "title": "Songbook Salon: Let's Be Frank featuring Sachal Vasandani & The Christian Tamburr Trio",
    "start": "2027-05-06T19:30",
@@ -6272,7 +6412,7 @@
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Art & Museums",
+   "category": "Talks & Classes",
    "url": "https://crystalbridges.org/calendar",
    "sources": [
     "crystal-bridges"
@@ -6983,18 +7123,5 @@
    "dates": []
   }
  ],
- "stale": [
-  {
-   "name": "Explore Branson",
-   "last_ok": "2026-12-26"
-  },
-  {
-   "name": "SoNA special events",
-   "last_ok": null
-  },
-  {
-   "name": "Tulsa PAC",
-   "last_ok": null
-  }
- ]
+ "stale": []
 }

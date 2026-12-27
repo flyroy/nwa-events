@@ -15,11 +15,11 @@
    "error": null
   },
   "sona-special": {
-   "status": "failed",
+   "status": "ok",
    "count": 0,
    "good_count": 0,
-   "last_ok": null,
-   "error": "no events returned"
+   "last_ok": "2026-12-27",
+   "error": null
   },
   "amp": {
    "status": "ok",
@@ -112,13 +112,6 @@
    "last_ok": "2026-12-27",
    "error": null
   },
-  "branson": {
-   "status": "failed",
-   "count": 0,
-   "good_count": 1,
-   "last_ok": "2026-12-26",
-   "error": "no events returned"
-  },
   "branson-featured": {
    "status": "ok",
    "count": 10,
@@ -141,15 +134,15 @@
    "error": null
   },
   "tulsa-pac": {
-   "status": "failed",
-   "count": 0,
-   "good_count": 0,
-   "last_ok": null,
-   "error": "no events returned"
+   "status": "ok",
+   "count": 7,
+   "good_count": 7,
+   "last_ok": "2026-12-27",
+   "error": null
   }
  },
- "generated": "2026-12-27T13:24",
- "event_count": 343,
+ "generated": "2026-12-27T13:44",
+ "event_count": 350,
  "dropped": [
   {
    "title": "Treaty Oak Revival",
@@ -1244,17 +1237,17 @@
   {
    "title": "Dr. Seuss’s The Cat in the Hat – Live on Stage!",
    "source": "wac",
-   "reason": "ai: Stage show aimed at young children"
+   "reason": "ai: Aimed at young children (Cat in the Hat kids show)"
   },
   {
    "title": "The Gruffalo",
    "source": "wac",
-   "reason": "ai: Children's theater production aimed at young children"
+   "reason": "ai: Aimed at young children (Gruffalo children's show)"
   },
   {
    "title": "Tutti Frutti's The Boy Who Cried Wolf",
    "source": "wac",
-   "reason": "ai: Children's theater production aimed at young children"
+   "reason": "ai: Aimed at young children (kids' puppet/theater show)"
   },
   {
    "title": "Big Sassy Bingo",
