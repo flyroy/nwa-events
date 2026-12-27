@@ -1,42 +1,42 @@
 {
- "generated": "2026-12-26T14:03",
+ "generated": "2026-12-27T13:07",
  "events": [
   {
-   "id": "fdddc20202fa",
-   "title": "Comedy Jamboree",
-   "start": "2026-02-11",
-   "end": "2027-01-02",
+   "id": "5fef89c277b4",
+   "title": "Clay Cooper's Country Express Christmas",
+   "start": "2025-11-02",
+   "end": "2026-12-30",
    "all_day": true,
-   "venue": "Comedy Jamboree",
+   "venue": "Clay Cooper Theatre",
    "town": "Branson",
    "ring": "far",
    "miles": 85,
    "category": "Theater & Comedy",
-   "url": "https://www.explorebranson.com/event/comedy-jamboree/5430/",
+   "url": "https://www.explorebranson.com/event/clay-coopers-country-express-christmas/5425/",
    "sources": [
     "branson-featured"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "ongoing",
    "weekday": null,
    "dates": []
   },
   {
-   "id": "cde5290a0de9",
-   "title": "Grand Jubilee",
-   "start": "2026-03-03",
-   "end": "2026-12-30",
+   "id": "569903b24762",
+   "title": "A Garth Tribute",
+   "start": "2026-04-12",
+   "end": "2026-12-29",
    "all_day": true,
-   "venue": "Grand Country Music Hall",
+   "venue": "The Showroom at Branson Meadows",
    "town": "Branson",
    "ring": "far",
    "miles": 85,
    "category": "Music & Symphony",
-   "url": "https://www.explorebranson.com/event/grand-jubilee/5505/",
+   "url": "https://www.explorebranson.com/event/a-garth-tribute/5437/",
    "sources": [
     "branson-featured"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "ongoing",
    "weekday": null,
    "dates": []
@@ -77,6 +77,26 @@
     "visit-bentonville"
    ],
    "first_seen": "2026-12-26",
+   "kind": "ongoing",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "bb79c938b367",
+   "title": "Best of Dean Martin",
+   "start": "2026-11-01",
+   "end": "2026-12-30",
+   "all_day": true,
+   "venue": "Branson Hot Hits Theatre",
+   "town": "Branson",
+   "ring": "far",
+   "miles": 85,
+   "category": "Music & Symphony",
+   "url": "https://www.explorebranson.com/event/best-of-dean-martin/5338/",
+   "sources": [
+    "branson-featured"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "ongoing",
    "weekday": null,
    "dates": []
@@ -162,26 +182,6 @@
    "dates": []
   },
   {
-   "id": "da5706b5eb8a",
-   "title": "Bentonville Farmers Market - Indoor Season",
-   "start": "2026-11-07",
-   "end": "2027-03-20",
-   "all_day": true,
-   "venue": "Record",
-   "town": "Bentonville",
-   "ring": "nwa",
-   "miles": 5,
-   "category": "Festivals & Markets",
-   "url": "https://www.visitbentonville.com/event/bentonville-farmers-market-indoor-season/11012/",
-   "sources": [
-    "visit-bentonville"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "ongoing",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "693a43285dfb",
    "title": "Christmas at Dolly Parton's Stampede Dinner Attraction",
    "start": "2026-11-09",
@@ -193,26 +193,6 @@
    "miles": 85,
    "category": "Food & Drink",
    "url": "https://www.explorebranson.com/event/christmas-at-dolly-partons-stampede-dinner-attraction/6075/",
-   "sources": [
-    "branson-featured"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "ongoing",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "3ebe0329122c",
-   "title": "An Old Trail Christmas Dinner Show",
-   "start": "2026-11-10",
-   "end": "2027-01-02",
-   "all_day": true,
-   "venue": "Shepherd of the Hills",
-   "town": "Branson",
-   "ring": "far",
-   "miles": 85,
-   "category": "Food & Drink",
-   "url": "https://www.explorebranson.com/event/an-old-trail-christmas-dinner-show/6073/",
    "sources": [
     "branson-featured"
    ],
@@ -282,30 +262,10 @@
    "dates": []
   },
   {
-   "id": "fffbc30818ca",
-   "title": "Tulsa Oilers Hockey vs. Allen Americans",
-   "start": "2026-12-26",
-   "end": null,
-   "all_day": true,
-   "venue": "BOK Center",
-   "town": "Tulsa",
-   "ring": "far",
-   "miles": 115,
-   "category": "Sports",
-   "url": "https://www.bokcenter.com/events",
-   "sources": [
-    "bok-center"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "eec78f2ef49b",
+   "id": "3f0dd0022cdc",
    "title": "Frank Lloyd Wright Tours - Guided",
-   "start": "2026-12-26T10:30",
-   "end": "2026-12-26T14:30",
+   "start": "2026-12-27T10:30",
+   "end": "2026-12-27T14:30",
    "all_day": false,
    "venue": "Frank Lloyd Wright House",
    "town": "Bentonville",
@@ -316,16 +276,16 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
   },
   {
-   "id": "2db27b6828da",
+   "id": "a94e1e8a6615",
    "title": "Grandma Moses: A Good Day's Work",
-   "start": "2026-12-26T11:00",
-   "end": "2026-12-26T18:00",
+   "start": "2026-12-27T11:00",
+   "end": "2026-12-27T18:00",
    "all_day": false,
    "venue": "Temporary Exhibition Gallery",
    "town": "Bentonville",
@@ -336,16 +296,16 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
   },
   {
-   "id": "a22e866b4442",
+   "id": "e459c3be8657",
    "title": "Keith Haring in 3D",
-   "start": "2026-12-26T11:00",
-   "end": "2026-12-26T16:00",
+   "start": "2026-12-27T11:00",
+   "end": "2026-12-27T18:00",
    "all_day": false,
    "venue": "Johnny Mike Walker Gallery",
    "town": "Bentonville",
@@ -356,16 +316,16 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
   },
   {
-   "id": "9dd854f918d1",
+   "id": "77e3e1bedbe5",
    "title": "Winter Break Wonders",
-   "start": "2026-12-26T11:00",
-   "end": "2026-12-26T16:00",
+   "start": "2026-12-27T11:00",
+   "end": "2026-12-27T16:00",
    "all_day": false,
    "venue": "Museum Wide",
    "town": "Bentonville",
@@ -376,16 +336,36 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
   },
   {
-   "id": "a4b056de76da",
+   "id": "2af1f30394d7",
+   "title": "AudaTours Bentonville Audio Tour: Echoes of Heritage and Hidden Downtown Marvels",
+   "start": "2026-12-27",
+   "end": "2026-12-31",
+   "all_day": true,
+   "venue": "Stroud House (Bentonville, Arkansas)",
+   "town": "Bella Vista",
+   "ring": "nwa",
+   "miles": 15,
+   "category": "Talks & Classes",
+   "url": "https://northwestarkansas.org/event/audatours-bentonville-audio-tour-echoes-of-heritage-and-hidden-downtown-marvels/2026-12-27/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "ongoing",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "4e1229c392bc",
    "title": "Special Exhibition Tour: Grandma Moses: A Good Day's Work",
-   "start": "2026-12-26T13:00",
-   "end": null,
+   "start": "2026-12-27T13:00",
+   "end": "2026-12-27T14:00",
    "all_day": false,
    "venue": "South Exhibition Gallery",
    "town": "Bentonville",
@@ -396,194 +376,14 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
   },
   {
-   "id": "ceda060bd9e3",
-   "title": "Winter Lights & Market",
-   "start": "2026-12-26T17:00",
-   "end": "2026-12-26T21:00",
-   "all_day": false,
-   "venue": "Ozark Discovery Canopy",
-   "town": "Bentonville",
-   "ring": "nwa",
-   "miles": 5,
-   "category": "Festivals & Markets",
-   "url": "https://crystalbridges.org/calendar",
-   "sources": [
-    "crystal-bridges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "b2969703baf4",
-   "title": "Jonivan Jones Live at Gotahold Brewing",
-   "start": "2026-12-26T17:00",
-   "end": "2026-12-26T19:30",
-   "all_day": false,
-   "venue": "Gotahold Brewing",
-   "town": "Eureka Springs",
-   "ring": "far",
-   "miles": 45,
-   "category": "Food & Drink",
-   "url": "https://www.visiteurekasprings.com/event/jonivan-jones-live-at-gotahold-brewing-2/",
-   "sources": [
-    "eureka-springs"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "1b91d54aea22",
-   "title": "Intrigue Theater PORTAL – Transcending Magic in a one-of-a-kind Venue",
-   "start": "2026-12-26T17:45",
-   "end": "2026-12-26T19:45",
-   "all_day": false,
-   "venue": "Intrigue Theater",
-   "town": "Eureka Springs",
-   "ring": "far",
-   "miles": 45,
-   "category": "Theater & Comedy",
-   "url": "https://www.visiteurekasprings.com/event/intrigue-theater-portal-transcending-magic-in-a-one-of-a-kind-venue/2026-12-26/",
-   "sources": [
-    "eureka-springs"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "6123610df947",
-   "title": "Christmas Lights Tram Tour",
-   "start": "2026-12-26T19:00",
-   "end": "2026-12-26T20:00",
-   "all_day": false,
-   "venue": "Eureka Springs",
-   "town": "Eureka Springs",
-   "ring": "far",
-   "miles": 45,
-   "category": "Talks & Classes",
-   "url": "https://www.visiteurekasprings.com/event/christmas-lights-tram-tour/2026-12-26/",
-   "sources": [
-    "eureka-springs"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "3085669fa153",
-   "title": "Christmas with the Rosses",
-   "start": "2026-12-26T19:00",
-   "end": "2026-12-26T20:30",
-   "all_day": false,
-   "venue": "Melonlight Theater",
-   "town": "Eureka Springs",
-   "ring": "far",
-   "miles": 45,
-   "category": "Theater & Comedy",
-   "url": "https://www.visiteurekasprings.com/event/christmas-with-the-rosses/2026-12-26/",
-   "sources": [
-    "eureka-springs"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "4e008537aa81",
-   "title": "Punks Feed People",
-   "start": "2026-12-26T20:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "80ac96acf535",
-   "title": "Sound Bath Experience: The Sacred Pause",
-   "start": "2026-12-27T10:30",
-   "end": "2026-12-27T11:30",
-   "all_day": false,
-   "venue": "RØDE House",
-   "town": "Bentonville",
-   "ring": "nwa",
-   "miles": 5,
-   "category": "Talks & Classes",
-   "url": "https://themomentary.org/calendar/",
-   "sources": [
-    "momentary"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "60e3c9cf6ea1",
-   "title": "Lost & Found matinee show",
-   "start": "2026-12-27T16:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "56a555fe06e9",
-   "title": "Sunday Sessions with Skye at Gravel Bar at Wanderoo Lodge",
-   "start": "2026-12-27T18:00",
-   "end": "2026-12-27T21:00",
-   "all_day": false,
-   "venue": "The Gravel Bar at Wanderoo",
-   "town": "Eureka Springs",
-   "ring": "far",
-   "miles": 45,
-   "category": "Music & Symphony",
-   "url": "https://www.visiteurekasprings.com/event/sunday-sessions-with-skye-at-gravel-bar-at-wanderoo-lodge/2026-12-27/",
-   "sources": [
-    "eureka-springs"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "d20fe8f76bb3",
-   "title": "Tournament of Champions",
+   "id": "52d3afc24e6d",
+   "title": "Public Service Company of Oklahoma Tournament of Champions",
    "start": "2026-12-28",
    "end": null,
    "all_day": true,
@@ -596,7 +396,7 @@
    "sources": [
     "bok-center"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -635,26 +435,6 @@
    "url": "https://crystalbridges.org/calendar",
    "sources": [
     "crystal-bridges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "67301c534121",
-   "title": "Sprungbilly LIVE at the Gravel Bar at Wanderoo Lodge",
-   "start": "2026-12-28T18:00",
-   "end": "2026-12-28T21:00",
-   "all_day": false,
-   "venue": "The Gravel Bar at Wanderoo",
-   "town": "Eureka Springs",
-   "ring": "far",
-   "miles": 45,
-   "category": "Music & Symphony",
-   "url": "https://www.visiteurekasprings.com/event/sprungbilly-live-at-the-gravel-bar-at-wanderoo-lodge/2026-12-28/",
-   "sources": [
-    "eureka-springs"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -702,24 +482,51 @@
    "dates": []
   },
   {
-   "id": "4f1350975e3f",
-   "title": "Karaoke at the Gravel Bar at Wanderoo Lodge",
-   "start": "2026-12-29T19:00",
-   "end": "2026-12-29T21:00",
+   "id": "6d4a0de1193b",
+   "title": "Studio 55+ | Needle Felting",
+   "start": "2026-12-30T13:00",
+   "end": "2027-06-23T13:00",
    "all_day": false,
-   "venue": "The Gravel Bar at Wanderoo",
-   "town": "Eureka Springs",
-   "ring": "far",
-   "miles": 45,
-   "category": "Food & Drink",
-   "url": "https://www.visiteurekasprings.com/event/karaoke-at-the-gravel-bar-at-wanderoo-lodge/2026-12-29/",
+   "venue": "Crystal Bridges",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://northwestarkansas.org/event/studio-55-needle-felting/2026-12-30/",
    "sources": [
-    "eureka-springs"
+    "explore-nwa"
    ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
+   "first_seen": "2026-12-27",
+   "kind": "weekly",
+   "weekday": 2,
+   "dates": [
+    "2026-12-30",
+    "2027-01-06",
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-27",
+    "2027-02-03",
+    "2027-02-10",
+    "2027-02-17",
+    "2027-02-24",
+    "2027-03-03",
+    "2027-03-10",
+    "2027-03-17",
+    "2027-03-24",
+    "2027-03-31",
+    "2027-04-07",
+    "2027-04-14",
+    "2027-04-21",
+    "2027-04-28",
+    "2027-05-05",
+    "2027-05-12",
+    "2027-05-19",
+    "2027-05-26",
+    "2027-06-02",
+    "2027-06-09",
+    "2027-06-16",
+    "2027-06-23"
+   ]
   },
   {
    "id": "299ca2999233",
@@ -735,26 +542,6 @@
    "url": "https://www.visiteurekasprings.com/event/christmas-with-the-rosses/2026-12-30/",
    "sources": [
     "eureka-springs"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "318dd99bc1cf",
-   "title": "Two Night Pass for Arkansauce",
-   "start": "2026-12-30T20:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -822,8 +609,28 @@
    "dates": []
   },
   {
+   "id": "0a1cbfe293c3",
+   "title": "Winter Lights & Market",
+   "start": "2026-12-31T17:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Crystal Bridges",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "f701643aca5c",
-   "title": "New Year's Eve - March to August Live at Gotahold Brewing",
+   "title": "New Year’s Eve – March to August Live at Gotahold Brewing",
    "start": "2026-12-31T17:00",
    "end": "2026-12-31T19:30",
    "all_day": false,
@@ -833,26 +640,6 @@
    "miles": 45,
    "category": "Food & Drink",
    "url": "https://www.visiteurekasprings.com/event/new-years-eve-march-to-august-live-at-gotahold-brewing/",
-   "sources": [
-    "eureka-springs"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "ffa9d1a03967",
-   "title": "Los Roscoes LIVE at the Gravel Bar at Wanderoo Lodge",
-   "start": "2026-12-31T17:00",
-   "end": "2026-12-31T20:00",
-   "all_day": false,
-   "venue": "The Gravel Bar at Wanderoo",
-   "town": "Eureka Springs",
-   "ring": "far",
-   "miles": 45,
-   "category": "Music & Symphony",
-   "url": "https://www.visiteurekasprings.com/event/los-roscoes-live-at-the-gravel-bar-at-wanderoo-lodge/2026-12-31/",
    "sources": [
     "eureka-springs"
    ],
@@ -882,28 +669,8 @@
    "dates": []
   },
   {
-   "id": "5255d69aa8da",
-   "title": "Special Full House NYE Happy Hour Concert",
-   "start": "2026-12-31T18:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "2a4e97ae5b1e",
-   "title": "Midnight in the Ozarks: New Year's Eve Party with Ultra Suede!",
+   "title": "Midnight in the Ozarks: New Year’s Eve Party with Ultra Suede!",
    "start": "2026-12-31T18:30",
    "end": "2027-01-01T00:15",
    "all_day": false,
@@ -923,7 +690,7 @@
   },
   {
    "id": "bb5ca54647b4",
-   "title": "New Year's Eve at the Mansion",
+   "title": "New Year’s Eve at the Mansion",
    "start": "2026-12-31T19:00",
    "end": "2027-01-01T00:00",
    "all_day": false,
@@ -931,7 +698,7 @@
    "town": "Eureka Springs",
    "ring": "far",
    "miles": 45,
-   "category": "Music & Symphony",
+   "category": "Food & Drink",
    "url": "https://www.visiteurekasprings.com/event/new-years-eve-at-the-mansion/",
    "sources": [
     "eureka-springs"
@@ -951,7 +718,7 @@
    "town": "Eureka Springs",
    "ring": "far",
    "miles": 45,
-   "category": "Theater & Comedy",
+   "category": "Clubs & Meetups",
    "url": "https://www.visiteurekasprings.com/event/60752/",
    "sources": [
     "eureka-springs"
@@ -963,7 +730,7 @@
   },
   {
    "id": "b6131f544fb8",
-   "title": "New Year's at the Crescent Hotel",
+   "title": "New Year’s at the Crescent Hotel",
    "start": "2026-12-31T19:30",
    "end": "2027-01-01T00:00",
    "all_day": false,
@@ -974,7 +741,8 @@
    "category": "Music & Symphony",
    "url": "https://www.visiteurekasprings.com/event/new-years-at-the-crescent-hotel/",
    "sources": [
-    "eureka-springs"
+    "eureka-springs",
+    "explore-nwa"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -982,48 +750,29 @@
    "dates": []
   },
   {
-   "id": "430ea0e99104",
-   "title": "Arkansauce NYE Night Two",
+   "id": "f0990241f727",
+   "title": "Downtown Bentonville’s New Year’s Eve Party!",
    "start": "2026-12-31T20:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "0d0589dacf49",
-   "title": "New Year's Eve 2026",
-   "start": "2026-12-31T20:00",
-   "end": null,
+   "end": "2026-12-31T00:00",
    "all_day": false,
    "venue": "Ledger",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Festivals & Markets",
-   "url": "https://downtownbentonville.org/events/calendar",
+   "category": "Music & Symphony",
+   "url": "https://www.visitbentonville.com/event/downtown-bentonville%e2%80%99s-new-year%e2%80%99s-eve-party!/10886/",
    "sources": [
-    "downtown-bentonville"
+    "downtown-bentonville",
+    "visit-bentonville"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
   },
   {
    "id": "cf329b52fe0d",
-   "title": "New Year's Eve in Eureka Springs",
+   "title": "New Year’s Eve in Eureka Springs",
    "start": "2026-12-31T20:00",
    "end": "2027-01-01T00:15",
    "all_day": false,
@@ -1043,7 +792,7 @@
   },
   {
    "id": "17ee395cd29e",
-   "title": "NYE at Missy's White Rabbit Lounge",
+   "title": "NYE at Missy’s White Rabbit Lounge",
    "start": "2026-12-31T20:00",
    "end": "2027-01-01T01:00",
    "all_day": false,
@@ -1088,7 +837,7 @@
    "end": "2027-01-01T02:00",
    "all_day": false,
    "venue": "Rowdy Beaver Den",
-   "town": "Eureka Springs",
+   "town": "EUREKA SPRINGS",
    "ring": "far",
    "miles": 45,
    "category": "Theater & Comedy",
@@ -1102,13 +851,33 @@
    "dates": []
   },
   {
+   "id": "e4a7b32b1d17",
+   "title": "New Year’s Eve in Eureka Springs: Bash with a Splash",
+   "start": "2026-12-31T20:30",
+   "end": "2027-01-01T00:05",
+   "all_day": false,
+   "venue": "Basin Spring Park",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://northwestarkansas.org/event/new-years-eve-in-eureka-springs-bash-with-a-splash/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "a895c5d33908",
-   "title": "New Year's Eve with Jack Fancy at The Quarter",
+   "title": "New Year’s Eve with Jack Fancy at The Quarter",
    "start": "2026-12-31T20:30",
    "end": "2027-01-01T01:00",
    "all_day": false,
    "venue": "The Quarter",
-   "town": "Eureka Springs",
+   "town": "EUREKA SPRINGS",
    "ring": "far",
    "miles": 45,
    "category": "Music & Symphony",
@@ -1123,7 +892,7 @@
   },
   {
    "id": "65bb15c0f7eb",
-   "title": "New Year's Eve at Chelsea's!",
+   "title": "New Year’s Eve at Chelsea’s!",
    "start": "2026-12-31T21:00",
    "end": "2027-01-01T02:00",
    "all_day": false,
@@ -1251,9 +1020,9 @@
    ]
   },
   {
-   "id": "78d7009c3ed7",
-   "title": "Frank Lloyd Wright Tours - Guided",
-   "start": "2027-01-02T10:30",
+   "id": "e253efdb2b9f",
+   "title": "Frank Lloyd Wright Tours - Self-Guided",
+   "start": "2027-01-02T11:00",
    "end": null,
    "all_day": false,
    "venue": "Frank Lloyd Wright House",
@@ -1265,67 +1034,7 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "a3e40dae158e",
-   "title": "Grandma Moses: A Good Day's Work",
-   "start": "2027-01-02T11:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Temporary Exhibition Gallery",
-   "town": "Bentonville",
-   "ring": "nwa",
-   "miles": 5,
-   "category": "Art & Museums",
-   "url": "https://crystalbridges.org/calendar",
-   "sources": [
-    "crystal-bridges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "836fcd3bfe06",
-   "title": "Keith Haring in 3D",
-   "start": "2027-01-02T11:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Johnny Mike Walker Gallery",
-   "town": "Bentonville",
-   "ring": "nwa",
-   "miles": 5,
-   "category": "Art & Museums",
-   "url": "https://crystalbridges.org/calendar",
-   "sources": [
-    "crystal-bridges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "3e5e39ff96e7",
-   "title": "Special Exhibition Tour: Grandma Moses: A Good Day's Work",
-   "start": "2027-01-02T13:00",
-   "end": null,
-   "all_day": false,
-   "venue": "South Exhibition Gallery",
-   "town": "Bentonville",
-   "ring": "nwa",
-   "miles": 5,
-   "category": "Art & Museums",
-   "url": "https://crystalbridges.org/calendar",
-   "sources": [
-    "crystal-bridges"
-   ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -1351,41 +1060,101 @@
    "dates": []
   },
   {
-   "id": "c47031c98cbd",
-   "title": "Winter Lights & Market",
-   "start": "2027-01-02T17:00",
-   "end": null,
+   "id": "673e8ea59b83",
+   "title": "Frank Lloyd Wright Tours - Guided",
+   "start": "2027-01-03T10:30",
+   "end": "2027-01-03T14:30",
    "all_day": false,
-   "venue": "Ozark Discovery Canopy",
+   "venue": "Frank Lloyd Wright House",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Festivals & Markets",
+   "category": "Art & Museums",
    "url": "https://crystalbridges.org/calendar",
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
   },
   {
-   "id": "73adf6b250ea",
-   "title": "New Year Still EMO",
-   "start": "2027-01-02T20:00",
+   "id": "5cb3c3a4195b",
+   "title": "Grandma Moses: A Good Day's Work",
+   "start": "2027-01-03T11:00",
+   "end": "2027-01-03T18:00",
+   "all_day": false,
+   "venue": "Temporary Exhibition Gallery",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "60f532b64de8",
+   "title": "Keith Haring in 3D",
+   "start": "2027-01-03T11:00",
+   "end": "2027-01-03T18:00",
+   "all_day": false,
+   "venue": "Johnny Mike Walker Gallery",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "4808abc79959",
+   "title": "Winter Break Wonders",
+   "start": "2027-01-03T11:00",
    "end": null,
    "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
+   "venue": "Museum Wide",
+   "town": "Bentonville",
    "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
    "sources": [
-    "georges"
+    "crystal-bridges"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "a7a86e410f4e",
+   "title": "Special Exhibition Tour: Grandma Moses: A Good Day's Work",
+   "start": "2027-01-03T13:00",
+   "end": "2027-01-03T14:00",
+   "all_day": false,
+   "venue": "South Exhibition Gallery",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -1563,6 +1332,26 @@
     "faylib"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "4e46edb5957e",
+   "title": "Hearty Winter Dishes: Fresh from the Frost",
+   "start": "2027-01-06T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Honeycomb Kitchen Shop",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "Talks & Classes",
+   "url": "https://honeycombkitchenshop.com/products/public-cooking-classes-hearty-winter-dishes-fresh-from-the-frost-january-6th",
+   "sources": [
+    "honeycomb"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -1749,46 +1538,6 @@
    "dates": []
   },
   {
-   "id": "4eb8b2f96e07",
-   "title": "Ozark Blues Society Bound for Beale Happy Hour",
-   "start": "2027-01-08T17:30",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "0caa7674fc1d",
-   "title": "Super Future",
-   "start": "2027-01-08T21:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "4121fc1bbecd",
    "title": "Saturday Morning Cartoons",
    "start": "2027-01-09T09:00",
@@ -1886,27 +1635,8 @@
    "category": "Festivals & Markets",
    "url": "https://www.visiteurekasprings.com/event/kings-day-kickoff/",
    "sources": [
-    "eureka-springs"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "f786bf7e03ed",
-   "title": "Vore",
-   "start": "2027-01-09T20:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
+    "eureka-springs",
+    "explore-nwa"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -1915,7 +1645,7 @@
   },
   {
    "id": "25d58faa4230",
-   "title": "Haunted by  History",
+   "title": "Haunted by History",
    "start": "2027-01-09T20:00",
    "end": "2027-01-09T23:00",
    "all_day": false,
@@ -1929,6 +1659,26 @@
     "eureka-springs"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "8457bd89e213",
+   "title": "Time Travel Half-Marathon/5K/10K – Bentonville",
+   "start": "2027-01-10T09:00",
+   "end": "2027-01-10T12:00",
+   "all_day": false,
+   "venue": "Orchards Park",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Outdoors",
+   "url": "https://northwestarkansas.org/event/time-travel-half-marathon-5k-10k-bentonville/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -1987,26 +1737,6 @@
    "url": "https://www.visiteurekasprings.com/event/sip-slow-stitch-2/",
    "sources": [
     "eureka-springs"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "54cdd8205f82",
-   "title": "Rachel Fields and The Blues Therapy Group",
-   "start": "2027-01-10T16:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -2114,21 +1844,21 @@
    "dates": []
   },
   {
-   "id": "5b8a0d56387e",
-   "title": "First Day Back",
-   "start": "2027-01-12T19:30",
+   "id": "e0e704aa4e49",
+   "title": "The Mediterranean Bistro",
+   "start": "2027-01-12T18:30",
    "end": null,
    "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
+   "venue": "Honeycomb Kitchen Shop",
+   "town": "Rogers",
    "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "miles": 0,
+   "category": "Talks & Classes",
+   "url": "https://honeycombkitchenshop.com/products/public-cooking-classes-the-mediterranean-bistro-january-12",
    "sources": [
-    "georges"
+    "honeycomb"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -2216,9 +1946,9 @@
   {
    "id": "2f4253dd0cbf",
    "title": "Ozark Mountain Music Festival",
-   "start": "2027-01-14T00:00",
-   "end": "2027-01-14T23:59",
-   "all_day": false,
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "all_day": true,
    "venue": "Basin Park Hotel",
    "town": "Eureka Springs",
    "ring": "far",
@@ -2283,12 +2013,32 @@
    "town": "Eureka Springs",
    "ring": "far",
    "miles": 45,
-   "category": "Talks & Classes",
+   "category": "Art & Museums",
    "url": "https://www.visiteurekasprings.com/event/paint-pints-3/",
    "sources": [
     "eureka-springs"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b67b4c486666",
+   "title": "Protein Al Dente",
+   "start": "2027-01-14T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Honeycomb Kitchen Shop",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "Talks & Classes",
+   "url": "https://honeycombkitchenshop.com/products/public-cooking-classes-protein-al-dente-january-14th",
+   "sources": [
+    "honeycomb"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -2303,12 +2053,32 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Talks & Classes",
+   "category": "Clubs & Meetups",
    "url": "https://waltonartscenter.org/link/bf615351ba4342d8a0d48b7631650687.aspx?epslanguage=en&performanceId=33768",
    "sources": [
     "wac"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9c1bf862cc70",
+   "title": "Ozark Mountain Music Festival",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "all_day": true,
+   "venue": "Basin Park Hotel",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/ozark-mountain-music-festival/2027-01-15/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -2374,26 +2144,6 @@
    "dates": []
   },
   {
-   "id": "85270da58640",
-   "title": "Happy Hour Concert with Nace Brothers",
-   "start": "2027-01-15T18:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "055100ed20a9",
    "title": "Starrlight Jazz Club: Huntertones",
    "start": "2027-01-15T19:30",
@@ -2414,21 +2164,21 @@
    "dates": []
   },
   {
-   "id": "3ef16b2acd9c",
-   "title": "Turnpike Tributedours",
-   "start": "2027-01-15T21:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "id": "c42bd3ac5138",
+   "title": "Ozark Mountain Music Festival",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "all_day": true,
+   "venue": "Basin Park Hotel",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/ozark-mountain-music-festival/2027-01-16/",
    "sources": [
-    "georges"
+    "eureka-springs"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -2447,26 +2197,6 @@
    "url": "https://www.bokcenter.com/events",
    "sources": [
     "bok-center"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "05d7b5a1a92c",
-   "title": "Beyond the Comfort Zone",
-   "start": "2027-01-16T14:00",
-   "end": "2027-01-16T15:30",
-   "all_day": false,
-   "venue": "Fayetteville Public Library",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Talks & Classes",
-   "url": "https://www.faylib.org/event/18105305",
-   "sources": [
-    "faylib"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -2494,6 +2224,67 @@
    "dates": []
   },
   {
+   "id": "05d7b5a1a92c",
+   "title": "Beyond the Comfort Zone",
+   "start": "2027-01-16T14:00",
+   "end": "2027-01-16T15:30",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18105305",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "d1d1a0fc9c19",
+   "title": "Taste of Mardi Gras",
+   "start": "2027-01-16T16:00",
+   "end": "2027-01-16T19:00",
+   "all_day": false,
+   "venue": "Eureka Springs Community Center",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Food & Drink",
+   "url": "https://www.visiteurekasprings.com/event/taste-of-mardi-gras/",
+   "sources": [
+    "eureka-springs",
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "75c6a7bf5db1",
+   "title": "Dale Stokes Live at Gotahold Brewing",
+   "start": "2027-01-16T17:00",
+   "end": "2027-01-16T19:00",
+   "all_day": false,
+   "venue": "Gotahold Brewing",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Food & Drink",
+   "url": "https://www.visiteurekasprings.com/event/dale-stokes-live-at-gotahold-brewing-2/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "1c7d0d817067",
    "title": "Twilight in Concert",
    "start": "2027-01-16T19:30",
@@ -2514,21 +2305,41 @@
    "dates": []
   },
   {
-   "id": "e5df7868086b",
-   "title": "2nd Annual Stephanie Hager Memorial Scholarship Concert",
-   "start": "2027-01-16T20:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "id": "1773f8b62ab1",
+   "title": "Ozark Mountain Music Festival",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "all_day": true,
+   "venue": "Basin Park Hotel",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/ozark-mountain-music-festival/2027-01-17/",
    "sources": [
-    "georges"
+    "eureka-springs"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "62ca8e11f3c1",
+   "title": "Tulsa Oilers Hockey vs. Wichita Thunder",
+   "start": "2027-01-17",
+   "end": null,
+   "all_day": true,
+   "venue": "BOK Center",
+   "town": "Tulsa",
+   "ring": "far",
+   "miles": 115,
+   "category": "Sports",
+   "url": "https://www.bokcenter.com/events",
+   "sources": [
+    "bok-center"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -2554,21 +2365,41 @@
    "dates": []
   },
   {
-   "id": "d64416a88aa4",
-   "title": "Happy Hour Concert with Last Minute",
-   "start": "2027-01-17T17:00",
-   "end": null,
+   "id": "78e014a29938",
+   "title": "Collective Art",
+   "start": "2027-01-17T15:30",
+   "end": "2027-01-17T16:30",
    "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "venue": "Gotahold Brewing",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Art & Museums",
+   "url": "https://www.visiteurekasprings.com/event/collective-art/",
    "sources": [
-    "georges"
+    "eureka-springs"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "070c213e93fc",
+   "title": "Building Better Brains: A Year of Progress, A Future of Possibilities",
+   "start": "2027-01-19",
+   "end": null,
+   "all_day": true,
+   "venue": "Brightwater",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Talks & Classes",
+   "url": "https://brightwater.nwacc.edu/corecommunityclasses/index.html",
+   "sources": [
+    "brightwater"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -2614,6 +2445,26 @@
    "dates": []
   },
   {
+   "id": "160495c54659",
+   "title": "Community Coffee Hour",
+   "start": "2027-01-21T10:00",
+   "end": "2027-01-21T11:00",
+   "all_day": false,
+   "venue": "Fayetteville Public Library",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18105343",
+   "sources": [
+    "faylib"
+   ],
+   "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "440ba3e76574",
    "title": "Find It, Fund It for Nonprofits",
    "start": "2027-01-21T10:00",
@@ -2634,21 +2485,21 @@
    "dates": []
   },
   {
-   "id": "160495c54659",
-   "title": "Community Coffee Hour",
-   "start": "2027-01-21T10:00",
-   "end": "2027-01-21T11:00",
+   "id": "803111f111f7",
+   "title": "Big Sassy Bingo",
+   "start": "2027-01-21T17:30",
+   "end": "2027-01-21T19:00",
    "all_day": false,
-   "venue": "Fayetteville Public Library",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Talks & Classes",
-   "url": "https://www.faylib.org/event/18105343",
+   "venue": "Gotahold Brewing",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Clubs & Meetups",
+   "url": "https://www.visiteurekasprings.com/event/big-sassy-bingo/",
    "sources": [
-    "faylib"
+    "eureka-springs"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -2694,26 +2545,6 @@
    "dates": []
   },
   {
-   "id": "41a2936a78f7",
-   "title": "Tiny Towns",
-   "start": "2027-01-21T20:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "441852159e56",
    "title": "CreativeMornings/Fayetteville",
    "start": "2027-01-22T07:45",
@@ -2734,41 +2565,42 @@
    "dates": []
   },
   {
-   "id": "5f9042b79430",
-   "title": "Happy Hour Concert with TimeKeepers",
-   "start": "2027-01-22T18:00",
+   "id": "9ef488360b41",
+   "title": "Pasta 101",
+   "start": "2027-01-22T14:00",
    "end": null,
    "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
+   "venue": "Honeycomb Kitchen Shop",
+   "town": "Rogers",
    "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "miles": 0,
+   "category": "Talks & Classes",
+   "url": "https://honeycombkitchenshop.com/products/public-cooking-classes-pasta-101-2-pm-january-22nd",
    "sources": [
-    "georges"
+    "honeycomb"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
   },
   {
-   "id": "4b5c18de3ad5",
-   "title": "Mountain Goats Solo",
-   "start": "2027-01-22T21:30",
-   "end": null,
+   "id": "6d31264ffa69",
+   "title": "Mardi Gras Coronation Ball",
+   "start": "2027-01-22T18:00",
+   "end": "2027-01-22T22:00",
    "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "venue": "Crescent Hotel",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/mardi-gras-coronation-ball/",
    "sources": [
-    "georges"
+    "eureka-springs",
+    "explore-nwa"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -2785,26 +2617,6 @@
    "miles": 20,
    "category": "Talks & Classes",
    "url": "https://www.faylib.org/event/18112098",
-   "sources": [
-    "faylib"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "f1891a411420",
-   "title": "Using American Quaker Records",
-   "start": "2027-01-23T14:00",
-   "end": "2027-01-23T15:00",
-   "all_day": false,
-   "venue": "Fayetteville Public Library",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Talks & Classes",
-   "url": "https://www.faylib.org/event/18105316",
    "sources": [
     "faylib"
    ],
@@ -2834,21 +2646,62 @@
    "dates": []
   },
   {
-   "id": "e79d21830976",
-   "title": "The Phlegms",
-   "start": "2027-01-23T20:00",
-   "end": null,
+   "id": "f1891a411420",
+   "title": "Using American Quaker Records",
+   "start": "2027-01-23T14:00",
+   "end": "2027-01-23T15:00",
    "all_day": false,
-   "venue": "George's Majestic Lounge",
+   "venue": "Fayetteville Public Library",
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "category": "Talks & Classes",
+   "url": "https://www.faylib.org/event/18105316",
    "sources": [
-    "georges"
+    "faylib"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "627113dab124",
+   "title": "“Vessel” Art Exhibit Artist Reception",
+   "start": "2027-01-23T17:00",
+   "end": "2027-01-23T19:00",
+   "all_day": false,
+   "venue": "Gotahold Brewing",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Art & Museums",
+   "url": "https://www.visiteurekasprings.com/event/vessel-art-exhibit-reception-at-gotahold/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "ecc7dd85adbc",
+   "title": "Mardi Gras Night Parade",
+   "start": "2027-01-23T18:00",
+   "end": "2027-01-23T19:00",
+   "all_day": false,
+   "venue": "Downtown Eureka Springs",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/mardi-gras-night-parade/",
+   "sources": [
+    "eureka-springs",
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -2948,6 +2801,26 @@
    "dates": []
   },
   {
+   "id": "9711fffa6ce0",
+   "title": "Reader Rendezvous: Adult Book Club at Peel Museum",
+   "start": "2027-01-26T18:00",
+   "end": "2027-01-26T19:00",
+   "all_day": false,
+   "venue": "Peel Museum & Botanical Garden",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Clubs & Meetups",
+   "url": "https://northwestarkansas.org/event/reader-rendezvous-adult-book-club-at-peel-museum/2027-01-26/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "21af325ea4df",
    "title": "Arkansas vs. LSU",
    "start": "2027-01-26T20:00",
@@ -3028,6 +2901,26 @@
    "dates": []
   },
   {
+   "id": "86815095f590",
+   "title": "ES Fiber Friends",
+   "start": "2027-01-28T16:00",
+   "end": "2027-01-28T18:00",
+   "all_day": false,
+   "venue": "Gotahold Brewing",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Food & Drink",
+   "url": "https://www.visiteurekasprings.com/event/es-fiber-friends/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "1ba05f4ea169",
    "title": "The Pod Circle",
    "start": "2027-01-28T18:00",
@@ -3068,21 +2961,41 @@
    "dates": []
   },
   {
-   "id": "f925d8e755e6",
-   "title": "Malibu Moon",
-   "start": "2027-01-28T20:30",
+   "id": "8c8eb7ce2a6e",
+   "title": "Some Like it Hot: Sichuan Cuisine",
+   "start": "2027-01-28T18:30",
    "end": null,
    "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
+   "venue": "Honeycomb Kitchen Shop",
+   "town": "Rogers",
    "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "miles": 0,
+   "category": "Talks & Classes",
+   "url": "https://honeycombkitchenshop.com/products/public-cooking-classes-some-like-it-hot-sichuan-cuisine-january-28th",
    "sources": [
-    "georges"
+    "honeycomb"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9dafb114a16d",
+   "title": "The 16th Annual Eureka Springs Paranormal Weekend at the Crescent Hotel",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "all_day": true,
+   "venue": "Crescent Hotel",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Talks & Classes",
+   "url": "https://www.visiteurekasprings.com/event/the-16th-annual-eureka-springs-paranormal-weekend-at-the-crescent-hotel/2027-01-29/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -3128,26 +3041,6 @@
    "dates": []
   },
   {
-   "id": "61021dad4da2",
-   "title": "The Cate Brothers Last Dance",
-   "start": "2027-01-29T18:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "ec0973e795a3",
    "title": "Candlelight Concert: The Best of Hans Zimmer",
    "start": "2027-01-29T18:30",
@@ -3168,6 +3061,26 @@
    "dates": []
   },
   {
+   "id": "3ed4bc4de56b",
+   "title": "Candlelight: The Best of Hans Zimmer",
+   "start": "2027-01-29T18:30",
+   "end": "2027-01-29T19:45",
+   "all_day": false,
+   "venue": "TheatreSquared",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Theater & Comedy",
+   "url": "https://northwestarkansas.org/event/candlelight-the-best-of-hans-zimmer/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "ee1629c832cd",
    "title": "Candlelight: Coldplay vs. Imagine Dragons",
    "start": "2027-01-29T20:30",
@@ -3183,6 +3096,46 @@
     "theatresquared"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "8791ae1eac84",
+   "title": "Candlelight: Coldplay vs. Imagine Dragons",
+   "start": "2027-01-29T20:30",
+   "end": "2027-01-29T21:45",
+   "all_day": false,
+   "venue": "TheatreSquared",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Theater & Comedy",
+   "url": "https://northwestarkansas.org/event/candlelight-coldplay-vs-imagine-dragons-2/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "dbe71d5c11ff",
+   "title": "The 16th Annual Eureka Springs Paranormal Weekend at the Crescent Hotel",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "all_day": true,
+   "venue": "Crescent Hotel",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Talks & Classes",
+   "url": "https://www.visiteurekasprings.com/event/the-16th-annual-eureka-springs-paranormal-weekend-at-the-crescent-hotel/2027-01-30/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -3228,46 +3181,6 @@
    "dates": []
   },
   {
-   "id": "f4b6e016d69f",
-   "title": "George's 100th Bday Happy Hour with Ultra Suede",
-   "start": "2027-01-30T18:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "71bc459bff46",
-   "title": "Arkansas vs. Mississippi State",
-   "start": "2027-01-30T19:30",
-   "end": null,
-   "all_day": false,
-   "venue": "Bud Walton Arena",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Sports",
-   "url": "https://arkansasrazorbacks.com/sports/m-baskbl/schedule/season/2026-27",
-   "sources": [
-    "razorbacks-mbb"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "68e134a8a1c0",
    "title": "STOMP",
    "start": "2027-01-30T19:30",
@@ -3288,19 +3201,19 @@
    "dates": []
   },
   {
-   "id": "ad35a91b061a",
-   "title": "George's 100th Bday with Khaki Onion",
-   "start": "2027-01-30T21:00",
+   "id": "71bc459bff46",
+   "title": "Arkansas vs. Mississippi State",
+   "start": "2027-01-30T19:30",
    "end": null,
    "all_day": false,
-   "venue": "George's Majestic Lounge",
+   "venue": "Bud Walton Arena",
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "category": "Sports",
+   "url": "https://arkansasrazorbacks.com/sports/m-baskbl/schedule/season/2026-27",
    "sources": [
-    "georges"
+    "razorbacks-mbb"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -3408,21 +3321,21 @@
    "dates": []
   },
   {
-   "id": "903c47dbc68d",
-   "title": "Jack Blocker",
-   "start": "2027-02-03T20:00",
+   "id": "5ce95987f5b9",
+   "title": "Be Mine, Sweet Valentine Treats!",
+   "start": "2027-02-03T18:30",
    "end": null,
    "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
+   "venue": "Honeycomb Kitchen Shop",
+   "town": "Rogers",
    "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "miles": 0,
+   "category": "Talks & Classes",
+   "url": "https://honeycombkitchenshop.com/products/public-cooking-classes-be-mine-sweet-valentine-treats-february-3rd",
    "sources": [
-    "georges"
+    "honeycomb"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -3468,21 +3381,22 @@
    "dates": []
   },
   {
-   "id": "5421b1ac4c81",
-   "title": "Gary Hutchison's Bday Bash & Tribute to Steve Gaines",
+   "id": "1b20fdfc501f",
+   "title": "Mardi Gras Masquerade Ball",
    "start": "2027-02-05T18:00",
-   "end": null,
+   "end": "2027-02-05T22:30",
    "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "venue": "Inn of the Ozarks Convention Center",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Theater & Comedy",
+   "url": "https://www.visiteurekasprings.com/event/mardi-gras-night-parade/",
    "sources": [
-    "georges"
+    "eureka-springs",
+    "explore-nwa"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -3508,21 +3422,22 @@
    "dates": []
   },
   {
-   "id": "a44ac6dda5ea",
-   "title": "Green Love Music Presents: Bob Marley Birthday Tribute",
-   "start": "2027-02-05T21:00",
-   "end": null,
+   "id": "21bf2b61aed5",
+   "title": "Mardi Gras Day Parade",
+   "start": "2027-02-06T14:00",
+   "end": "2027-02-06T15:00",
    "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "venue": "Downtown Eureka Springs",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/mardi-gras-day-parade/",
    "sources": [
-    "georges"
+    "eureka-springs",
+    "explore-nwa"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -3561,26 +3476,6 @@
    "url": "https://waltonartscenter.org/link/907c222fc4b94de1aaef9701c5886cb7.aspx?epslanguage=en&performanceId=33263",
    "sources": [
     "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "ac0bcd19b214",
-   "title": "Buster Clifton Davis & Jack Lindsey Band",
-   "start": "2027-02-06T20:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -3652,6 +3547,26 @@
    "dates": []
   },
   {
+   "id": "42f26c648eef",
+   "title": "Bake & Make: I Heart Swiss Roll Cake",
+   "start": "2027-02-10T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Honeycomb Kitchen Shop",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "Talks & Classes",
+   "url": "https://honeycombkitchenshop.com/products/public-cooking-classes-bake-make-i-heart-swiss-roll-cake-february-10th",
+   "sources": [
+    "honeycomb"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "41b1f13194a1",
    "title": "Arkansas vs. Oklahoma",
    "start": "2027-02-11T18:30",
@@ -3672,26 +3587,6 @@
    "dates": []
   },
   {
-   "id": "e611341ff047",
-   "title": "Animal Arcade",
-   "start": "2027-02-11T19:30",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "20b69fcf554f",
    "title": "Entrepreneurial Law Project",
    "start": "2027-02-12T12:00",
@@ -3705,46 +3600,6 @@
    "url": "https://www.faylib.org/event/18111337",
    "sources": [
     "faylib"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "d3a5f0802595",
-   "title": "Happy Hour Concert with Leah & the Mojo Dr's",
-   "start": "2027-02-12T18:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "ecfd303910e7",
-   "title": "Tanner Usrey",
-   "start": "2027-02-12T21:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -3785,26 +3640,6 @@
    "url": "https://www.theatre2.org/events",
    "sources": [
     "theatresquared"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "a91264a51e73",
-   "title": "Boogie Wonderland: A Tribute to Earth Wind & Fire",
-   "start": "2027-02-13T20:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -3905,86 +3740,6 @@
    "url": "https://waltonartscenter.org/link/244b0e65efdb442fa78c01458f4c2564.aspx?epslanguage=en&performanceId=33319",
    "sources": [
     "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "5c6f50a38321",
-   "title": "The Outlier World Tour",
-   "start": "2027-02-17T19:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Fayetteville Town Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "80f1c01d2d1e",
-   "title": "Good GRRRL Fest",
-   "start": "2027-02-18T19:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "ef2cf8bcf3c5",
-   "title": "Happy Hour Concert with Full House",
-   "start": "2027-02-19T18:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "3f6732a0e7d8",
-   "title": "Golden Dragon Buffet Tour with Willi Carlisle",
-   "start": "2027-02-19T21:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -4093,11 +3848,51 @@
    "dates": []
   },
   {
+   "id": "527bb9e7c588",
+   "title": "Nourishing the Brain and Body: Lifestyle Medicine for Lifelong Brain Health",
+   "start": "2027-02-22",
+   "end": null,
+   "all_day": true,
+   "venue": "Brightwater",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Talks & Classes",
+   "url": "https://brightwater.nwacc.edu/corecommunityclasses/index.html",
+   "sources": [
+    "brightwater"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "544efcf69563",
+   "title": "Reader Rendezvous: Adult Book Club at Peel Museum",
+   "start": "2027-02-23T18:00",
+   "end": "2027-02-23T19:00",
+   "all_day": false,
+   "venue": "Peel Museum & Botanical Garden",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Clubs & Meetups",
+   "url": "https://northwestarkansas.org/event/reader-rendezvous-adult-book-club-at-peel-museum/2027-02-23/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "5d1327cfeba3",
    "title": "The Notebook",
-   "start": "2027-02-24T19:00",
-   "end": null,
-   "all_day": false,
+   "start": "2027-02-24",
+   "end": "2027-02-28",
+   "all_day": true,
    "venue": "Walton Arts Center",
    "town": "Fayetteville",
    "ring": "nwa",
@@ -4108,67 +3903,7 @@
     "wac"
    ],
    "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "8e3171948ebb",
-   "title": "Bill Callahan",
-   "start": "2027-02-24T20:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "988f6b1808a7",
-   "title": "The Notebook",
-   "start": "2027-02-25T13:30",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32854",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "30852d00c30c",
-   "title": "The Notebook Cocktail Class",
-   "start": "2027-02-25T17:30",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Talks & Classes",
-   "url": "https://waltonartscenter.org/link/47ca4c37f69a4fea8dcd078552cf3e70.aspx?epslanguage=en&performanceId=33093",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
+   "kind": "ongoing",
    "weekday": null,
    "dates": []
   },
@@ -4186,46 +3921,6 @@
    "url": "https://www.faylib.org/event/17758701",
    "sources": [
     "faylib"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "988f6b1808a7",
-   "title": "The Notebook",
-   "start": "2027-02-25T19:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32855",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "2832469d6d27",
-   "title": "The Drunk Enough to Tour Tour with Cole Phillips",
-   "start": "2027-02-25T20:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -4273,86 +3968,6 @@
    "dates": []
   },
   {
-   "id": "0eff4263de7d",
-   "title": "The Notebook Cocktail Class",
-   "start": "2027-02-26T18:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Talks & Classes",
-   "url": "https://waltonartscenter.org/link/47ca4c37f69a4fea8dcd078552cf3e70.aspx?epslanguage=en&performanceId=33094",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "bcc43f7162df",
-   "title": "Happy Hour Concert with Pretty Big Deal",
-   "start": "2027-02-26T18:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "4d9f285fa737",
-   "title": "The Notebook",
-   "start": "2027-02-26T19:30",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32856",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "bdc12a4e916c",
-   "title": "The Droptines",
-   "start": "2027-02-26T21:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "499430cca5df",
    "title": "Arkansas vs. Florida",
    "start": "2027-02-27T14:00",
@@ -4373,86 +3988,6 @@
    "dates": []
   },
   {
-   "id": "eb9066e53cc2",
-   "title": "The Notebook",
-   "start": "2027-02-27T14:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32857",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "64dbbeba0109",
-   "title": "The Notebook Cocktail Class",
-   "start": "2027-02-27T18:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Talks & Classes",
-   "url": "https://waltonartscenter.org/link/47ca4c37f69a4fea8dcd078552cf3e70.aspx?epslanguage=en&performanceId=33095",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "eb9066e53cc2",
-   "title": "The Notebook",
-   "start": "2027-02-27T19:30",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32858",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "08018a882e27",
-   "title": "Sawyer Hill",
-   "start": "2027-02-27T20:30",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "3bff00ac6139",
    "title": "Arkansas vs. Tennessee",
    "start": "2027-02-28T14:00",
@@ -4466,66 +4001,6 @@
    "url": "https://arkansasrazorbacks.com/sports/w-baskbl/schedule/season/2026-27",
    "sources": [
     "razorbacks-wbb"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "1bdc1a1a7f2a",
-   "title": "The Notebook",
-   "start": "2027-02-28T14:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32859",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "b23d495e7454",
-   "title": "Rachel Fields and The Blues Therapy Group",
-   "start": "2027-02-28T16:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "1bdc1a1a7f2a",
-   "title": "The Notebook",
-   "start": "2027-02-28T19:30",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/318423f92ad9414c805d52833e34efc5.aspx?epslanguage=en&performanceId=32860",
-   "sources": [
-    "wac"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -4573,26 +4048,6 @@
    "dates": []
   },
   {
-   "id": "ef6059c5a5bb",
-   "title": "Kassi Ashton",
-   "start": "2027-03-04T20:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "4d7569280352",
    "title": "Entrepreneurial Law Project",
    "start": "2027-03-05T12:00",
@@ -4606,26 +4061,6 @@
    "url": "https://www.faylib.org/event/18111339",
    "sources": [
     "faylib"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "716dd1c21266",
-   "title": "Happy Hour Concert with Weather Experts",
-   "start": "2027-03-05T18:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -4648,6 +4083,26 @@
     "wac"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9bbfe1c09c3c",
+   "title": "Bob Wills’ & The Texas Playboys",
+   "start": "2027-03-05T19:30",
+   "end": "2027-03-05T21:00",
+   "all_day": false,
+   "venue": "The Auditorium",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://www.visiteurekasprings.com/event/bob-wills-the-texas-playboys/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -4733,46 +4188,6 @@
    "dates": []
   },
   {
-   "id": "e4bfa4a6c44d",
-   "title": "Hans Williams",
-   "start": "2027-03-09T20:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "4c48a469833d",
-   "title": "Happy Hour Concert with Hardtops",
-   "start": "2027-03-12T18:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "536152066735",
    "title": "Piano Battle",
    "start": "2027-03-12T19:00",
@@ -4782,12 +4197,53 @@
    "town": "Fayetteville",
    "ring": "nwa",
    "miles": 20,
-   "category": "Theater & Comedy",
+   "category": "Music & Symphony",
    "url": "https://waltonartscenter.org/link/de813b134c7c40ecab5991a692c36e25.aspx?epslanguage=en&performanceId=33328",
    "sources": [
     "wac"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "6e54e6ab812a",
+   "title": "St. Paddy’s Day Parade",
+   "start": "2027-03-13T14:00",
+   "end": "2027-03-13T15:00",
+   "all_day": false,
+   "venue": "Downtown Eureka Springs",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/st-paddys-day-parade/",
+   "sources": [
+    "eureka-springs",
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "50d8638b58c1",
+   "title": "Kentucky Headhunters LIVE at The Aud",
+   "start": "2027-03-13T19:00",
+   "end": "2027-03-13T20:30",
+   "all_day": false,
+   "venue": "The Auditorium",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://www.visiteurekasprings.com/event/60124/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -4806,26 +4262,6 @@
    "url": "https://waltonartscenter.org/link/f61c35bb537942789d58fcbea9627da7.aspx?epslanguage=en&performanceId=33412",
    "sources": [
     "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "0ec6f659cc17",
-   "title": "James McMurtry",
-   "start": "2027-03-13T20:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -4873,21 +4309,21 @@
    "dates": []
   },
   {
-   "id": "472a59fa9fa0",
-   "title": "JOWLS with Hayfield",
-   "start": "2027-03-14T20:00",
+   "id": "7ac4fcceb8c7",
+   "title": "The Female Brain: Protecting, Optimizing, and Thriving Across the Lifespan",
+   "start": "2027-03-16",
    "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
+   "all_day": true,
+   "venue": "Brightwater",
+   "town": "Bentonville",
    "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "miles": 5,
+   "category": "Talks & Classes",
+   "url": "https://brightwater.nwacc.edu/corecommunityclasses/index.html",
    "sources": [
-    "georges"
+    "brightwater"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -4913,6 +4349,48 @@
    "dates": []
   },
   {
+   "id": "6efc20a4a32b",
+   "title": "Eureka! Fiber in the Ozarks Festival",
+   "start": "2027-03-18T13:00",
+   "end": "2027-03-18T16:00",
+   "all_day": false,
+   "venue": "eureka springs community center",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/123398/2027-03-18/",
+   "sources": [
+    "eureka-springs",
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "1a1dac5bf686",
+   "title": "Eureka! Fiber in the Ozarks Festival",
+   "start": "2027-03-19T08:00",
+   "end": "2027-03-19T16:00",
+   "all_day": false,
+   "venue": "eureka springs community center",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/123398/2027-03-19/",
+   "sources": [
+    "eureka-springs",
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "9055d7f2f7e5",
    "title": "Entrepreneurial Law Project",
    "start": "2027-03-19T12:00",
@@ -4933,41 +4411,22 @@
    "dates": []
   },
   {
-   "id": "977509be5ca0",
-   "title": "Happy Hour Concert with Ultra Suede",
-   "start": "2027-03-19T18:00",
-   "end": null,
+   "id": "c02ef022b547",
+   "title": "Eureka! Fiber in the Ozarks Festival",
+   "start": "2027-03-20T08:00",
+   "end": "2027-03-20T16:00",
    "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "venue": "eureka springs community center",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/123398/2027-03-20/",
    "sources": [
-    "georges"
+    "eureka-springs",
+    "explore-nwa"
    ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "32327416fa59",
-   "title": "Little Jones",
-   "start": "2027-03-19T21:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -4988,6 +4447,26 @@
     "crystal-bridges"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "c4a5f2156de6",
+   "title": "Reader Rendezvous: Adult Book Club at Peel Museum",
+   "start": "2027-03-23T18:00",
+   "end": "2027-03-23T19:00",
+   "all_day": false,
+   "venue": "Peel Museum & Botanical Garden",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Clubs & Meetups",
+   "url": "https://northwestarkansas.org/event/reader-rendezvous-adult-book-club-at-peel-museum/2027-03-23/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -5053,41 +4532,142 @@
    "dates": []
   },
   {
-   "id": "4a96d3800c75",
-   "title": "Happy Hour Concert with TimeKeepers",
-   "start": "2027-03-26T18:00",
-   "end": null,
+   "id": "6d1c9f0ee8b2",
+   "title": "Celebrate Jesus Weekend & Parade",
+   "start": "2027-03-26T11:00",
+   "end": "2027-03-26T17:00",
    "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "venue": "Downtown Eureka Springs",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/celebrate-jesus-weekend-parade/2027-03-26/",
    "sources": [
-    "georges"
+    "explore-nwa"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
   },
   {
-   "id": "840bf24db1a3",
-   "title": "Goodfella",
-   "start": "2027-03-26T21:00",
-   "end": null,
+   "id": "fa434019dbb2",
+   "title": "Celebrate Jesus Weekend & Parade",
+   "start": "2027-03-26T11:00",
+   "end": "2027-03-26T17:00",
    "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "venue": "Basin Spring Park",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/celebrate-jesus-weekend/2027-03-26/",
    "sources": [
-    "georges"
+    "eureka-springs"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "1d7ac835fcb4",
+   "title": "Kite Festival at Turpentine Creek Wildlife Refuge",
+   "start": "2027-03-27T10:00",
+   "end": "2027-03-27T15:00",
+   "all_day": false,
+   "venue": "Turpentine Creek Wildlife Refuge",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/kite-festival-at-turpentine-creek-wildlife-refuge/",
+   "sources": [
+    "eureka-springs",
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "0e35cba4c393",
+   "title": "Celebrate Jesus Weekend & Parade",
+   "start": "2027-03-27T11:00",
+   "end": "2027-03-27T17:00",
+   "all_day": false,
+   "venue": "Downtown Eureka Springs",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/celebrate-jesus-weekend-parade/2027-03-27/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "2ea6fd50bd4a",
+   "title": "Celebrate Jesus Weekend & Parade",
+   "start": "2027-03-27T11:00",
+   "end": "2027-03-27T17:00",
+   "all_day": false,
+   "venue": "Basin Spring Park",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/celebrate-jesus-weekend/2027-03-27/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "dd1b0a524bb9",
+   "title": "Celebrate Jesus Weekend & Parade",
+   "start": "2027-03-28T07:00",
+   "end": "2027-03-28T09:00",
+   "all_day": false,
+   "venue": "Downtown Eureka Springs",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/celebrate-jesus-weekend-parade/2027-03-28/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "f5b31c136d79",
+   "title": "Celebrate Jesus Weekend & Parade",
+   "start": "2027-03-28T07:00",
+   "end": "2027-03-28T08:00",
+   "all_day": false,
+   "venue": "Basin Spring Park",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/celebrate-jesus-weekend/2027-03-28/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -5113,41 +4693,62 @@
    "dates": []
   },
   {
-   "id": "ea6945853952",
-   "title": "Thoughts on Bowling and Dear Maryanne",
-   "start": "2027-03-31T19:30",
-   "end": null,
+   "id": "00135adc637b",
+   "title": "All Fool’s Day Parade",
+   "start": "2027-04-01T14:00",
+   "end": "2027-04-01T15:00",
    "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "venue": "Mojo’s Records",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/all-fools-day-parade/",
    "sources": [
-    "georges"
+    "eureka-springs",
+    "explore-nwa"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
   },
   {
-   "id": "d1b35ec9acf3",
-   "title": "Happy Hour Concert with Full House",
-   "start": "2027-04-02T18:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "id": "2338ca128ca0",
+   "title": "Spring Diversity Weekend",
+   "start": "2027-04-02",
+   "end": "2027-04-02",
+   "all_day": true,
+   "venue": "Eureka Springs, Arkansas",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/spring-diversity-weekend/2027-04-02/",
    "sources": [
-    "georges"
+    "explore-nwa"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "1c2aff8e060c",
+   "title": "Spring Diversity Weekend",
+   "start": "2027-04-02",
+   "end": "2027-04-02",
+   "all_day": true,
+   "venue": "Eureka Springs, 72632, United States",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/spring-diversity-weekend/2027-04-02/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -5173,21 +4774,122 @@
    "dates": []
   },
   {
-   "id": "468a6303337c",
-   "title": "Emo Night Karaoke",
-   "start": "2027-04-02T21:00",
-   "end": null,
+   "id": "65c854aadc72",
+   "title": "Adam Mac— Southern Spectacle Tour",
+   "start": "2027-04-02T19:30",
+   "end": "2027-04-02T21:00",
    "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "venue": "The Auditorium",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Theater & Comedy",
+   "url": "https://northwestarkansas.org/event/adam-mac-southern-spectacle-tour/",
    "sources": [
-    "georges"
+    "explore-nwa"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "e41c40ee07e7",
+   "title": "Spring Diversity Weekend",
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "all_day": true,
+   "venue": "Eureka Springs, Arkansas",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/spring-diversity-weekend/2027-04-03/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "717eace6ecb2",
+   "title": "Spring Diversity Weekend",
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "all_day": true,
+   "venue": "Eureka Springs, 72632, United States",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/spring-diversity-weekend/2027-04-03/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "8144ba8c2182",
+   "title": "4th Annual Passion Play Trail Run",
+   "start": "2027-04-03T06:30",
+   "end": "2027-04-03T20:30",
+   "all_day": false,
+   "venue": "The Great Passion Play",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Theater & Comedy",
+   "url": "https://northwestarkansas.org/event/4th-annual-passion-play-trail-run/",
+   "sources": [
+    "eureka-springs",
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9c5f6d0f2788",
+   "title": "Drumming in the Park",
+   "start": "2027-04-03T18:00",
+   "end": "2027-04-03T20:00",
+   "all_day": false,
+   "venue": "Downtown Eureka Springs",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Theater & Comedy",
+   "url": "https://northwestarkansas.org/event/drumming-in-the-park/2027-04-03/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "1ea1790b3978",
+   "title": "Drumming in the Park",
+   "start": "2027-04-03T18:00",
+   "end": "2027-04-03T20:00",
+   "all_day": false,
+   "venue": "Basin Spring Park",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Theater & Comedy",
+   "url": "https://www.visiteurekasprings.com/event/drumming-in-the-park/2027-04-03/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -5208,6 +4910,46 @@
     "wac"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "449d3d0610c5",
+   "title": "Spring Diversity Weekend",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "all_day": true,
+   "venue": "Eureka Springs, Arkansas",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/spring-diversity-weekend/2027-04-04/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "f4abb443f8c8",
+   "title": "Spring Diversity Weekend",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "all_day": true,
+   "venue": "Eureka Springs, 72632, United States",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/spring-diversity-weekend/2027-04-04/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -5273,26 +5015,6 @@
    "dates": []
   },
   {
-   "id": "79d396832d2e",
-   "title": "Logan Ryan Band",
-   "start": "2027-04-08T20:30",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "9e8505a70821",
    "title": "Entrepreneurial Law Project",
    "start": "2027-04-09T12:00",
@@ -5308,6 +5030,48 @@
     "faylib"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "492ee26e7a32",
+   "title": "Ozark Mountain UFO Conference",
+   "start": "2027-04-09T17:00",
+   "end": "2027-04-09T19:00",
+   "all_day": false,
+   "venue": "Inn of the Ozarks Convention Center",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Talks & Classes",
+   "url": "https://www.visiteurekasprings.com/event/ozark-mountain-ufo-conference/2027-04-09/",
+   "sources": [
+    "eureka-springs",
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b1ed28ec2226",
+   "title": "Ozark Mountain UFO Conference",
+   "start": "2027-04-10T08:00",
+   "end": "2027-04-10T18:30",
+   "all_day": false,
+   "venue": "Inn of the Ozarks Convention Center",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Talks & Classes",
+   "url": "https://www.visiteurekasprings.com/event/ozark-mountain-ufo-conference/2027-04-10/",
+   "sources": [
+    "eureka-springs",
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -5334,6 +5098,27 @@
    "dates": []
   },
   {
+   "id": "95cdec234774",
+   "title": "Ozark Mountain UFO Conference",
+   "start": "2027-04-11T08:00",
+   "end": "2027-04-11T13:30",
+   "all_day": false,
+   "venue": "Inn of the Ozarks Convention Center",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Talks & Classes",
+   "url": "https://www.visiteurekasprings.com/event/ozark-mountain-ufo-conference/2027-04-11/",
+   "sources": [
+    "eureka-springs",
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "82461a860f8f",
    "title": "Puzzle Swap",
    "start": "2027-04-11T14:00",
@@ -5354,11 +5139,32 @@
    "dates": []
   },
   {
+   "id": "26851601a541",
+   "title": "Eureka Springs Music Awards",
+   "start": "2027-04-11T15:00",
+   "end": "2027-04-11T16:30",
+   "all_day": false,
+   "venue": "The Auditorium",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://www.visiteurekasprings.com/event/eureka-springs-music-awards/",
+   "sources": [
+    "eureka-springs",
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "ce466e50a946",
    "title": "The Sound of Music",
-   "start": "2027-04-13T19:00",
-   "end": null,
-   "all_day": false,
+   "start": "2027-04-13",
+   "end": "2027-04-18",
+   "all_day": true,
    "venue": "Walton Arts Center",
    "town": "Fayetteville",
    "ring": "nwa",
@@ -5369,7 +5175,7 @@
     "wac"
    ],
    "first_seen": "2026-12-26",
-   "kind": "single",
+   "kind": "ongoing",
    "weekday": null,
    "dates": []
   },
@@ -5387,166 +5193,6 @@
    "url": "https://themomentary.org/calendar/",
    "sources": [
     "momentary"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "da7a03c30c50",
-   "title": "The Sound of Music",
-   "start": "2027-04-14T19:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32840",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "b2974e86ba4b",
-   "title": "The Sound of Music",
-   "start": "2027-04-15T13:30",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32841",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "b2974e86ba4b",
-   "title": "The Sound of Music",
-   "start": "2027-04-15T19:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32842",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "6fc58ffdf7a4",
-   "title": "The Sound of Music",
-   "start": "2027-04-16T19:30",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32843",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "7a9d2650abfa",
-   "title": "The Sound of Music",
-   "start": "2027-04-17T14:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32844",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "7a9d2650abfa",
-   "title": "The Sound of Music",
-   "start": "2027-04-17T19:30",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32845",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "b2679f91cb5e",
-   "title": "The Sound of Music",
-   "start": "2027-04-18T14:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/b459eb7ba23641a4991e52165a7048b3.aspx?epslanguage=en&performanceId=32846",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "6dff30780b36",
-   "title": "Alaska Thunderf*ck: The Revolution Tour",
-   "start": "2027-04-21T20:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -5614,6 +5260,86 @@
    "dates": []
   },
   {
+   "id": "d77d81038363",
+   "title": "Goggles, Gears, and Springs (Eureka Springs Steampunk Festival)",
+   "start": "2027-04-23T08:00",
+   "end": "2027-04-23T17:00",
+   "all_day": false,
+   "venue": "Eureka Springs, Arkansas",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/goggles-gears-and-springs-eureka-springs-steampunk-festival/2027-04-23/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "364c0bfca46e",
+   "title": "Goggles, Gears, and Springs (Eureka Springs Steampunk Festival)",
+   "start": "2027-04-23T08:00",
+   "end": "2027-04-23T17:00",
+   "all_day": false,
+   "venue": "Eureka Springs, 72632, United States",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/goggles-gears-and-springs-eureka-springs-steampunk-festival/2027-04-23/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "d8f08ba94bad",
+   "title": "Spring Yards and Yards of Yard Sales",
+   "start": "2027-04-23T08:00",
+   "end": "2027-04-23T17:00",
+   "all_day": false,
+   "venue": "Eureka Springs, Arkansas",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/spring-yards-and-yards-of-yard-sales/2027-04-23/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "4a2fb3256b2a",
+   "title": "Spring Yards and Yards of Yard Sales",
+   "start": "2027-04-23T08:00",
+   "end": "2027-04-23T17:00",
+   "all_day": false,
+   "venue": "Eureka Springs, 72632, United States",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/spring-yards-and-yards-of-yard-sales/2027-04-23/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "8d370a5cdfe0",
    "title": "Entrepreneurial Law Project",
    "start": "2027-04-23T12:00",
@@ -5674,6 +5400,106 @@
    "dates": []
   },
   {
+   "id": "1533a4db1657",
+   "title": "Rising Appalachia",
+   "start": "2027-04-23T20:00",
+   "end": null,
+   "all_day": false,
+   "venue": "RØDE House",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Music & Symphony",
+   "url": "https://themomentary.org/calendar/",
+   "sources": [
+    "momentary"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "f9b0bcb91b17",
+   "title": "Goggles, Gears, and Springs (Eureka Springs Steampunk Festival)",
+   "start": "2027-04-24T08:00",
+   "end": "2027-04-24T17:00",
+   "all_day": false,
+   "venue": "Eureka Springs, Arkansas",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/goggles-gears-and-springs-eureka-springs-steampunk-festival/2027-04-24/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "c9792042986c",
+   "title": "Goggles, Gears, and Springs (Eureka Springs Steampunk Festival)",
+   "start": "2027-04-24T08:00",
+   "end": "2027-04-24T17:00",
+   "all_day": false,
+   "venue": "Eureka Springs, 72632, United States",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/goggles-gears-and-springs-eureka-springs-steampunk-festival/2027-04-24/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "3dfa6ab113ab",
+   "title": "Spring Yards and Yards of Yard Sales",
+   "start": "2027-04-24T08:00",
+   "end": "2027-04-24T17:00",
+   "all_day": false,
+   "venue": "Eureka Springs, Arkansas",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/spring-yards-and-yards-of-yard-sales/2027-04-24/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "ae6c323ffc36",
+   "title": "Spring Yards and Yards of Yard Sales",
+   "start": "2027-04-24T08:00",
+   "end": "2027-04-24T17:00",
+   "all_day": false,
+   "venue": "Eureka Springs, 72632, United States",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/spring-yards-and-yards-of-yard-sales/2027-04-24/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "ae76540eb2f0",
    "title": "Mind and Matter",
    "start": "2027-04-24T11:00",
@@ -5714,21 +5540,41 @@
    "dates": []
   },
   {
-   "id": "63546849fdd6",
-   "title": "Rachel Fields and The Blues Therapy Group",
-   "start": "2027-04-25T16:00",
-   "end": null,
+   "id": "daee21d52d30",
+   "title": "Spring Yards and Yards of Yard Sales",
+   "start": "2027-04-25T08:00",
+   "end": "2027-04-25T17:00",
    "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "venue": "Eureka Springs, Arkansas",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/spring-yards-and-yards-of-yard-sales/2027-04-25/",
    "sources": [
-    "georges"
+    "explore-nwa"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "7b21805d66ce",
+   "title": "Spring Yards and Yards of Yard Sales",
+   "start": "2027-04-25T08:00",
+   "end": "2027-04-25T17:00",
+   "all_day": false,
+   "venue": "Eureka Springs, 72632, United States",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/spring-yards-and-yards-of-yard-sales/2027-04-25/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -5754,6 +5600,67 @@
    "dates": []
   },
   {
+   "id": "c9e73736a338",
+   "title": "Ozarks Chorale Spring Performance",
+   "start": "2027-04-25T19:00",
+   "end": "2027-04-25T20:00",
+   "all_day": false,
+   "venue": "The Auditorium",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://www.visiteurekasprings.com/event/ozarks-chorale-spring-performance/",
+   "sources": [
+    "eureka-springs",
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "429a505ba99b",
+   "title": "Beauty Begins in the Brain: The Skin-Brain Connection",
+   "start": "2027-04-27",
+   "end": null,
+   "all_day": true,
+   "venue": "Brightwater",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Talks & Classes",
+   "url": "https://brightwater.nwacc.edu/corecommunityclasses/index.html",
+   "sources": [
+    "brightwater"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9f23935be96b",
+   "title": "Reader Rendezvous: Adult Book Club at Peel Museum",
+   "start": "2027-04-27T18:00",
+   "end": "2027-04-27T19:00",
+   "all_day": false,
+   "venue": "Peel Museum & Botanical Garden",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Clubs & Meetups",
+   "url": "https://northwestarkansas.org/event/reader-rendezvous-adult-book-club-at-peel-museum/2027-04-27/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "11fef092f3be",
    "title": "An Evening with David Sedaris",
    "start": "2027-04-27T19:00",
@@ -5774,6 +5681,66 @@
    "dates": []
   },
   {
+   "id": "4aa83e50233a",
+   "title": "The Brain-Body Connection: Prevention, Resilience and Healthy Aging",
+   "start": "2027-04-29",
+   "end": null,
+   "all_day": true,
+   "venue": "Brightwater",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Talks & Classes",
+   "url": "https://brightwater.nwacc.edu/corecommunityclasses/index.html",
+   "sources": [
+    "brightwater"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "6227d2057972",
+   "title": "Spring Fling Motorcycle Rally",
+   "start": "2027-04-29T08:00",
+   "end": "2027-04-29T17:00",
+   "all_day": false,
+   "venue": "Eureka Springs, Arkansas",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://northwestarkansas.org/event/spring-fling-motorcycle-rally/2027-04-29/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "063a2251a48d",
+   "title": "Spring Fling Motorcycle Rally",
+   "start": "2027-04-29T08:00",
+   "end": "2027-04-29T17:00",
+   "all_day": false,
+   "venue": "Eureka Springs, 72632, United States",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://www.visiteurekasprings.com/event/59535/2027-04-29/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "e90754c2e0a8",
    "title": "James Taylor",
    "start": "2027-04-29T20:00",
@@ -5789,6 +5756,46 @@
     "amp"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "1a17d48cc7c8",
+   "title": "Spring Fling Motorcycle Rally",
+   "start": "2027-04-30T08:00",
+   "end": "2027-04-30T17:00",
+   "all_day": false,
+   "venue": "Eureka Springs, Arkansas",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://northwestarkansas.org/event/spring-fling-motorcycle-rally/2027-04-30/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "3cbb3ecba6ea",
+   "title": "Spring Fling Motorcycle Rally",
+   "start": "2027-04-30T08:00",
+   "end": "2027-04-30T17:00",
+   "all_day": false,
+   "venue": "Eureka Springs, 72632, United States",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://www.visiteurekasprings.com/event/59535/2027-04-30/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -5854,6 +5861,87 @@
    "dates": []
   },
   {
+   "id": "094642ac9792",
+   "title": "Brain-Healthy Brunch & BHI Mindful Triathlon™",
+   "start": "2027-05-01",
+   "end": null,
+   "all_day": true,
+   "venue": "Brightwater",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Food & Drink",
+   "url": "https://brightwater.nwacc.edu/corecommunityclasses/index.html",
+   "sources": [
+    "brightwater"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "a7506c9db745",
+   "title": "Spring Fling Motorcycle Rally",
+   "start": "2027-05-01T08:00",
+   "end": "2027-05-01T17:00",
+   "all_day": false,
+   "venue": "Eureka Springs, Arkansas",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://northwestarkansas.org/event/spring-fling-motorcycle-rally/2027-05-01/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "02b3d14d6567",
+   "title": "Spring Fling Motorcycle Rally",
+   "start": "2027-05-01T08:00",
+   "end": "2027-05-01T17:00",
+   "all_day": false,
+   "venue": "Eureka Springs, 72632, United States",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://www.visiteurekasprings.com/event/59535/2027-05-01/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "90517f162b50",
+   "title": "Artrageous Parade",
+   "start": "2027-05-01T14:00",
+   "end": "2027-05-01T15:00",
+   "all_day": false,
+   "venue": "Downtown Eureka Springs",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/artrageous-parade/",
+   "sources": [
+    "eureka-springs",
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "be1ecedf3348",
    "title": "Kinky Boots",
    "start": "2027-05-01T14:00",
@@ -5869,6 +5957,46 @@
     "wac"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b9c6d038f7d7",
+   "title": "Drumming in the Park",
+   "start": "2027-05-01T18:00",
+   "end": "2027-05-01T20:00",
+   "all_day": false,
+   "venue": "Downtown Eureka Springs",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Theater & Comedy",
+   "url": "https://northwestarkansas.org/event/drumming-in-the-park/2027-05-01/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "c35e959a0390",
+   "title": "Drumming in the Park",
+   "start": "2027-05-01T18:00",
+   "end": "2027-05-01T20:00",
+   "all_day": false,
+   "venue": "Basin Spring Park",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Theater & Comedy",
+   "url": "https://www.visiteurekasprings.com/event/drumming-in-the-park/2027-05-01/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -5914,21 +6042,41 @@
    "dates": []
   },
   {
-   "id": "243056700737",
-   "title": "Blurred Name",
-   "start": "2027-05-01T20:30",
-   "end": null,
+   "id": "1a846ef9520c",
+   "title": "Spring Fling Motorcycle Rally",
+   "start": "2027-05-02T08:00",
+   "end": "2027-05-02T17:00",
    "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
+   "venue": "Eureka Springs, Arkansas",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
    "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "url": "https://northwestarkansas.org/event/spring-fling-motorcycle-rally/2027-05-02/",
    "sources": [
-    "georges"
+    "explore-nwa"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "6273822facd9",
+   "title": "Spring Fling Motorcycle Rally",
+   "start": "2027-05-02T08:00",
+   "end": "2027-05-02T17:00",
+   "all_day": false,
+   "venue": "Eureka Springs, 72632, United States",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://www.visiteurekasprings.com/event/59535/2027-05-02/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -5967,26 +6115,6 @@
    "url": "https://waltonartscenter.org/link/150a691a38d749769ece168097ec0b6f.aspx?epslanguage=en&performanceId=33409",
    "sources": [
     "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "88d2b6e030f7",
-   "title": "Blake Whiten",
-   "start": "2027-05-06T20:30",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
    ],
    "first_seen": "2026-12-26",
    "kind": "single",
@@ -6034,21 +6162,21 @@
    "dates": []
   },
   {
-   "id": "9e40ef7ee0d4",
-   "title": "That 70's Band",
-   "start": "2027-05-15T20:00",
-   "end": null,
+   "id": "23c35de2ecc6",
+   "title": "Reader Rendezvous: Adult Book Club at Peel Museum",
+   "start": "2027-05-25T18:00",
+   "end": "2027-05-25T19:00",
    "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
+   "venue": "Peel Museum & Botanical Garden",
+   "town": "Bentonville",
    "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "miles": 5,
+   "category": "Clubs & Meetups",
+   "url": "https://northwestarkansas.org/event/reader-rendezvous-adult-book-club-at-peel-museum/2027-05-25/",
    "sources": [
-    "georges"
+    "explore-nwa"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -6056,9 +6184,9 @@
   {
    "id": "a97126d7e939",
    "title": "Operation Mincemeat: A New Musical",
-   "start": "2027-05-25T19:00",
-   "end": null,
-   "all_day": false,
+   "start": "2027-05-25",
+   "end": "2027-05-30",
+   "all_day": true,
    "venue": "Walton Arts Center",
    "town": "Fayetteville",
    "ring": "nwa",
@@ -6069,167 +6197,7 @@
     "wac"
    ],
    "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "c1227e16ad78",
-   "title": "Operation Mincemeat: A New Musical",
-   "start": "2027-05-26T19:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/8752e23ba4ed4023970fe835e602b636.aspx?epslanguage=en&performanceId=32880",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "db954e85a431",
-   "title": "Operation Mincemeat: A New Musical",
-   "start": "2027-05-27T13:30",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/8752e23ba4ed4023970fe835e602b636.aspx?epslanguage=en&performanceId=32881",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "db954e85a431",
-   "title": "Operation Mincemeat: A New Musical",
-   "start": "2027-05-27T19:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/8752e23ba4ed4023970fe835e602b636.aspx?epslanguage=en&performanceId=32882",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "058dee0aaaf1",
-   "title": "Happy Hour Concert with the Ozark Howlers",
-   "start": "2027-05-28T18:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "5bf2339b88d0",
-   "title": "Operation Mincemeat: A New Musical",
-   "start": "2027-05-28T19:30",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/8752e23ba4ed4023970fe835e602b636.aspx?epslanguage=en&performanceId=32883",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "13ac499243af",
-   "title": "Operation Mincemeat: A New Musical",
-   "start": "2027-05-29T14:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/8752e23ba4ed4023970fe835e602b636.aspx?epslanguage=en&performanceId=32884",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "13ac499243af",
-   "title": "Operation Mincemeat: A New Musical",
-   "start": "2027-05-29T19:30",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/8752e23ba4ed4023970fe835e602b636.aspx?epslanguage=en&performanceId=32885",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "4ed5696a2bbb",
-   "title": "Operation Mincemeat: A New Musical",
-   "start": "2027-05-30T14:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/8752e23ba4ed4023970fe835e602b636.aspx?epslanguage=en&performanceId=32886",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
+   "kind": "ongoing",
    "weekday": null,
    "dates": []
   },
@@ -6249,6 +6217,86 @@
     "theatresquared"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "212d2b4f69ea",
+   "title": "Eureka Springs Blues Party",
+   "start": "2027-06-02",
+   "end": "2027-06-06",
+   "all_day": true,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Music & Symphony",
+   "url": "https://northwestarkansas.org/event/eureka-springs-blues-party/2027-06-02/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "ongoing",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "85905b93a7ce",
+   "title": "Eureka Springs Blues Party",
+   "start": "2027-06-02T10:00",
+   "end": "2027-06-02T22:00",
+   "all_day": false,
+   "venue": "Eureka Springs, 72632, United States",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://www.visiteurekasprings.com/event/eureka-springs-blues-party/2027-06-02/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "82b99898ad44",
+   "title": "Eureka Springs Blues Party",
+   "start": "2027-06-03T10:00",
+   "end": "2027-06-03T22:00",
+   "all_day": false,
+   "venue": "Eureka Springs, 72632, United States",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://www.visiteurekasprings.com/event/eureka-springs-blues-party/2027-06-03/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "ff4544e29736",
+   "title": "Eureka Springs Blues Party",
+   "start": "2027-06-04T10:00",
+   "end": "2027-06-04T22:00",
+   "all_day": false,
+   "venue": "Eureka Springs, 72632, United States",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://www.visiteurekasprings.com/event/eureka-springs-blues-party/2027-06-04/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -6294,6 +6342,26 @@
    "dates": []
   },
   {
+   "id": "1dc464c70754",
+   "title": "Eureka Springs Blues Party",
+   "start": "2027-06-05T10:00",
+   "end": "2027-06-05T22:00",
+   "all_day": false,
+   "venue": "Eureka Springs, 72632, United States",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://www.visiteurekasprings.com/event/eureka-springs-blues-party/2027-06-05/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "1b66d6a57b7d",
    "title": "Beetlejuice",
    "start": "2027-06-05T14:00",
@@ -6309,6 +6377,46 @@
     "wac"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "070f06d60cd7",
+   "title": "Drumming in the Park",
+   "start": "2027-06-05T18:00",
+   "end": "2027-06-05T20:00",
+   "all_day": false,
+   "venue": "Downtown Eureka Springs",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Theater & Comedy",
+   "url": "https://northwestarkansas.org/event/drumming-in-the-park/2027-06-05/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "45b3cfdf8d56",
+   "title": "Drumming in the Park",
+   "start": "2027-06-05T18:00",
+   "end": "2027-06-05T20:00",
+   "all_day": false,
+   "venue": "Basin Spring Park",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Theater & Comedy",
+   "url": "https://www.visiteurekasprings.com/event/drumming-in-the-park/2027-06-05/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -6394,21 +6502,161 @@
    "dates": []
   },
   {
-   "id": "7c1a7badffa3",
-   "title": "Vlad Holiday",
-   "start": "2027-06-09T20:00",
-   "end": null,
+   "id": "cd47e274f4be",
+   "title": "Eureka Springs Pride Festival",
+   "start": "2027-06-10T10:00",
+   "end": "2027-06-10T22:00",
    "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
+   "venue": null,
+   "town": "Bentonville",
    "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
+   "miles": 5,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/eureka-springs-pride-festival/2027-06-10/",
    "sources": [
-    "georges"
+    "explore-nwa"
    ],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "5463364b472c",
+   "title": "Eureka Springs Pride Festival",
+   "start": "2027-06-10T10:00",
+   "end": "2027-06-10T22:00",
+   "all_day": false,
+   "venue": "Eureka Springs, 72632, United States",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/eureka-springs-pride-festival/2027-06-10/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "aef75b44f49a",
+   "title": "Eureka Springs Pride Festival",
+   "start": "2027-06-11T10:00",
+   "end": "2027-06-11T22:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/eureka-springs-pride-festival/2027-06-11/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "1fcd3f70fdf7",
+   "title": "Eureka Springs Pride Festival",
+   "start": "2027-06-11T10:00",
+   "end": "2027-06-11T22:00",
+   "all_day": false,
+   "venue": "Eureka Springs, 72632, United States",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/eureka-springs-pride-festival/2027-06-11/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "aeef67f37f2a",
+   "title": "Eureka Springs Pride Festival",
+   "start": "2027-06-12T10:00",
+   "end": "2027-06-12T22:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/eureka-springs-pride-festival/2027-06-12/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "51f92db04b46",
+   "title": "Eureka Springs Pride Festival",
+   "start": "2027-06-12T10:00",
+   "end": "2027-06-12T22:00",
+   "all_day": false,
+   "venue": "Eureka Springs, 72632, United States",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/eureka-springs-pride-festival/2027-06-12/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "0e968c3704ae",
+   "title": "Eureka Springs Pride Festival",
+   "start": "2027-06-13T10:00",
+   "end": "2027-06-13T17:00",
+   "all_day": false,
+   "venue": null,
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/eureka-springs-pride-festival/2027-06-13/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "05d405c42290",
+   "title": "Eureka Springs Pride Festival",
+   "start": "2027-06-13T10:00",
+   "end": "2027-06-13T17:00",
+   "all_day": false,
+   "venue": "Eureka Springs, 72632, United States",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/eureka-springs-pride-festival/2027-06-13/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -6434,11 +6682,71 @@
    "dates": []
   },
   {
+   "id": "32ea20004e93",
+   "title": "Reader Rendezvous: Adult Book Club at Peel Museum",
+   "start": "2027-06-22T18:00",
+   "end": "2027-06-22T19:00",
+   "all_day": false,
+   "venue": "Peel Museum & Botanical Garden",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Clubs & Meetups",
+   "url": "https://northwestarkansas.org/event/reader-rendezvous-adult-book-club-at-peel-museum/2027-06-22/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "2efdd389e93d",
+   "title": "Mopar Classic Parade & Friday Night Lights",
+   "start": "2027-06-25T18:00",
+   "end": "2027-06-25T22:00",
+   "all_day": false,
+   "venue": "Downtown Eureka Springs",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://northwestarkansas.org/event/mopar-classic-parade-friday-night-lights/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "964bad963025",
+   "title": "Mopar Classic Parade & Friday Night Lights",
+   "start": "2027-06-25T18:00",
+   "end": "2027-06-25T22:00",
+   "all_day": false,
+   "venue": "Eureka Springs Chamber of Commerce",
+   "town": "EUREKA SPRINGS",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/mopar-classic-parade-friday-night-lights/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "2a60efa7afb1",
    "title": "Just In Time",
-   "start": "2027-07-06T19:00",
-   "end": null,
-   "all_day": false,
+   "start": "2027-07-06",
+   "end": "2027-07-11",
+   "all_day": true,
    "venue": "Walton Arts Center",
    "town": "Fayetteville",
    "ring": "nwa",
@@ -6449,147 +6757,7 @@
     "wac"
    ],
    "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "39553c8e2160",
-   "title": "Just In Time",
-   "start": "2027-07-07T19:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32930",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "299c37cc25ce",
-   "title": "Just In Time",
-   "start": "2027-07-08T13:30",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32931",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "299c37cc25ce",
-   "title": "Just In Time",
-   "start": "2027-07-08T19:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32932",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "67899897da7e",
-   "title": "Just In Time",
-   "start": "2027-07-09T19:30",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32933",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "6836e053fbc6",
-   "title": "Just In Time",
-   "start": "2027-07-10T14:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32934",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "6836e053fbc6",
-   "title": "Just In Time",
-   "start": "2027-07-10T19:30",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32935",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "e0dd39ee0522",
-   "title": "Just In Time",
-   "start": "2027-07-11T14:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/2b61b2718307456781e2f869317d39c9.aspx?epslanguage=en&performanceId=32936",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
+   "kind": "ongoing",
    "weekday": null,
    "dates": []
   },
@@ -6674,26 +6842,6 @@
    "dates": []
   },
   {
-   "id": "83a520321ca9",
-   "title": "Happy Hour Concert with Divas On Fire",
-   "start": "2027-10-22T18:00",
-   "end": null,
-   "all_day": false,
-   "venue": "George's Majestic Lounge",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://georgesmajesticlounge.com/shows/",
-   "sources": [
-    "georges"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "7731a7896a12",
    "title": "Ben Rector",
    "start": "2027-11-13T19:30",
@@ -6715,6 +6863,30 @@
   }
  ],
  "stale": [
+  {
+   "name": "Explore Branson",
+   "last_ok": "2026-12-26"
+  },
+  {
+   "name": "Eureka Springs School of the Arts workshops",
+   "last_ok": null
+  },
+  {
+   "name": "Eventbrite classes (Bentonville)",
+   "last_ok": null
+  },
+  {
+   "name": "Eventbrite classes (Fayetteville)",
+   "last_ok": null
+  },
+  {
+   "name": "Eventbrite classes (Rogers)",
+   "last_ok": null
+  },
+  {
+   "name": "Eventbrite classes (Springdale)",
+   "last_ok": null
+  },
   {
    "name": "SoNA special events",
    "last_ok": null
