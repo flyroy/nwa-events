@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T14:00",
+ "generated": "2026-12-27T14:18",
  "events": [
   {
    "id": "5fef89c277b4",
@@ -74,6 +74,7 @@
    "category": "Art & Museums",
    "url": "https://www.visitbentonville.com/event/grandma-moses%3a-a-good-day%e2%80%99s-work/10624/",
    "sources": [
+    "crystal-bridges",
     "visit-bentonville"
    ],
    "first_seen": "2026-12-26",
@@ -365,7 +366,7 @@
    "id": "4e1229c392bc",
    "title": "Special Exhibition Tour: Grandma Moses: A Good Day's Work",
    "start": "2026-12-27T13:00",
-   "end": null,
+   "end": "2026-12-27T14:00",
    "all_day": false,
    "venue": "South Exhibition Gallery",
    "town": "Bentonville",
@@ -582,7 +583,6 @@
    "url": "https://crystalbridges.org/calendar",
    "sources": [
     "crystal-bridges",
-    "downtown-bentonville",
     "visit-bentonville"
    ],
    "first_seen": "2026-12-27",
@@ -852,26 +852,6 @@
    "dates": []
   },
   {
-   "id": "65bb15c0f7eb",
-   "title": "New Year’s Eve at Chelsea’s!",
-   "start": "2026-12-31T21:00",
-   "end": "2027-01-01T02:00",
-   "all_day": false,
-   "venue": "Chelsea’s Corner Cafe",
-   "town": "Eureka Springs",
-   "ring": "far",
-   "miles": 45,
-   "category": "Music & Symphony",
-   "url": "https://www.visiteurekasprings.com/event/new-years-eve-at-chelseas/",
-   "sources": [
-    "eureka-springs"
-   ],
-   "first_seen": "2026-12-27",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "f9e198b32e8e",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2027-01-01T11:15",
@@ -1001,46 +981,6 @@
    "dates": []
   },
   {
-   "id": "5cb3c3a4195b",
-   "title": "Grandma Moses: A Good Day's Work",
-   "start": "2027-01-03T11:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Temporary Exhibition Gallery",
-   "town": "Bentonville",
-   "ring": "nwa",
-   "miles": 5,
-   "category": "Art & Museums",
-   "url": "https://crystalbridges.org/calendar",
-   "sources": [
-    "crystal-bridges"
-   ],
-   "first_seen": "2026-12-27",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "60f532b64de8",
-   "title": "Keith Haring in 3D",
-   "start": "2027-01-03T11:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Johnny Mike Walker Gallery",
-   "town": "Bentonville",
-   "ring": "nwa",
-   "miles": 5,
-   "category": "Art & Museums",
-   "url": "https://crystalbridges.org/calendar",
-   "sources": [
-    "crystal-bridges"
-   ],
-   "first_seen": "2026-12-27",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "4808abc79959",
    "title": "Winter Break Wonders",
    "start": "2027-01-03T11:00",
@@ -1081,12 +1021,12 @@
    "dates": []
   },
   {
-   "id": "a7a86e410f4e",
-   "title": "Special Exhibition Tour: Grandma Moses: A Good Day's Work",
-   "start": "2027-01-03T13:00",
+   "id": "60164ca8c5c0",
+   "title": "Keith Haring in 3D",
+   "start": "2027-01-03T11:00",
    "end": null,
    "all_day": false,
-   "venue": "South Exhibition Gallery",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1954,7 +1894,7 @@
    "town": "Eureka Springs",
    "ring": "far",
    "miles": 45,
-   "category": "Art & Museums",
+   "category": "Talks & Classes",
    "url": "https://www.visiteurekasprings.com/event/paint-pints-3/",
    "sources": [
     "eureka-springs"
@@ -2326,12 +2266,12 @@
    "dates": []
   },
   {
-   "id": "070c213e93fc",
+   "id": "c29eec4444e2",
    "title": "Building Better Brains: A Year of Progress, A Future of Possibilities",
    "start": "2027-01-19",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater",
+   "venue": "Brightwater: A Center for the Study of Food",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -2802,16 +2742,16 @@
    "dates": []
   },
   {
-   "id": "3d77ab93d1da",
+   "id": "25148788e0fa",
    "title": "Gardening in a Changing Climate: Water & Wildlife",
    "start": "2027-01-28T13:30",
    "end": null,
    "all_day": false,
-   "venue": null,
+   "venue": "Nature & Architecture",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Talks & Classes",
+   "category": "Outdoors",
    "url": "https://crystalbridges.org/calendar",
    "sources": [
     "crystal-bridges"
@@ -3002,26 +2942,6 @@
    "dates": []
   },
   {
-   "id": "8791ae1eac84",
-   "title": "Candlelight: Coldplay vs. Imagine Dragons",
-   "start": "2027-01-29T20:30",
-   "end": "2027-01-29T21:45",
-   "all_day": false,
-   "venue": "TheatreSquared",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://northwestarkansas.org/event/candlelight-coldplay-vs-imagine-dragons-2/",
-   "sources": [
-    "explore-nwa"
-   ],
-   "first_seen": "2026-12-27",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "ee1629c832cd",
    "title": "Candlelight: Coldplay vs. Imagine Dragons",
    "start": "2027-01-29T20:30",
@@ -3037,6 +2957,26 @@
     "theatresquared"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "8791ae1eac84",
+   "title": "Candlelight: Coldplay vs. Imagine Dragons",
+   "start": "2027-01-29T20:30",
+   "end": "2027-01-29T21:45",
+   "all_day": false,
+   "venue": "TheatreSquared",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Theater & Comedy",
+   "url": "https://northwestarkansas.org/event/candlelight-coldplay-vs-imagine-dragons-2/",
+   "sources": [
+    "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -3869,12 +3809,12 @@
    "dates": []
   },
   {
-   "id": "527bb9e7c588",
+   "id": "364ff21d9f33",
    "title": "Nourishing the Brain and Body: Lifestyle Medicine for Lifelong Brain Health",
    "start": "2027-02-22",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater",
+   "venue": "Brightwater: A Center for the Study of Food",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -4049,8 +3989,8 @@
    "dates": []
   },
   {
-   "id": "93db01897e8e",
-   "title": "Finnegans Awake (Brown Bag It)",
+   "id": "2a81bc64d05c",
+   "title": "Brown Bag It: Finnegans Awake",
    "start": "2027-03-03T12:10",
    "end": null,
    "all_day": false,
@@ -4229,8 +4169,8 @@
    "dates": []
   },
   {
-   "id": "d1a793f6da09",
-   "title": "The Musicians of Bremen, LIVE! (9:30 a.m.)",
+   "id": "bc40168dd1c7",
+   "title": "The Musicians of Bremen, LIVE! (morning show)",
    "start": "2027-03-10T09:30",
    "end": null,
    "all_day": false,
@@ -4249,8 +4189,8 @@
    "dates": []
   },
   {
-   "id": "ca4d210e4846",
-   "title": "The Musicians of Bremen, LIVE! (11:30 a.m.)",
+   "id": "8f98bdb365ff",
+   "title": "The Musicians of Bremen, LIVE! (late morning show)",
    "start": "2027-03-10T11:30",
    "end": null,
    "all_day": false,
@@ -4269,8 +4209,8 @@
    "dates": []
   },
   {
-   "id": "e51ff8bf414f",
-   "title": "The Musicians of Bremen, LIVE! (6:30 p.m.)",
+   "id": "ed7c1b8843e5",
+   "title": "The Musicians of Bremen, LIVE! (evening show)",
    "start": "2027-03-10T18:30",
    "end": null,
    "all_day": false,
@@ -4430,12 +4370,12 @@
    "dates": []
   },
   {
-   "id": "7ac4fcceb8c7",
+   "id": "ce1e54d0aad7",
    "title": "The Female Brain: Protecting, Optimizing, and Thriving Across the Lifespan",
    "start": "2027-03-16",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater",
+   "venue": "Brightwater: A Center for the Study of Food",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -5842,12 +5782,12 @@
    "dates": []
   },
   {
-   "id": "429a505ba99b",
+   "id": "d8e8ab3294eb",
    "title": "Beauty Begins in the Brain: The Skin-Brain Connection",
    "start": "2027-04-27",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater",
+   "venue": "Brightwater: A Center for the Study of Food",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -5902,12 +5842,12 @@
    "dates": []
   },
   {
-   "id": "4aa83e50233a",
+   "id": "5def0d216b3a",
    "title": "The Brain-Body Connection: Prevention, Resilience and Healthy Aging",
    "start": "2027-04-29",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater",
+   "venue": "Brightwater: A Center for the Study of Food",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -6082,12 +6022,12 @@
    "dates": []
   },
   {
-   "id": "094642ac9792",
+   "id": "ae36e405c672",
    "title": "Brain-Healthy Brunch & BHI Mindful Triathlon",
    "start": "2027-05-01",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater",
+   "venue": "Brightwater: A Center for the Study of Food",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -6323,8 +6263,8 @@
    "dates": []
   },
   {
-   "id": "721372396190",
-   "title": "Randy Wimer (Brown Bag It)",
+   "id": "1cdf5dabd789",
+   "title": "Brown Bag It: Randy Wimer",
    "start": "2027-05-05T12:10",
    "end": null,
    "all_day": false,
@@ -6392,7 +6332,7 @@
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Talks & Classes",
+   "category": "Art & Museums",
    "url": "https://crystalbridges.org/calendar",
    "sources": [
     "crystal-bridges"
@@ -6419,26 +6359,6 @@
    ],
    "first_seen": "2026-12-27",
    "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "a97126d7e939",
-   "title": "Operation Mincemeat: A New Musical",
-   "start": "2027-05-25",
-   "end": "2027-05-30",
-   "all_day": true,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Theater & Comedy",
-   "url": "https://waltonartscenter.org/link/8752e23ba4ed4023970fe835e602b636.aspx?epslanguage=en&performanceId=32879",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "ongoing",
    "weekday": null,
    "dates": []
   },

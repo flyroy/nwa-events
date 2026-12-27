@@ -141,8 +141,8 @@
    "error": null
   }
  },
- "generated": "2026-12-27T14:00",
- "event_count": 349,
+ "generated": "2026-12-27T14:18",
+ "event_count": 346,
  "dropped": [
   {
    "title": "Treaty Oak Revival",
@@ -150,22 +150,22 @@
    "reason": "church (revival)"
   },
   {
-   "title": "Drop-in Tour: Architecture - Crystal Bridges",
-   "source": "crystal-bridges",
-   "reason": "override"
-  },
-  {
    "title": "Drop-in Tour: Big Picture - Art, Architecture, and Nature",
    "source": "crystal-bridges",
    "reason": "override"
   },
   {
-   "title": "Drop-in Tour: Collection Highlights",
+   "title": "Frank Lloyd Wright Tours - Guided",
    "source": "crystal-bridges",
    "reason": "override"
   },
   {
-   "title": "Frank Lloyd Wright Tours - Guided",
+   "title": "Drop-in Tour: Architecture - Crystal Bridges",
+   "source": "crystal-bridges",
+   "reason": "override"
+  },
+  {
+   "title": "Drop-in Tour: Collection Highlights",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -1252,22 +1252,32 @@
   {
    "title": "Dr. Seuss’s The Cat in the Hat – Live on Stage!",
    "source": "wac",
-   "reason": "ai: Children's stage show aimed at young kids"
+   "reason": "ai: Aimed at young children"
   },
   {
    "title": "The Gruffalo",
    "source": "wac",
-   "reason": "ai: Children's story-based stage show aimed at young kids"
+   "reason": "ai: Aimed at young children"
   },
   {
    "title": "Tutti Frutti's The Boy Who Cried Wolf",
    "source": "wac",
-   "reason": "ai: Children's puppet/theater show aimed at young kids"
+   "reason": "ai: Aimed at young children"
+  },
+  {
+   "title": "New Year's Eve 2026",
+   "source": "downtown-bentonville",
+   "reason": "ai: New Year's Eve party at a downtown bar/club venue, nightlife party"
+  },
+  {
+   "title": "New Year’s Eve at Chelsea’s!",
+   "source": "eureka-springs",
+   "reason": "ai: New Year's Eve party night with bands at a bar-style cafe"
   },
   {
    "title": "Big Sassy Bingo",
    "source": "eureka-springs",
-   "reason": "ai: Bingo night at a brewery bar, which counts as bar bingo."
+   "reason": "ai: Bar bingo night at a brewery"
   }
  ]
 }
