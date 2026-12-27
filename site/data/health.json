@@ -184,8 +184,8 @@
   },
   "springdale-convention": {
    "status": "ok",
-   "count": 0,
-   "good_count": 0,
+   "count": 5,
+   "good_count": 5,
    "last_ok": "2026-12-27",
    "error": null
   },
@@ -209,10 +209,17 @@
    "good_count": 1,
    "last_ok": "2026-12-27",
    "error": null
+  },
+  "nwa-daily": {
+   "status": "ok",
+   "count": 12,
+   "good_count": 12,
+   "last_ok": "2026-12-27",
+   "error": null
   }
  },
- "generated": "2026-12-27T15:03",
- "event_count": 473,
+ "generated": "2026-12-27T15:10",
+ "event_count": 482,
  "dropped": [
   {
    "title": "Treaty Oak Revival",
@@ -220,7 +227,7 @@
    "reason": "church (revival)"
   },
   {
-   "title": "Frank Lloyd Wright Tours - Guided",
+   "title": "Drop-in Tour: Architecture - Crystal Bridges",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -230,12 +237,12 @@
    "reason": "override"
   },
   {
-   "title": "Drop-in Tour: Architecture - Crystal Bridges",
+   "title": "Drop-in Tour: Collection Highlights",
    "source": "crystal-bridges",
    "reason": "override"
   },
   {
-   "title": "Drop-in Tour: Collection Highlights",
+   "title": "Frank Lloyd Wright Tours - Guided",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -255,17 +262,17 @@
    "reason": "override"
   },
   {
-   "title": "Frank Lloyd Wright Tours - Guided",
-   "source": "crystal-bridges",
-   "reason": "override"
-  },
-  {
    "title": "Drop-in Tour: Big Picture - Art, Architecture, and Nature",
    "source": "crystal-bridges",
    "reason": "override"
   },
   {
    "title": "Drop-in Tour: Collection Highlights",
+   "source": "crystal-bridges",
+   "reason": "override"
+  },
+  {
+   "title": "Frank Lloyd Wright Tours - Guided",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -1320,24 +1327,54 @@
    "reason": "trivia"
   },
   {
+   "title": "Small Dog Party at Good Dog Cafe",
+   "source": "nwa-daily",
+   "reason": "outside area"
+  },
+  {
+   "title": "Sunday Sessions with Skye",
+   "source": "nwa-daily",
+   "reason": "excluded venue"
+  },
+  {
+   "title": "Snapology Winter Break Camp",
+   "source": "nwa-daily",
+   "reason": "outside area"
+  },
+  {
    "title": "Dr. Seuss’s The Cat in the Hat – Live on Stage!",
    "source": "wac",
-   "reason": "ai: Children's stage show aimed at young kids"
+   "reason": "ai: Aimed at young children (Dr. Seuss kids show)"
   },
   {
    "title": "The Gruffalo",
    "source": "wac",
-   "reason": "ai: Children's story-based show aimed at young kids"
+   "reason": "ai: Aimed at young children (kids' theater)"
   },
   {
    "title": "Tutti Frutti's The Boy Who Cried Wolf",
    "source": "wac",
-   "reason": "ai: Children's theater show aimed at young kids"
+   "reason": "ai: Aimed at young children (kids' theater)"
   },
   {
    "title": "Big Sassy Bingo",
    "source": "eureka-springs",
-   "reason": "ai: Bar bingo night at a brewery."
+   "reason": "ai: Bar bingo night at a brewery"
+  },
+  {
+   "title": "Ring In 2027 in Your Best at Ozark Music Hall's Black Opal Ball",
+   "source": "springdale-convention",
+   "reason": "ai: New Year's Eve ball at a music venue, party and nightlife style"
+  },
+  {
+   "title": "Downtown Bentonville Inc.'s New Year's Eve: Ultimate House Party",
+   "source": "nwa-daily",
+   "reason": "ai: New Year's Eve house party, club-style party night"
+  },
+  {
+   "title": "Topgolf Rogers New Year's Eve 2027",
+   "source": "nwa-daily",
+   "reason": "ai: New Year's Eve party night at a nightlife entertainment venue"
   }
  ]
 }
