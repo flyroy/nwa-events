@@ -1,11 +1,11 @@
 {
  "sources": {
   "wac": {
-   "status": "failed",
-   "count": 0,
+   "status": "ok",
+   "count": 82,
    "good_count": 82,
    "last_ok": "2026-12-27",
-   "error": "ReadTimeout: HTTPSConnectionPool(host='waltonartscenter.org', port=443): Read timed out. (read timeout=20)"
+   "error": null
   },
   "sona": {
    "status": "ok",
@@ -141,8 +141,8 @@
    "error": null
   }
  },
- "generated": "2026-12-27T13:52",
- "event_count": 347,
+ "generated": "2026-12-27T13:56",
+ "event_count": 348,
  "dropped": [
   {
    "title": "Treaty Oak Revival",
@@ -150,12 +150,12 @@
    "reason": "church (revival)"
   },
   {
-   "title": "Drop-in Tour: Big Picture - Art, Architecture, and Nature",
+   "title": "Drop-in Tour: Architecture - Crystal Bridges",
    "source": "crystal-bridges",
    "reason": "override"
   },
   {
-   "title": "Drop-in Tour: Architecture - Crystal Bridges",
+   "title": "Drop-in Tour: Big Picture - Art, Architecture, and Nature",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -1235,14 +1235,24 @@
    "reason": "trivia"
   },
   {
-   "title": "New Year’s Eve at Chelsea’s!",
-   "source": "eureka-springs",
-   "reason": "ai: New Year's Eve party with bands at a bar/cafe, functioning as a bar party night."
+   "title": "Dr. Seuss’s The Cat in the Hat – Live on Stage!",
+   "source": "wac",
+   "reason": "ai: Children's stage show aimed at young kids"
+  },
+  {
+   "title": "The Gruffalo",
+   "source": "wac",
+   "reason": "ai: Children's stage show aimed at young kids"
+  },
+  {
+   "title": "Tutti Frutti's The Boy Who Cried Wolf",
+   "source": "wac",
+   "reason": "ai: Children's theater production aimed at young kids"
   },
   {
    "title": "Big Sassy Bingo",
    "source": "eureka-springs",
-   "reason": "ai: Bar bingo night at a brewery"
+   "reason": "ai: Bingo night at a brewery bar, which counts as bar bingo."
   }
  ]
 }
