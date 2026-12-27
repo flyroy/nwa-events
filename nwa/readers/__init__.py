@@ -1,6 +1,7 @@
 """Source readers. Each reader: read(source: dict, fetch: Fetcher, today: date) -> list[RawEvent]."""
 from __future__ import annotations
 
+import time
 from typing import Callable
 
 import requests
@@ -14,7 +15,12 @@ class ReaderError(Exception):
 
 
 def http_fetch(url: str) -> str:
-    r = requests.get(url, timeout=20, headers={"User-Agent": USER_AGENT, "Accept-Language": "en-US"})
+    headers = {"User-Agent": USER_AGENT, "Accept-Language": "en-US"}
+    try:
+        r = requests.get(url, timeout=20, headers=headers)
+    except (requests.exceptions.Timeout, requests.exceptions.ConnectionError):
+        time.sleep(10)  # one retry: a slow moment shouldn't cost a source its week
+        r = requests.get(url, timeout=30, headers=headers)
     r.raise_for_status()
     return r.text
 

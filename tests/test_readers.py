@@ -187,3 +187,40 @@ def test_imperisoft_workshop_reader():
     assert a.start == "2027-02-06T09:30:00" and a.end is None and a.venue == "Eureka Springs Community Center"
     assert b.start == "2027-03-18T09:00:00" and b.end == "2027-03-21T16:00:00" and b.venue == "Wood Studio"
     assert a.category_hint == "Talks & Classes" and a.url == src["url"]
+
+
+def test_http_fetch_retries_once_after_a_timeout(monkeypatch):
+    import requests
+    from nwa import readers
+
+    calls = []
+
+    class Resp:
+        text = "ok"
+
+        def raise_for_status(self):
+            pass
+
+    def fake_get(url, **kw):
+        calls.append(url)
+        if len(calls) == 1:
+            raise requests.exceptions.ReadTimeout("slow")
+        return Resp()
+
+    monkeypatch.setattr(readers.requests, "get", fake_get)
+    monkeypatch.setattr(readers.time, "sleep", lambda s: None)
+    assert readers.http_fetch("https://example.org") == "ok" and len(calls) == 2
+
+
+def test_http_fetch_gives_up_after_second_timeout(monkeypatch):
+    import pytest
+    import requests
+    from nwa import readers
+
+    def fake_get(url, **kw):
+        raise requests.exceptions.ConnectionError("down")
+
+    monkeypatch.setattr(readers.requests, "get", fake_get)
+    monkeypatch.setattr(readers.time, "sleep", lambda s: None)
+    with pytest.raises(requests.exceptions.ConnectionError):
+        readers.http_fetch("https://example.org")
