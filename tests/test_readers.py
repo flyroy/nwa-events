@@ -143,3 +143,37 @@ END:VCALENDAR
     weekend = [e for e in out if e.title == "Craft Weekend"][0]
     assert fair.end is None or fair.end == "2027-03-20"
     assert weekend.end == "2027-03-21"
+
+
+def test_tribe_reader_pages_and_cleans_titles():
+    seen = []
+
+    def fetch(url):
+        seen.append(url)
+        return (FIX / ("tribe_page2.json" if "page=2" in url else "tribe_page1.json")).read_text()
+
+    src = {"name": "shiloh", "url": "https://shilohmuseum.org", "method": "tribe", "town": "Springdale"}
+    out = READERS["tribe"](src, fetch, today=date(2027, 1, 1))
+    assert [e.title for e in out] == ["Handweavers Guild – Monthly Meeting", "Quilt Show"]
+    g = out[0]
+    assert g.start == "2027-01-09T10:00:00" and g.end == "2027-01-09T12:30:00" and g.venue == "Shiloh Meeting Hall" and g.town == "Springdale"
+    assert out[1].all_day and out[1].start == "2027-02-01" and out[1].end == "2027-02-03"
+    assert "/wp-json/tribe/events/v1/events" in seen[0] and "start_date=2027-01-01" in seen[0]
+
+
+def test_shopify_class_reader_keeps_bookable_dated_classes():
+    src = {"name": "honeycomb", "url": "https://shop.example/collections/public-cooking-classes", "method": "shopify",
+           "town": "Rogers", "venue_name": "Honeycomb Kitchen Shop"}
+    out = READERS["shopify"](src, lambda u: (FIX / "shopify_classes.json").read_text(), today=date(2027, 1, 1))
+    assert [e.title for e in out] == ["Hearty Winter Dishes: Fresh from the Frost"]
+    e = out[0]
+    assert e.start == "2027-01-06T18:30:00" and e.venue == "Honeycomb Kitchen Shop"
+    assert e.url == "https://shop.example/products/hearty-winter" and e.category_hint == "Talks & Classes"
+
+
+def test_jsonld_skips_online_only_events():
+    html = """<script type="application/ld+json">[{"@type":"Event","name":"Zoom Talk","startDate":"2027-01-05T18:00-06:00",
+    "eventAttendanceMode":"https://schema.org/OnlineEventAttendanceMode","location":{"@type":"VirtualLocation","url":"https://zoom"}},
+    {"@type":"Event","name":"Photo Walk","startDate":"2027-01-06T09:00-06:00","location":{"@type":"Place","name":"Crystal Bridges","address":{"addressLocality":"Bentonville"}}}]</script>"""
+    out = READERS["jsonld"]({"name": "m", "url": "https://x", "method": "jsonld", "town": "Fayetteville"}, lambda u: html, today=date(2027, 1, 1))
+    assert [e.title for e in out] == ["Photo Walk"]

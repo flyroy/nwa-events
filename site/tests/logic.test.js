@@ -113,3 +113,8 @@ test("next and previous week move the selection by 7 days", () => {
   assert.deepEqual(shiftWeek({ mode: "range", anchor: "2027-01-01", rangeEnd: "2027-01-10" }, 1), { anchor: "2027-01-08", rangeEnd: "2027-01-17" });
   assert.deepEqual(shiftWeek({ mode: "range", anchor: "2027-01-01", rangeEnd: null }, 1), { anchor: "2027-01-08", rangeEnd: "2027-04-07" });
 });
+
+import { CATEGORIES } from "../logic.js";
+test("page knows the clubs category", () => {
+  assert.ok(CATEGORIES.includes("Clubs & Meetups"));
+});

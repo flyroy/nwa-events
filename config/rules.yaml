@@ -52,7 +52,10 @@ exclude_keywords:
   trivia:   # matched in title only
     - trivia
 
-exclude_venues: []
+exclude_venues:   # nightclubs and bar venues (Justin asked, 27 Dec 2026)
+  - George's Majestic Lounge
+  - JJ's Live
+  - Gravel Bar
 
 # If one of these is present, a kids/church match is unclear and goes to the AI classifier.
 keep_keywords:
@@ -89,6 +92,7 @@ hint_category:
 
 # Checked in this order; first match wins. Matched in title, then description.
 category_keywords:
+  Clubs & Meetups: [guild, monthly meeting, club meeting, club meets, meetup, meet-up, user group, carve-in, star party, book club, camera club, photography club, garden club, woodworkers, woodturners, woodcarvers, astronomical society, photographic society, quilters, knitting circle, makers night]
   Talks & Classes: [class, classes, workshop, lecture, talk, seminar, course, lesson, lessons, book club, author, demonstration, tasting class]
   Music & Symphony: [symphony, sona, orchestra, concert, jazz, quartet, choir, band, live music, opera, recital, philharmonic, bluegrass, dj]
   Theater & Comedy: [theatre, theater, musical, play, comedy, comedian, stand-up, improv, ballet, dance, broadway, magic show]
@@ -117,4 +121,7 @@ overrides:
   - match: "^arkansas at "
     exclude: true
   - match: "blood drive|servsafe|certification\\b|\\borientation\\b"
+    exclude: true
+  # Bar nights (Justin doesn't want nightclubs)
+  - match: "karaoke|\\bgravel bar\\b|open mic night at the .* bar"
     exclude: true

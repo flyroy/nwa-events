@@ -175,3 +175,31 @@ def test_missing_start_does_not_crash():
     bad = RawEvent(title="Broken", start=None, source="src")
     kept, dropped = run([bad, raw("Fine Concert")])
     assert [e.title for e in kept] == ["Fine Concert"] and dropped[0]["reason"] == "bad date"
+
+
+def test_daily_repeats_become_one_ongoing_entry():
+    raws = [raw("AudaTours Audio Tour", start=f"2027-01-{d:02d}T12:00", venue="Downtown", town="Bentonville") for d in range(4, 12)]
+    kept, _ = run(raws)
+    assert len(kept) == 1 and kept[0].kind == "ongoing"
+    assert kept[0].start.date().isoformat() == "2027-01-04" and kept[0].end.date().isoformat() == "2027-01-11"
+
+
+def test_club_meetings_get_clubs_category():
+    kept, _ = run([raw("Photographic Society Monthly Meeting", venue="Library"), raw("Woodcarvers Guild Sunday Carve-In")])
+    assert [e.category for e in kept] == ["Clubs & Meetups", "Clubs & Meetups"]
+
+
+def test_nightclub_venues_excluded():
+    kept, dropped = run([raw("Punks Feed People", venue="George's Majestic Lounge", town="Fayetteville"),
+                         raw("Late Show", venue="JJ's Live", town="Fayetteville")])
+    assert kept == [] and all("venue" in d["reason"] for d in dropped)
+
+
+def test_bar_nights_excluded():
+    kept, _ = run([raw("Karaoke at the Gravel Bar at Wanderoo", town="Eureka Springs"), raw("Sourdough Basics Class")])
+    assert [e.title for e in kept] == ["Sourdough Basics Class"]
+
+
+def test_jazz_club_concert_is_not_a_club_meeting():
+    kept, _ = run([raw("Starrlight Jazz Club: Huntertones", venue="Walton Arts Center", town="Fayetteville")])
+    assert kept[0].category == "Music & Symphony"

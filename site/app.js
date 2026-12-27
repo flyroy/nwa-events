@@ -1,6 +1,6 @@
-import { range, visible, dotDays, ics, isNew, safeUrl, shiftWeek, addDays, dow, WEEKDAYS } from "./logic.js";
+import { range, visible, dotDays, ics, isNew, safeUrl, shiftWeek, addDays, dow, WEEKDAYS, CATEGORIES } from "./logic.js";
 
-const CATS = ["Music & Symphony", "Theater & Comedy", "Art & Museums", "Festivals & Markets", "Food & Drink", "Sports", "Outdoors", "Talks & Classes"];
+const CATS = CATEGORIES;
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);

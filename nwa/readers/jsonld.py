@@ -52,6 +52,9 @@ def read(source: dict, fetch, today: date) -> list[RawEvent]:
             continue
         loc = node.get("location")
         loc = loc[0] if isinstance(loc, list) and loc else loc
+        mode = str(node.get("eventAttendanceMode") or "")
+        if "Online" in mode and "Mixed" not in mode or (isinstance(loc, dict) and loc.get("@type") == "VirtualLocation"):
+            continue  # online-only
         venue = town = None
         if isinstance(loc, dict):
             venue = _text(loc.get("name")) or None

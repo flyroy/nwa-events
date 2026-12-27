@@ -56,6 +56,8 @@ sources:
     method: ai
     town: Fayetteville
     venue: true
+    enabled: false
+    note: Turned off 27 Dec 2026 — Justin doesn't want nightclubs on the page.
   - name: faylib
     label: Fayetteville Public Library
     method: communico
@@ -88,12 +90,60 @@ sources:
     method: ai
     town: Bentonville
 
+  - name: explore-nwa
+    label: Explore Northwest Arkansas
+    url: https://northwestarkansas.org/events/
+    method: tribe
+    town: Bentonville
+
+  # --- Classes and clubs (added 27 Dec 2026) ---
+  - name: honeycomb
+    label: Honeycomb Kitchen Shop cooking classes
+    url: https://honeycombkitchenshop.com/collections/public-cooking-classes
+    method: shopify
+    town: Rogers
+    venue_name: Honeycomb Kitchen Shop
+    venue: true
+    note: Only classes with seats left are listed.
+  - name: brightwater
+    label: Brightwater cooking classes
+    url: https://brightwater.nwacc.edu/corecommunityclasses/index.html
+    method: ai
+    town: Bentonville
+    venue: true
+    category: Talks & Classes
+  - name: eventbrite-fayetteville
+    label: Eventbrite classes (Fayetteville)
+    url: https://www.eventbrite.com/d/ar--fayetteville/classes/
+    method: jsonld
+    town: Fayetteville
+    category: Talks & Classes
+  - name: eventbrite-bentonville
+    label: Eventbrite classes (Bentonville)
+    url: https://www.eventbrite.com/d/ar--bentonville/classes/
+    method: jsonld
+    town: Bentonville
+    category: Talks & Classes
+  - name: eventbrite-rogers
+    label: Eventbrite classes (Rogers)
+    url: https://www.eventbrite.com/d/ar--rogers/classes/
+    method: jsonld
+    town: Rogers
+    category: Talks & Classes
+  - name: eventbrite-springdale
+    label: Eventbrite classes (Springdale)
+    url: https://www.eventbrite.com/d/ar--springdale/classes/
+    method: jsonld
+    town: Springdale
+    category: Talks & Classes
+
   # --- Farther afield ---
   - name: eureka-springs
     label: Eureka Springs
-    url: https://www.visiteurekasprings.com/events/?ical=1
-    method: ical
+    url: https://www.visiteurekasprings.com/events/
+    method: tribe
     town: Eureka Springs
+    note: Full events feed (the simpler calendar feed stops at 30 events).
   - name: branson
     label: Explore Branson
     url: https://www.explorebranson.com/events-branson/
@@ -105,6 +155,14 @@ sources:
     url: https://www.explorebranson.com/
     method: jsonld
     town: Branson
+  - name: essa
+    label: Eureka Springs School of the Arts workshops
+    url: https://reg131.imperisoft.com/essa-art/Search/Registration.aspx
+    method: ai
+    town: Eureka Springs
+    venue: true
+    category: Talks & Classes
+    note: Pottery, woodworking, metal, painting and photography workshops.
   - name: bok-center
     label: BOK Center
     url: https://www.bokcenter.com/events
@@ -143,6 +201,41 @@ sources:
     params: {latlong: "35.3859,-94.3985", radius: 15}
 
   # --- Checked and left out ---
+  - name: shiloh-museum
+    url: https://shilohmuseum.org/events/?ical=1
+    method: ical
+    enabled: false
+    note: Shows a Cloudflare "just a moment" check to automated visits (27 Dec 2026). Several craft guilds meet there.
+  - name: sugar-creek-astro
+    url: https://sugarcreekastro.org/events/
+    method: ai
+    enabled: false
+    note: Shows a "confirm you are human" check. Meets 2nd Tuesdays; astronomy nights at Hobbs State Park.
+  - name: psnwa
+    url: https://www.psnwa.org/ns/calendar/
+    method: ai
+    enabled: false
+    note: Photographic Society of NW Arkansas; its public calendar was empty (members-only) on 27 Dec 2026.
+  - name: stateline-woodturners
+    url: https://www.statelinewoodturners.org/
+    method: ai
+    enabled: false
+    note: Web address has lapsed (for sale page).
+  - name: community-creative-center
+    url: https://www.communitycreativecenter.org/workshops
+    method: ai
+    enabled: false
+    note: Class calendar loads nothing for automated visits; classes are sold through CourseStorm with no public list.
+  - name: meetup
+    url: https://www.meetup.com/find/?location=us--ar--Bentonville&source=EVENTS
+    method: jsonld
+    enabled: false
+    note: Keyword searches return the same general/tech meetups regardless of hobby; too noisy.
+  - name: kuaf-classes
+    url: https://www.kuaf.com/community-calendar?f0=0000017c-ec77-d5b7-affd-ecf7cc9a0000
+    method: ai
+    enabled: false
+    note: Mostly online adult-learning courses, 10 per page.
   - name: experience-fayetteville
     url: https://www.experiencefayetteville.com/events/
     method: ai

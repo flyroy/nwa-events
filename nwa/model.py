@@ -20,6 +20,7 @@ CATEGORIES = [
     "Sports",
     "Outdoors",
     "Talks & Classes",
+    "Clubs & Meetups",
 ]
 
 _DATE_ONLY = re.compile(r"^\d{4}-\d{2}-\d{2}$")

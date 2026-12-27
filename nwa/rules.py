@@ -139,7 +139,7 @@ def apply_rules(raws: list[RawEvent], source_defaults: dict, classify=ai.classif
     events = [ev for _, ev in kept]
     for ev in events:
         ev.kind = detect_kind([ev])
-    return _collapse_weekly(events), dropped
+    return _collapse_weekly(_collapse_daily(events)), dropped
 
 
 def detect_kind(group: list[Event]) -> str:
@@ -162,6 +162,42 @@ def _is_weekly_run(starts) -> bool:
 def _weekly_id(title: str, venue: str | None, weekday: int) -> str:
     key = f"weekly|{norm_text(title)}|{norm_text(venue)}|{weekday}"
     return hashlib.sha1(key.encode()).hexdigest()[:12]
+
+
+DAILY_RUN_MIN = 5
+
+
+def _collapse_daily(events: list[Event]) -> list[Event]:
+    """Same event on 5+ days in a row (tours, light displays) becomes one ongoing entry."""
+    groups: dict[tuple, list[Event]] = defaultdict(list)
+    for e in events:
+        if e.kind == "single":
+            groups[(norm_text(e.title), norm_text(e.venue))].append(e)
+    out = [e for e in events if e.kind != "single"]
+    for group in groups.values():
+        group.sort(key=lambda e: e.start)
+        days = sorted({e.start.date() for e in group})
+        runs, cur = [], [days[0]]
+        for d in days[1:]:
+            if (d - cur[-1]).days == 1:
+                cur.append(d)
+            else:
+                runs.append(cur)
+                cur = [d]
+        runs.append(cur)
+        long_days = {d for r in runs if len(r) >= DAILY_RUN_MIN for d in r}
+        for r in runs:
+            if len(r) >= DAILY_RUN_MIN:
+                first = next(e for e in group if e.start.date() == r[0])
+                last = [e for e in group if e.start.date() == r[-1]][-1]
+                first.kind = "ongoing"
+                first.end = last.start
+                first.all_day = True
+                first.sources = sorted({s for e in group if e.start.date() in r for s in e.sources})
+                out.append(first)
+        out.extend(e for e in group if e.start.date() not in long_days)
+    out.sort(key=lambda e: e.start)
+    return out
 
 
 def _collapse_weekly(events: list[Event]) -> list[Event]:

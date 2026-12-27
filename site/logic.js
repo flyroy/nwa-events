@@ -2,6 +2,7 @@
 // Dates are "YYYY-MM-DD" strings in America/Chicago; all arithmetic is on calendar days.
 
 const DAY = 86400000;
+export const CATEGORIES = ["Music & Symphony", "Theater & Comedy", "Art & Museums", "Festivals & Markets", "Food & Drink", "Sports", "Outdoors", "Talks & Classes", "Clubs & Meetups"];
 export const WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 
 const toUTC = (d) => Date.UTC(+d.slice(0, 4), +d.slice(5, 7) - 1, +d.slice(8, 10));
