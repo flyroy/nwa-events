@@ -141,8 +141,8 @@
    "error": null
   }
  },
- "generated": "2026-12-27T13:56",
- "event_count": 348,
+ "generated": "2026-12-27T14:00",
+ "event_count": 349,
  "dropped": [
   {
    "title": "Treaty Oak Revival",
@@ -165,7 +165,17 @@
    "reason": "override"
   },
   {
+   "title": "Frank Lloyd Wright Tours - Guided",
+   "source": "crystal-bridges",
+   "reason": "override"
+  },
+  {
    "title": "Drop-in Tour: Women in the Arts",
+   "source": "crystal-bridges",
+   "reason": "override"
+  },
+  {
+   "title": "Frank Lloyd Wright Tours - Guided",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -181,6 +191,11 @@
   },
   {
    "title": "Drop-in Tour: Collection Highlights",
+   "source": "crystal-bridges",
+   "reason": "override"
+  },
+  {
+   "title": "Frank Lloyd Wright Tours - Guided",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -1242,12 +1257,12 @@
   {
    "title": "The Gruffalo",
    "source": "wac",
-   "reason": "ai: Children's stage show aimed at young kids"
+   "reason": "ai: Children's story-based stage show aimed at young kids"
   },
   {
    "title": "Tutti Frutti's The Boy Who Cried Wolf",
    "source": "wac",
-   "reason": "ai: Children's theater production aimed at young kids"
+   "reason": "ai: Children's puppet/theater show aimed at young kids"
   },
   {
    "title": "Big Sassy Bingo",
