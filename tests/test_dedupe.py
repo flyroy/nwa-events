@@ -93,3 +93,16 @@ def test_roundup_keeps_events_at_other_venues():
     a = ev("NWA Boat and Outdoor Expo", 14, None, venue="Rogers Convention Center", source="boat")
     b = ev("Frost Fest", 14, 13, venue="Washington County Fairgrounds", source="roundup")
     assert len(merge([a, b], {"boat"}, roundups={"roundup"})) == 2
+
+
+def test_aggregator_copy_merges_despite_different_venue_wording():
+    a = ev("Winter Break Wonders", 14, 11, venue="Museum Wide", source="cb", town="Bentonville")
+    b = ev("Winter Break Wonders", 14, 11, venue="Crystal Bridges", source="daily", town="Bentonville")
+    out = merge([a, b], {"cb"}, aggregators={"daily"})
+    assert len(out) == 1 and out[0].venue == "Museum Wide"
+
+
+def test_aggregator_keeps_different_events_in_the_same_town():
+    a = ev("Tiffany Exhibition", 14, 11, venue="Museum Wide", source="cb", town="Bentonville")
+    b = ev("Winter Break Wonders", 14, 11, venue="Crystal Bridges", source="daily", town="Bentonville")
+    assert len(merge([a, b], {"cb"}, aggregators={"daily"})) == 2

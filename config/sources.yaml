@@ -4,6 +4,8 @@
 # venue: true = the venue's own site (its link is preferred when merging duplicates)
 # label = name shown on the page if this source is out of date
 # roundup: true = a site that writes up other people's events; merged into the organizer's listing
+# aggregator: true = broad news calendar; its copies merge by town and title
+# only_venue: keep only events whose venue contains this
 # may_be_empty: true = page is often empty between seasons; zero events is not reported as a failure
 sources:
   # --- Northwest Arkansas: venues ---
@@ -211,6 +213,7 @@ sources:
 
   # --- Fairgrounds, rodeo and convention centers ---
   - name: benton-fairgrounds
+    only_venue: Fairgrounds
     label: Benton County Fairgrounds
     roundup: true
     url: https://www.belocalnwa.com/venue/benton-county-fair-grounds/
@@ -218,6 +221,7 @@ sources:
     town: Bentonville
     may_be_empty: true
   - name: washington-fairgrounds
+    only_venue: Fairgrounds
     label: Washington County Fairgrounds
     roundup: true
     url: https://www.belocalnwa.com/venue/washington-county-fairgrounds/
@@ -225,6 +229,7 @@ sources:
     town: Fayetteville
     may_be_empty: true
   - name: parsons-stadium
+    only_venue: Parsons
     label: Parsons Stadium
     roundup: true
     url: https://www.belocalnwa.com/venue/parsons-stadium/
@@ -232,6 +237,7 @@ sources:
     town: Springdale
     may_be_empty: true
   - name: rogers-convention
+    only_venue: Convention
     label: Rogers Convention Center
     roundup: true
     url: https://www.belocalnwa.com/venue/rogers-convention-center/
@@ -239,6 +245,7 @@ sources:
     town: Rogers
     may_be_empty: true
   - name: springdale-convention
+    only_venue: Convention
     label: Springdale convention center
     roundup: true
     url: https://www.belocalnwa.com/venue/holiday-inn-and-northwest-arkansas-convention-center/
@@ -297,6 +304,7 @@ sources:
 
   # --- Local news round-up (Justin asked, 27 Dec 2026) ---
   - name: nwa-daily
+    aggregator: true
     label: NWA Daily
     url: https://events.nwadaily.com/events
     method: ai

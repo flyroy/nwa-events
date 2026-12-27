@@ -70,7 +70,8 @@ def run(config_dir: Path, out_dir: Path, today: date, fetch=http_fetch, classify
     events, dropped = apply_rules(all_raws, defaults, classify=classify, rules=rules)
     events = [e for e in events if _still_on(e, today)]
     events = merge(events, venue_sources={s["name"] for s in sources if s.get("venue")},
-                   roundups={s["name"] for s in sources if s.get("roundup")})
+                   roundups={s["name"] for s in sources if s.get("roundup")},
+                   aggregators={s["name"] for s in sources if s.get("aggregator")})
     stamp_first_seen(events, prev["events"], today)
 
     labels = {s["name"]: s.get("label", s["name"]) for s in sources}

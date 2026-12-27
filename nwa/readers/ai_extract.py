@@ -45,7 +45,10 @@ def date_on_page(text: str, start: datetime) -> bool:
 def read(source: dict, fetch, today: date) -> list[RawEvent]:
     text = page_text(fetch(source["url"]))
     out: list[RawEvent] = []
+    only = str(source.get("only_venue") or "").lower()
     for item in ai.extract_events(text, source["name"], today):
+        if only and only not in str(item.get("venue") or "").lower():
+            continue  # a venue page's sidebar can advertise events elsewhere
         try:
             start, all_day = parse_local(str(item["start"]))
         except (ValueError, OverflowError):

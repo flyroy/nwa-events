@@ -247,3 +247,13 @@ def test_ical_civicplus_meeting_is_cleaned_up():
     assert a.category_hint == "City Meetings"
     assert (b.venue, b.url) == (None, "https://city.example/calendar") and b.end.startswith("2027-01-13T17:00")
     assert c.venue is None
+
+
+def test_ai_reader_only_venue_skips_other_places(monkeypatch):
+    from nwa.readers import ai_extract
+    items = [{"title": "Boat Show", "start": "2027-01-14", "venue": "Rogers Convention Center"},
+             {"title": "Sidebar Party", "start": "2027-01-14", "venue": None}]
+    monkeypatch.setattr(ai_extract.ai, "extract_events", lambda *a: items)
+    src = {"name": "r", "url": "u", "town": "Rogers", "only_venue": "convention"}
+    out = ai_extract.read(src, lambda u: "<p>January 14, 2027</p>", date(2027, 1, 1))
+    assert [e.title for e in out] == ["Boat Show"]

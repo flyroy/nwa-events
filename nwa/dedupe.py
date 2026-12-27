@@ -44,10 +44,17 @@ def _roundup_pair(a: Event, b: Event, roundups: set[str]) -> bool:
     return bool(one_only and norm_text(a.venue) and norm_text(b.venue))
 
 
-def _is_dup(a: Event, b: Event, roundups: set[str] = frozenset()) -> bool:
+def _place_match(a: Event, b: Event, aggregators: set[str]) -> bool:
+    """Aggregators word venues their own way, so for them the town is enough (title must still match)."""
+    if (set(a.sources) <= aggregators) != (set(b.sources) <= aggregators):
+        return norm_text(a.town) == norm_text(b.town)
+    return _same_place(a, b)
+
+
+def _is_dup(a: Event, b: Event, roundups: set[str] = frozenset(), aggregators: set[str] = frozenset()) -> bool:
     return (a.kind == b.kind
             and _times_close(a, b)
-            and _same_place(a, b)
+            and _place_match(a, b, aggregators)
             and (_same_title(a, b) or _roundup_pair(a, b, roundups)))
 
 
@@ -81,7 +88,8 @@ def _covered_by_span(e: Event, spans: list[Event]) -> Event | None:
     return None
 
 
-def merge(events: list[Event], venue_sources: set[str], roundups: set[str] = frozenset()) -> list[Event]:
+def merge(events: list[Event], venue_sources: set[str], roundups: set[str] = frozenset(),
+          aggregators: set[str] = frozenset()) -> list[Event]:
     spans = [e for e in events if e.kind in ("multi_day", "ongoing")]
     kept = []
     for e in events:
@@ -99,7 +107,7 @@ def merge(events: list[Event], venue_sources: set[str], roundups: set[str] = fro
         groups: list[list[Event]] = []
         for e in day_events:
             for g in groups:
-                if any(_is_dup(e, x, roundups) for x in g):
+                if any(_is_dup(e, x, roundups, aggregators) for x in g):
                     g.append(e)
                     break
             else:
