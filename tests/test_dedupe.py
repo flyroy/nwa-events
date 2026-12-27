@@ -57,3 +57,19 @@ def test_nightly_listing_absorbed_by_multi_day_run():
     night = ev("Bikes, Blues and BBQ", 16, 18, venue=None, source="visit")
     out = merge([run_ev, night], {"bbbq"})
     assert len(out) == 1 and sorted(out[0].sources) == ["bbbq", "visit"]
+
+
+def test_borrowed_end_before_start_is_not_used():
+    a = ev("Noon Year's Eve", 14, 10, venue="Crystal Bridges", source="cb")
+    b = ev("Noon Year's Eve", 14, None, venue="Crystal Bridges", source="dt")
+    b.end = datetime(2027, 1, 14, 0, 0, tzinfo=CHI)
+    out = merge([a, b], venue_sources={"cb"})
+    assert len(out) == 1 and out[0].end is None
+
+
+def test_all_day_primary_drops_own_end_once_timed():
+    a = ev("Winter Market", 14, None, venue="Crystal Bridges", source="cb")
+    a.end = datetime(2027, 1, 14, 0, 0, tzinfo=CHI)
+    b = ev("Winter Market", 14, 17, venue="Crystal Bridges", source="dt")
+    out = merge([a, b], venue_sources={"cb"})
+    assert out[0].start.hour == 17 and out[0].end is None

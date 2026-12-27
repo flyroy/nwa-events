@@ -52,8 +52,9 @@ def _combine(group: list[Event], venue_sources: set[str]) -> Event:
             primary.all_day = False
     if not primary.venue:
         primary.venue = next((e.venue for e in group if e.venue), None)
-    if not primary.end:
-        primary.end = next((e.end for e in group if e.end), None)
+    # an end must come after the (possibly borrowed) start
+    primary.end = next((end for end in [primary.end] + [e.end for e in group]
+                        if end and end > primary.start), None)
     primary.sources = sorted({s for e in group for s in e.sources})
     return primary
 
