@@ -38,11 +38,17 @@ def _same_title(a: Event, b: Event) -> bool:
     return fuzz.token_set_ratio(ka, kb) >= TITLE_THRESHOLD
 
 
-def _is_dup(a: Event, b: Event) -> bool:
+def _roundup_pair(a: Event, b: Event, roundups: set[str]) -> bool:
+    """A round-up site's headline for something the organizer also lists: same named venue, same day."""
+    one_only = (set(a.sources) <= roundups) != (set(b.sources) <= roundups)
+    return bool(one_only and norm_text(a.venue) and norm_text(b.venue))
+
+
+def _is_dup(a: Event, b: Event, roundups: set[str] = frozenset()) -> bool:
     return (a.kind == b.kind
             and _times_close(a, b)
             and _same_place(a, b)
-            and _same_title(a, b))
+            and (_same_title(a, b) or _roundup_pair(a, b, roundups)))
 
 
 def _is_tm(source: str) -> bool:
@@ -75,7 +81,7 @@ def _covered_by_span(e: Event, spans: list[Event]) -> Event | None:
     return None
 
 
-def merge(events: list[Event], venue_sources: set[str]) -> list[Event]:
+def merge(events: list[Event], venue_sources: set[str], roundups: set[str] = frozenset()) -> list[Event]:
     spans = [e for e in events if e.kind in ("multi_day", "ongoing")]
     kept = []
     for e in events:
@@ -93,7 +99,7 @@ def merge(events: list[Event], venue_sources: set[str]) -> list[Event]:
         groups: list[list[Event]] = []
         for e in day_events:
             for g in groups:
-                if any(_is_dup(e, x) for x in g):
+                if any(_is_dup(e, x, roundups) for x in g):
                     g.append(e)
                     break
             else:

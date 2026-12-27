@@ -109,6 +109,8 @@ default_category: Festivals & Markets
 # Fixes for specific events. match = regex on title (case-insensitive); venue optional (substring).
 # Either exclude: true, or category: <label>. Overrides skip the exclusion keywords.
 overrides:
+  - match: "musicians of bremen"   # Justin: not a young-children event
+    category: Theater & Comedy
   - match: "\\bcancell?ed\\b"
     exclude: true
   - match: "amazeum after dark"

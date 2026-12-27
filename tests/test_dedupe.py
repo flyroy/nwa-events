@@ -80,3 +80,16 @@ def test_different_city_meetings_at_the_same_time_stay_separate():
     b = ev("Historic District Commission Meeting", 14, 17, venue="Rogers City Hall", source="rogers-meetings")
     a.category = b.category = "City Meetings"
     assert len(merge([a, b], set())) == 2
+
+
+def test_roundup_headline_merges_into_venue_listing_same_day():
+    a = ev("NWA Boat and Outdoor Expo", 14, None, venue="Rogers Convention Center", source="boat")
+    b = ev("Get a Head Start on Lake Season", 14, 15, venue="Rogers Convention Center", source="roundup")
+    out = merge([b, a], venue_sources={"boat"}, roundups={"roundup"})
+    assert len(out) == 1 and out[0].title == "NWA Boat and Outdoor Expo" and out[0].start.hour == 15
+
+
+def test_roundup_keeps_events_at_other_venues():
+    a = ev("NWA Boat and Outdoor Expo", 14, None, venue="Rogers Convention Center", source="boat")
+    b = ev("Frost Fest", 14, 13, venue="Washington County Fairgrounds", source="roundup")
+    assert len(merge([a, b], {"boat"}, roundups={"roundup"})) == 2

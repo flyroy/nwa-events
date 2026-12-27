@@ -18,7 +18,8 @@ EXTRACT_SYSTEM = (
     "Return ONLY a JSON array. Each item: title, start (ISO local date or datetime, "
     "America/Chicago, e.g. 2027-01-14T19:30 or 2027-01-14), end (same format or null), "
     "all_day (bool), venue, town, url (absolute if the page shows one, else null), "
-    "description (one short sentence). Only include events whose date is written on the page. "
+    "description (one short sentence). title is the event's own name: when the page heads a listing "
+    "with a promotional headline, use the event name written in its text instead. Only include events whose date is written on the page. "
     "Never guess a date or year: if the year is missing, use the next occurrence on or after "
     "the given today date. Skip events before today."
 )

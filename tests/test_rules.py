@@ -218,3 +218,10 @@ def test_end_after_start_is_kept():
 def test_guided_house_tours_excluded():
     kept, _ = run([raw("Frank Lloyd Wright Tours - Guided", venue="Frank Lloyd Wright House", town="Bentonville")])
     assert kept == []
+
+
+def test_musicians_of_bremen_is_theater():
+    from nwa.rules import apply_rules
+    kept, _ = apply_rules([raw("The Musicians of Bremen, LIVE! (morning show)", venue="Tulsa PAC", town="Tulsa")],
+                          {"src": {"town": "Tulsa"}}, classify=FakeClassify())
+    assert kept[0].category == "Theater & Comedy"
