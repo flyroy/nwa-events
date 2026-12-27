@@ -73,3 +73,10 @@ def test_all_day_primary_drops_own_end_once_timed():
     b = ev("Winter Market", 14, 17, venue="Crystal Bridges", source="dt")
     out = merge([a, b], venue_sources={"cb"})
     assert out[0].start.hour == 17 and out[0].end is None
+
+
+def test_different_city_meetings_at_the_same_time_stay_separate():
+    a = ev("Planning Commission Meeting", 14, 17, venue="Rogers City Hall", source="rogers-meetings")
+    b = ev("Historic District Commission Meeting", 14, 17, venue="Rogers City Hall", source="rogers-meetings")
+    a.category = b.category = "City Meetings"
+    assert len(merge([a, b], set())) == 2

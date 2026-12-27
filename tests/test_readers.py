@@ -224,3 +224,26 @@ def test_http_fetch_gives_up_after_second_timeout(monkeypatch):
     monkeypatch.setattr(readers.time, "sleep", lambda s: None)
     with pytest.raises(requests.exceptions.ConnectionError):
         readers.http_fetch("https://example.org")
+
+
+def test_ical_civicplus_meeting_is_cleaned_up():
+    ics_text = "\r\n".join([
+        "BEGIN:VCALENDAR", "VERSION:2.0",
+        "BEGIN:VEVENT", "UID:1", "SUMMARY:Planning Commission Meeting",
+        "DTSTART:20270105T173000", "DTEND:20270105T235900",
+        "LOCATION:<p>Rogers City Hall</p> - 301 W Chestnut  Rogers AR 72756",
+        "DESCRIPTION: https://www.rogersar.gov/calendar.aspx?EID=1",
+        "URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14", "END:VEVENT",
+        "BEGIN:VEVENT", "UID:2", "SUMMARY:Board of Adjustment",
+        "DTSTART:20270113T160000", "DTEND:20270113T170000",
+        "LOCATION: -     ", "URL:/common/x", "END:VEVENT",
+        "BEGIN:VEVENT", "UID:3", "SUMMARY:Public Arts Commission", "DTSTART:20270311T163000",
+        "LOCATION:Due to the COVID-19 pandemic\\, meetings are being held virtually via Zoom.  Please contact City Hall -   Rogers AR 72756",
+        "END:VEVENT", "END:VCALENDAR", ""])
+    src = {"name": "c", "url": "https://city.example/feed", "page": "https://city.example/calendar",
+           "method": "ical", "town": "Rogers", "category": "City Meetings"}
+    a, b, c = sorted(READERS["ical"](src, lambda u: ics_text, today=date(2027, 1, 1)), key=lambda e: e.start)
+    assert (a.venue, a.end, a.url) == ("Rogers City Hall", None, "https://www.rogersar.gov/calendar.aspx?EID=1")
+    assert a.category_hint == "City Meetings"
+    assert (b.venue, b.url) == (None, "https://city.example/calendar") and b.end.startswith("2027-01-13T17:00")
+    assert c.venue is None

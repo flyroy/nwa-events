@@ -127,3 +127,8 @@ test("home-screen app reloads after a long time away or on a new day", async () 
   assert.equal(shouldReload(Date.parse("2027-01-14T05:50:00Z"), Date.parse("2027-01-14T06:05:00Z"), "2027-01-13"), true);
   assert.equal(shouldReload(null, t, "2027-01-13"), false);
 });
+
+test("City Meetings is a filter", async () => {
+  const { CATEGORIES } = await import("../logic.js");
+  assert.ok(CATEGORIES.includes("City Meetings"));
+});

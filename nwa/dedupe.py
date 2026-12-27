@@ -31,11 +31,18 @@ def _times_close(a: Event, b: Event) -> bool:
     return abs((a.start - b.start).total_seconds()) <= TIME_SLACK_MIN * 60
 
 
+def _same_title(a: Event, b: Event) -> bool:
+    ka, kb = _title_key(a.title), _title_key(b.title)
+    if a.category == b.category == "City Meetings":  # "... Commission Meeting" names look alike
+        return ka == kb
+    return fuzz.token_set_ratio(ka, kb) >= TITLE_THRESHOLD
+
+
 def _is_dup(a: Event, b: Event) -> bool:
     return (a.kind == b.kind
             and _times_close(a, b)
             and _same_place(a, b)
-            and fuzz.token_set_ratio(_title_key(a.title), _title_key(b.title)) >= TITLE_THRESHOLD)
+            and _same_title(a, b))
 
 
 def _is_tm(source: str) -> bool:

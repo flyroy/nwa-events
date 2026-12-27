@@ -192,6 +192,22 @@ sources:
     town: Tulsa
     venue: true
 
+  # --- City meetings (official city calendars; Rogers and Bentonville only) ---
+  - name: rogers-meetings
+    label: Rogers city meetings
+    url: https://www.rogersar.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar
+    page: https://www.rogersar.gov/calendar.aspx?CID=14
+    method: ical
+    town: Rogers
+    category: City Meetings
+  - name: bentonville-meetings
+    label: Bentonville city meetings
+    url: https://www.bentonville.ar.gov/common/modules/iCalendar/iCalendar.aspx?catID=42&feed=calendar
+    page: https://www.bentonville.ar.gov/calendar.aspx?CID=42
+    method: ical
+    town: Bentonville
+    category: City Meetings
+
   # --- Ticketmaster: turned off. Justin passed on it (its developer accounts need a company email).
   # The reader still works; set enabled: true and add TICKETMASTER_API_KEY to switch it on. ---
   - name: tm-rogers
