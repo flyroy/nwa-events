@@ -3,6 +3,7 @@
 # render: true = page only shows events after JavaScript runs (headless browser)
 # venue: true = the venue's own site (its link is preferred when merging duplicates)
 # label = name shown on the page if this source is out of date
+# may_be_empty: true = page is often empty between seasons; zero events is not reported as a failure
 sources:
   # --- Northwest Arkansas: venues ---
   - name: wac
@@ -24,6 +25,8 @@ sources:
     method: ai
     town: Fayetteville
     venue: true
+    may_be_empty: true
+    note: Between galas this URL redirects to past-special-events (checked 27 Dec 2026; the spring gala is usually posted in spring).
   - name: amp
     label: Walmart AMP
     url: https://walmartamp.com/calendar
@@ -153,6 +156,8 @@ sources:
     town: Eureka Springs
     note: Full events feed (the simpler calendar feed stops at 30 events).
   - name: branson
+    enabled: false
+    note: Disabled 27 Dec 2026. The events page answers automated visits with "Access Denied" (Akamai). branson-featured still reads the homepage.
     label: Explore Branson
     url: https://www.explorebranson.com/events-branson/
     method: ai
@@ -180,7 +185,8 @@ sources:
     venue: true
   - name: tulsa-pac
     label: Tulsa PAC
-    url: https://www.tulsapac.com/events
+    url: https://tulsapac.com/tpac-presents
+    note: /events became a landing page and its calendar is a Ticketmaster app (27 Dec 2026); TPAC Presents lists the season with dates.
     method: ai
     render: true
     town: Tulsa
