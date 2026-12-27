@@ -27,7 +27,10 @@ CLASSIFY_SYSTEM = (
     "You sort local events for an adult in northwest Arkansas. For each item return "
     "{exclude, reason, category}. exclude=true for: church or religious-congregation events "
     "of any kind; events aimed at young children (story times, toddler or kids classes, kids "
-    "camps); trivia nights. Family festivals and parades that adults enjoy are NOT excluded. "
+    "camps); trivia nights; nightclub and bar nights (club parties, DJ nights, karaoke, bar bingo). "
+    "Family festivals and parades that adults enjoy are NOT excluded. "
+    "'Clubs & Meetups' means hobby and interest groups meeting (photography club, woodworkers guild, "
+    "astronomy society, book club, quilters), never nightclubs or parties. "
     "category is exactly one of: " + "; ".join(CATEGORIES) + ". Each item has an index i. "
     "Return ONLY a JSON array with one result per item: {i, exclude, reason, category}."
 )

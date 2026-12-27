@@ -56,6 +56,7 @@ exclude_venues:   # nightclubs and bar venues (Justin asked, 27 Dec 2026)
   - George's Majestic Lounge
   - JJ's Live
   - Gravel Bar
+  - Eureka Live
 
 # If one of these is present, a kids/church match is unclear and goes to the AI classifier.
 keep_keywords:

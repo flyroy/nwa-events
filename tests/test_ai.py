@@ -162,3 +162,8 @@ def test_classify_matches_results_by_index(monkeypatch):
     assert out[0]["category"] == "Sports"
     assert out[1] == {"exclude": False, "reason": "", "category": None}
     assert out[2]["exclude"] is True
+
+
+def test_sorting_instructions_exclude_nightlife_and_define_clubs():
+    s = ai.CLASSIFY_SYSTEM.lower()
+    assert "nightclub" in s and "hobby" in s and "clubs & meetups" in s
