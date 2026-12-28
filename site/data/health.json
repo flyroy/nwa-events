@@ -218,8 +218,8 @@
    "error": null
   }
  },
- "generated": "2026-12-28T06:54",
- "event_count": 472,
+ "generated": "2026-12-28T06:58",
+ "event_count": 474,
  "dropped": [
   {
    "title": "Treaty Oak Revival",
@@ -1339,62 +1339,47 @@
   {
    "title": "Dr. Seuss’s The Cat in the Hat – Live on Stage!",
    "source": "wac",
-   "reason": "ai: Live children's stage show aimed at young kids"
+   "reason": "ai: Children's stage show aimed at young kids"
   },
   {
    "title": "The Gruffalo",
    "source": "wac",
-   "reason": "ai: Children's stage show aimed at young kids"
+   "reason": "ai: Children's theater aimed at young kids"
   },
   {
    "title": "Tutti Frutti's The Boy Who Cried Wolf",
    "source": "wac",
-   "reason": "ai: Children's theater production aimed at young kids"
-  },
-  {
-   "title": "New Year’s Eve at Chelsea’s!",
-   "source": "eureka-springs",
-   "reason": "ai: New Year's Eve party with bands at a bar/cafe, a club-style party night"
+   "reason": "ai: Children's theater aimed at young kids"
   },
   {
    "title": "Big Sassy Bingo",
    "source": "eureka-springs",
-   "reason": "ai: Bar bingo night at a brewery"
+   "reason": "ai: Bar bingo night"
   },
   {
    "title": "Downtown Bentonville Inc.'s New Year's Eve: Ultimate House Party",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve house party at a downtown venue, a club-style party"
-  },
-  {
-   "title": "New Year's Eve Buffet at BV Bar & Grill",
-   "source": "nwa-daily",
-   "reason": "ai: New Year's Eve party at a bar and grill"
+   "reason": "ai: New Year's Eve house party, club-style nightlife event"
   },
   {
    "title": "The Plaza x The Barber New Year's Eve 2027",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve party night starting at 8 p.m."
+   "reason": "ai: New Year's Eve party at a nightlife venue"
   },
   {
    "title": "New Year's Eve at Open Door Cigars",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve lounge party at a cigar bar"
+   "reason": "ai: New Year's Eve party at a cigar lounge"
   },
   {
    "title": "PBD NYE",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve party at a bar on Dickson Street, club-style night"
+   "reason": "ai: New Year's Eve party at a bar venue"
   },
   {
    "title": "Gilded Midnight",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve party at a lodge, club-style party"
-  },
-  {
-   "title": "Topgolf Rogers New Year's Eve 2027",
-   "source": "nwa-daily",
-   "reason": "ai: New Year's Eve party night starting at 9 p.m."
+   "reason": "ai: New Year's Eve party at a lodge, club-style event"
   }
  ]
 }
