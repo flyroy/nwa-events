@@ -16,7 +16,7 @@ _client = None
 EXTRACT_SYSTEM = (
     "You read the text of an events web page and list the events on it as JSON. "
     "Return ONLY a JSON array. Each item: title, start (ISO local date or datetime, "
-    "America/Chicago, e.g. 2027-01-14T19:30 or 2027-01-14), end (same format or null), "
+    "America/Chicago, e.g. 2027-01-14T19:30 or 2027-01-14), end (same format or null; for a multi-day event written as a range such as Feb. 12-13, the last day), "
     "all_day (bool), venue, town, url (absolute if the page shows one, else null), "
     "description (one short sentence). title is the event's own name: when the page heads a listing "
     "with a promotional headline, use the event name written in its text instead. Only include events whose date is written on the page. "

@@ -167,3 +167,23 @@ def test_classify_matches_results_by_index(monkeypatch):
 def test_sorting_instructions_exclude_nightlife_and_define_clubs():
     s = ai.CLASSIFY_SYSTEM.lower()
     assert "nightclub" in s and "hobby" in s and "clubs & meetups" in s
+
+
+def test_date_on_page_accepts_end_day_of_a_range():
+    assert date_on_page("Expo, Feb. 12-13, 2027, at Rogers", d(2027, 2, 13))
+    assert date_on_page("March 5 – 7", d(2027, 3, 7))
+    assert date_on_page("Jan 9—11", d(2027, 1, 11))
+    assert not date_on_page("Feb. 12-13, 2027", d(2027, 2, 14))
+    assert not date_on_page("Feb. 12-130 seats", d(2027, 2, 13))
+
+
+def test_range_end_kept_for_multi_day_event(monkeypatch):
+    page = "<html><body><div>NWA Home &amp; Outdoor Living Expo, Feb. 12-13, 2027, at Rogers Convention Center</div></body></html>"
+    reply = json.dumps([{"title": "NWA Home & Outdoor Living Expo", "start": "2027-02-12", "end": "2027-02-13", "all_day": True}])
+    monkeypatch.setattr(ai, "_complete", lambda s, u: reply)
+    out = READERS["ai"]({"name": "s", "url": "u", "method": "ai"}, lambda url: page, today=date(2027, 1, 1))
+    assert len(out) == 1 and str(out[0].end).startswith("2027-02-13")
+
+
+def test_extract_instructions_ask_for_range_end():
+    assert "range" in ai.EXTRACT_SYSTEM and "last day" in ai.EXTRACT_SYSTEM

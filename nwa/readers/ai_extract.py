@@ -38,6 +38,8 @@ def date_on_page(text: str, start: datetime) -> bool:
         rf"(?<![\d/]){m:d}/{d:d}(?:/(?:{y}|{y % 100:02d}))?(?![\d])",
         rf"(?<![\d/])0{m}/0?{d}(?![\d])" if m < 10 else r"$^",
         rf"{y}-{m:02d}-{d:02d}",
+        # last day of a range written once with its month: "Feb. 12-13", "March 5 – 7"
+        rf"\b(?:{full}|{abbr}\.?)\s+\d{{1,2}}(?:st|nd|rd|th)?\s*[-–—]\s*{day}",
     ]
     return any(re.search(p, t) for p in patterns)
 
