@@ -4,222 +4,222 @@
    "status": "ok",
    "count": 82,
    "good_count": 82,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "sona": {
    "status": "ok",
    "count": 2,
    "good_count": 2,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "sona-special": {
    "status": "ok",
    "count": 0,
    "good_count": 0,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "amp": {
    "status": "ok",
    "count": 9,
    "good_count": 9,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "crystal-bridges": {
    "status": "ok",
-   "count": 38,
-   "good_count": 38,
-   "last_ok": "2026-12-27",
+   "count": 37,
+   "good_count": 37,
+   "last_ok": "2026-12-28",
    "error": null
   },
   "momentary": {
    "status": "ok",
    "count": 13,
    "good_count": 13,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "theatresquared": {
    "status": "ok",
    "count": 10,
    "good_count": 10,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "faylib": {
    "status": "ok",
-   "count": 246,
-   "good_count": 246,
-   "last_ok": "2026-12-27",
+   "count": 248,
+   "good_count": 248,
+   "last_ok": "2026-12-28",
    "error": null
   },
   "razorbacks-mbb": {
    "status": "ok",
    "count": 24,
    "good_count": 24,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "razorbacks-wbb": {
    "status": "ok",
    "count": 19,
    "good_count": 19,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "visit-bentonville": {
    "status": "ok",
    "count": 5,
    "good_count": 5,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "downtown-bentonville": {
    "status": "ok",
-   "count": 16,
-   "good_count": 16,
-   "last_ok": "2026-12-27",
+   "count": 17,
+   "good_count": 17,
+   "last_ok": "2026-12-28",
    "error": null
   },
   "explore-nwa": {
    "status": "ok",
    "count": 126,
    "good_count": 126,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "honeycomb": {
    "status": "ok",
-   "count": 7,
-   "good_count": 7,
-   "last_ok": "2026-12-27",
+   "count": 4,
+   "good_count": 4,
+   "last_ok": "2026-12-28",
    "error": null
   },
   "brightwater": {
    "status": "ok",
    "count": 6,
    "good_count": 6,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "eureka-springs": {
    "status": "ok",
    "count": 84,
    "good_count": 84,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "branson-featured": {
    "status": "ok",
    "count": 10,
    "good_count": 10,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "essa": {
    "status": "ok",
    "count": 9,
    "good_count": 9,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "bok-center": {
    "status": "ok",
    "count": 6,
    "good_count": 6,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "tulsa-pac": {
    "status": "ok",
-   "count": 5,
-   "good_count": 5,
-   "last_ok": "2026-12-27",
+   "count": 7,
+   "good_count": 7,
+   "last_ok": "2026-12-28",
    "error": null
   },
   "rogers-meetings": {
    "status": "ok",
    "count": 50,
    "good_count": 50,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "bentonville-meetings": {
    "status": "ok",
    "count": 70,
    "good_count": 70,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "benton-fairgrounds": {
    "status": "ok",
    "count": 1,
    "good_count": 1,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "washington-fairgrounds": {
    "status": "ok",
    "count": 1,
    "good_count": 1,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "parsons-stadium": {
    "status": "ok",
    "count": 0,
    "good_count": 0,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "rogers-convention": {
    "status": "ok",
    "count": 4,
    "good_count": 4,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "springdale-convention": {
    "status": "ok",
    "count": 0,
    "good_count": 0,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "rodeo-of-the-ozarks": {
    "status": "ok",
    "count": 0,
    "good_count": 0,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "vintage-market-days": {
    "status": "ok",
    "count": 1,
    "good_count": 1,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "boat-expo": {
    "status": "ok",
    "count": 1,
    "good_count": 1,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   },
   "nwa-daily": {
    "status": "ok",
    "count": 12,
    "good_count": 12,
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "error": null
   }
  },
- "generated": "2026-12-27T15:19",
- "event_count": 475,
+ "generated": "2026-12-28T06:54",
+ "event_count": 472,
  "dropped": [
   {
    "title": "Treaty Oak Revival",
@@ -227,12 +227,12 @@
    "reason": "church (revival)"
   },
   {
-   "title": "Drop-in Tour: Big Picture - Art, Architecture, and Nature",
+   "title": "Frank Lloyd Wright Tours - Guided",
    "source": "crystal-bridges",
    "reason": "override"
   },
   {
-   "title": "Frank Lloyd Wright Tours - Guided",
+   "title": "Drop-in Tour: Big Picture - Art, Architecture, and Nature",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -267,12 +267,12 @@
    "reason": "override"
   },
   {
-   "title": "Frank Lloyd Wright Tours - Guided",
+   "title": "Drop-in Tour: Collection Highlights",
    "source": "crystal-bridges",
    "reason": "override"
   },
   {
-   "title": "Drop-in Tour: Collection Highlights",
+   "title": "Frank Lloyd Wright Tours - Guided",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -987,6 +987,11 @@
    "reason": "override"
   },
   {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
    "title": "Arkansas at NCAA Final Four",
    "source": "razorbacks-mbb",
    "reason": "outside area"
@@ -1292,11 +1297,6 @@
    "reason": "trivia"
   },
   {
-   "title": "Sunday Sessions with Skye at Gravel Bar at Wanderoo Lodge",
-   "source": "eureka-springs",
-   "reason": "override"
-  },
-  {
    "title": "Sprungbilly LIVE at the Gravel Bar at Wanderoo Lodge",
    "source": "eureka-springs",
    "reason": "override"
@@ -1327,16 +1327,6 @@
    "reason": "trivia"
   },
   {
-   "title": "Small Dog Party at Good Dog Cafe",
-   "source": "nwa-daily",
-   "reason": "outside area"
-  },
-  {
-   "title": "Sunday Sessions with Skye",
-   "source": "nwa-daily",
-   "reason": "excluded venue"
-  },
-  {
    "title": "Snapology Winter Break Camp",
    "source": "nwa-daily",
    "reason": "outside area"
@@ -1349,27 +1339,62 @@
   {
    "title": "Dr. Seuss’s The Cat in the Hat – Live on Stage!",
    "source": "wac",
-   "reason": "ai: Aimed at young children"
+   "reason": "ai: Live children's stage show aimed at young kids"
   },
   {
    "title": "The Gruffalo",
    "source": "wac",
-   "reason": "ai: Aimed at young children"
+   "reason": "ai: Children's stage show aimed at young kids"
   },
   {
    "title": "Tutti Frutti's The Boy Who Cried Wolf",
    "source": "wac",
-   "reason": "ai: Aimed at young children"
+   "reason": "ai: Children's theater production aimed at young kids"
+  },
+  {
+   "title": "New Year’s Eve at Chelsea’s!",
+   "source": "eureka-springs",
+   "reason": "ai: New Year's Eve party with bands at a bar/cafe, a club-style party night"
   },
   {
    "title": "Big Sassy Bingo",
    "source": "eureka-springs",
-   "reason": "ai: Bar bingo night at a brewery."
+   "reason": "ai: Bar bingo night at a brewery"
   },
   {
    "title": "Downtown Bentonville Inc.'s New Year's Eve: Ultimate House Party",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve house party, a club-style party event."
+   "reason": "ai: New Year's Eve house party at a downtown venue, a club-style party"
+  },
+  {
+   "title": "New Year's Eve Buffet at BV Bar & Grill",
+   "source": "nwa-daily",
+   "reason": "ai: New Year's Eve party at a bar and grill"
+  },
+  {
+   "title": "The Plaza x The Barber New Year's Eve 2027",
+   "source": "nwa-daily",
+   "reason": "ai: New Year's Eve party night starting at 8 p.m."
+  },
+  {
+   "title": "New Year's Eve at Open Door Cigars",
+   "source": "nwa-daily",
+   "reason": "ai: New Year's Eve lounge party at a cigar bar"
+  },
+  {
+   "title": "PBD NYE",
+   "source": "nwa-daily",
+   "reason": "ai: New Year's Eve party at a bar on Dickson Street, club-style night"
+  },
+  {
+   "title": "Gilded Midnight",
+   "source": "nwa-daily",
+   "reason": "ai: New Year's Eve party at a lodge, club-style party"
+  },
+  {
+   "title": "Topgolf Rogers New Year's Eve 2027",
+   "source": "nwa-daily",
+   "reason": "ai: New Year's Eve party night starting at 9 p.m."
   }
  ]
 }
