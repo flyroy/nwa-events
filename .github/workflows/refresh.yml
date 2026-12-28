@@ -1,7 +1,7 @@
 name: Weekly refresh
 on:
   schedule:
-    - cron: "0 10 * * 1"   # Mondays 10:00 UTC = 4 am (winter) / 5 am (summer) Central
+    - cron: "23 10 * * 1"  # Mondays 10:23 UTC = 4:23 am (winter) / 5:23 am (summer) Central; off the hour, where GitHub drops queued runs
   workflow_dispatch:
   push:
     branches: [main]
