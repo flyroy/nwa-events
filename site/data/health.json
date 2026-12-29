@@ -232,7 +232,7 @@
    "error": null
   }
  },
- "generated": "2026-12-29T11:03",
+ "generated": "2026-12-29T11:09",
  "event_count": 485,
  "dropped": [
   {
@@ -1358,12 +1358,12 @@
   {
    "title": "Dr. Seuss’s The Cat in the Hat – Live on Stage!",
    "source": "wac",
-   "reason": "ai: Children's stage show aimed at young kids"
+   "reason": "ai: Stage show aimed at young children"
   },
   {
    "title": "The Gruffalo",
    "source": "wac",
-   "reason": "ai: Children's show aimed at young kids"
+   "reason": "ai: Children's theater show aimed at young children"
   },
   {
    "title": "Tutti Frutti's The Boy Who Cried Wolf",
@@ -1371,39 +1371,39 @@
    "reason": "ai: Children's theater production aimed at young kids"
   },
   {
+   "title": "New Year’s Eve at Chelsea’s!",
+   "source": "eureka-springs",
+   "reason": "ai: New Year's Eve party night with bands at a bar-style venue, like a club party"
+  },
+  {
    "title": "Big Sassy Bingo",
    "source": "eureka-springs",
-   "reason": "ai: Bar bingo night at a brewery."
+   "reason": "ai: Bar bingo night at a brewery"
   },
   {
    "title": "New Year's Eve at Open Door Cigars",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve party at a bar/lounge; nightlife event."
+   "reason": "ai: New Year's Eve party at a cigar lounge bar"
   },
   {
    "title": "The Plaza x The Barber New Year's Eve 2027",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve party at The Plaza; nightlife-style party."
+   "reason": "ai: New Year's Eve nightlife party at a bar-style venue"
   },
   {
    "title": "PBD NYE",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve party at Tin Roof venue; club-style party."
+   "reason": "ai: New Year's Eve nightclub-style party at a bar"
   },
   {
    "title": "Gilded Midnight",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve party at a lodge with drinks and dancing; party event."
-  },
-  {
-   "title": "Speakeasy New Year's Eve Gala",
-   "source": "nwa-daily",
-   "reason": "ai: Ticketed New Year's Eve party with dancing, live singing and drinks; party event."
+   "reason": "ai: New Year's Eve party at a social lodge club"
   },
   {
    "title": "Downtown Bentonville Inc.'s New Year's Eve: Ultimate House Party",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve house party at a venue; party event."
+   "reason": "ai: New Year's Eve house party at a nightlife venue"
   }
  ]
 }
