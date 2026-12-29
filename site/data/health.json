@@ -71,11 +71,11 @@
    "error": null
   },
   "visit-bentonville": {
-   "status": "failed",
-   "count": 0,
+   "status": "ok",
+   "count": 5,
    "good_count": 5,
    "last_ok": "2026-12-29",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.visitbentonville.com/"
+   "error": null
   },
   "downtown-bentonville": {
    "status": "ok",
@@ -113,11 +113,11 @@
    "error": null
   },
   "branson-featured": {
-   "status": "failed",
-   "count": 0,
+   "status": "ok",
+   "count": 10,
    "good_count": 10,
    "last_ok": "2026-12-29",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.explorebranson.com/"
+   "error": null
   },
   "essa": {
    "status": "ok",
@@ -232,8 +232,8 @@
    "error": null
   }
  },
- "generated": "2026-12-29T10:56",
- "event_count": 490,
+ "generated": "2026-12-29T11:03",
+ "event_count": 485,
  "dropped": [
   {
    "title": "Treaty Oak Revival",
@@ -1131,6 +1131,11 @@
    "reason": "outside area"
   },
   {
+   "title": "Weekly Live Trivia Nights at Stoic Brews Alternative",
+   "source": "visit-bentonville",
+   "reason": "trivia"
+  },
+  {
    "title": "Weekly Trivia Night at Puritan Coffee & Beer",
    "source": "explore-nwa",
    "reason": "trivia"
@@ -1358,37 +1363,47 @@
   {
    "title": "The Gruffalo",
    "source": "wac",
-   "reason": "ai: Children's stage show aimed at young kids"
+   "reason": "ai: Children's show aimed at young kids"
   },
   {
    "title": "Tutti Frutti's The Boy Who Cried Wolf",
    "source": "wac",
-   "reason": "ai: Children's theater show aimed at young kids"
+   "reason": "ai: Children's theater production aimed at young kids"
   },
   {
    "title": "Big Sassy Bingo",
    "source": "eureka-springs",
-   "reason": "ai: Bar bingo at a brewery."
+   "reason": "ai: Bar bingo night at a brewery."
   },
   {
    "title": "New Year's Eve at Open Door Cigars",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve party at a cigar lounge, a bar-style party night."
+   "reason": "ai: New Year's Eve party at a bar/lounge; nightlife event."
   },
   {
    "title": "The Plaza x The Barber New Year's Eve 2027",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve club-style party at a bar venue."
+   "reason": "ai: New Year's Eve party at The Plaza; nightlife-style party."
   },
   {
    "title": "PBD NYE",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve party at a bar and music venue."
+   "reason": "ai: New Year's Eve party at Tin Roof venue; club-style party."
+  },
+  {
+   "title": "Gilded Midnight",
+   "source": "nwa-daily",
+   "reason": "ai: New Year's Eve party at a lodge with drinks and dancing; party event."
+  },
+  {
+   "title": "Speakeasy New Year's Eve Gala",
+   "source": "nwa-daily",
+   "reason": "ai: Ticketed New Year's Eve party with dancing, live singing and drinks; party event."
   },
   {
    "title": "Downtown Bentonville Inc.'s New Year's Eve: Ultimate House Party",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve house party at a venue, club-style party night."
+   "reason": "ai: New Year's Eve house party at a venue; party event."
   }
  ]
 }
