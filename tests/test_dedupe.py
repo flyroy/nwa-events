@@ -118,3 +118,12 @@ def test_chamber_copy_merges_with_venue_room_name():
            source="rogers-lowell-community", town="Bentonville")
     out = merge([a, b], {"momentary"}, aggregators=aggregators)
     assert len(out) == 1 and out[0].title == "Jonathan Richman"
+
+
+def test_aggregator_copy_needs_more_than_shared_words():
+    # "year's eve" alone made the chamber's Noon Year's Eve swallow the downtown party (29 Dec 2026)
+    a = ev("Downtown Bentonville’s New Year’s Eve Party!", 31, None, venue="Ledger", source="vb", town="Bentonville")
+    b = ev("Noon Year's Eve", 31, 10, venue="Crystal Bridges", source="daily", town="Bentonville")
+    assert len(merge([a, b], {"vb"}, aggregators={"daily"})) == 2
+    c = ev("Downtown Bentonville Inc.'s New Year's Eve: Ultimate House Party", 31, None, venue="Downtown", source="daily", town="Bentonville")
+    assert len(merge([a, c], {"vb"}, aggregators={"daily"})) == 1

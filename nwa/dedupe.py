@@ -51,11 +51,25 @@ def _place_match(a: Event, b: Event, aggregators: set[str]) -> bool:
     return _same_place(a, b)
 
 
+AGGREGATOR_TITLE_THRESHOLD = 90
+
+
+def _aggregator_title(a: Event, b: Event) -> bool:
+    """With only the town to go on, a shared phrase isn't enough: one title must contain the
+    other's words (news copies add words), or the two must read nearly alike."""
+    ka, kb = _title_key(a.title).split(), _title_key(b.title).split()
+    short, long_ = sorted((set(ka), set(kb)), key=len)
+    if len(short) >= 2 and short <= long_:
+        return True
+    return fuzz.token_set_ratio(" ".join(ka), " ".join(kb)) >= AGGREGATOR_TITLE_THRESHOLD
+
+
 def _is_dup(a: Event, b: Event, roundups: set[str] = frozenset(), aggregators: set[str] = frozenset()) -> bool:
-    return (a.kind == b.kind
-            and _times_close(a, b)
-            and _place_match(a, b, aggregators)
-            and (_same_title(a, b) or _roundup_pair(a, b, roundups)))
+    if not (a.kind == b.kind and _times_close(a, b) and _place_match(a, b, aggregators)):
+        return False
+    if (set(a.sources) <= aggregators) != (set(b.sources) <= aggregators):
+        return _aggregator_title(a, b)
+    return _same_title(a, b) or _roundup_pair(a, b, roundups)
 
 
 def _is_tm(source: str) -> bool:
