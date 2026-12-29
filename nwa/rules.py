@@ -10,7 +10,7 @@ from pathlib import Path
 import yaml
 
 from . import ai
-from .geo import lookup
+from .geo import canonical, lookup
 from .model import CATEGORIES, Event, RawEvent, event_id, norm_text, parse_local
 
 RULES_FILE = Path(__file__).resolve().parent.parent / "config" / "rules.yaml"
@@ -59,7 +59,7 @@ def _resolve_town(raw: RawEvent, source_defaults: dict) -> tuple[str, tuple[str,
     if raw.town:
         hit = lookup(raw.town)
         if hit:
-            return raw.town.split(",")[0].strip(), hit
+            return canonical(raw.town) or raw.town.split(",")[0].strip(), hit
         return None
     default = (source_defaults.get(raw.source) or {}).get("town")
     hit = lookup(default)

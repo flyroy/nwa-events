@@ -106,3 +106,15 @@ def test_aggregator_keeps_different_events_in_the_same_town():
     a = ev("Tiffany Exhibition", 14, 11, venue="Museum Wide", source="cb", town="Bentonville")
     b = ev("Winter Break Wonders", 14, 11, venue="Crystal Bridges", source="daily", town="Bentonville")
     assert len(merge([a, b], {"cb"}, aggregators={"daily"})) == 2
+
+
+def test_chamber_copy_merges_with_venue_room_name():
+    import yaml
+    from pathlib import Path
+    src = {s["name"]: s for s in yaml.safe_load((Path(__file__).resolve().parents[1] / "config" / "sources.yaml").read_text())["sources"]}
+    aggregators = {n for n, s in src.items() if s.get("aggregator")}
+    a = ev("Jonathan Richman", 20, 20, venue="RØDE House", source="momentary", town="Bentonville")
+    b = ev("Live! On Stage: Jonathan Richman Featuring Tommy Larkins on the Drums!", 20, 20, venue="The Momentary",
+           source="rogers-lowell-community", town="Bentonville")
+    out = merge([a, b], {"momentary"}, aggregators=aggregators)
+    assert len(out) == 1 and out[0].title == "Jonathan Richman"

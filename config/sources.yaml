@@ -305,7 +305,7 @@ sources:
   # --- Rogers-Lowell Area Chamber of Commerce (Justin asked, 29 Dec 2026) ---
   - name: rogers-lowell-community
     label: Rogers-Lowell Chamber community calendar
-    roundup: true
+    aggregator: true   # names the building ("The Momentary") where venues name the room ("RØDE House")
     url: https://www.rogerslowell.com/index.php?src=events&submenu=CommunityCalendar&srctype=events_lister_community&pos=0,100,100
     method: accrisoft
     town: Rogers

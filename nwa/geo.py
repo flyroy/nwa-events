@@ -19,11 +19,11 @@ def _key(town: str) -> str:
 
 
 @lru_cache(maxsize=1)
-def _table(path: str = str(TOWNS_FILE)) -> dict[str, tuple[str, int]]:
+def _table(path: str = str(TOWNS_FILE)) -> dict[str, tuple[str, tuple[str, int]]]:
     data = yaml.safe_load(Path(path).read_text())
-    table: dict[str, tuple[str, int]] = {}
+    table: dict[str, tuple[str, tuple[str, int]]] = {}
     for name, info in data["towns"].items():
-        entry = (info["ring"], int(info["miles"]))
+        entry = (name, (info["ring"], int(info["miles"])))
         table[_key(name)] = entry
         for alias in info.get("aliases", []):
             table[_key(alias)] = entry
@@ -33,4 +33,11 @@ def _table(path: str = str(TOWNS_FILE)) -> dict[str, tuple[str, int]]:
 def lookup(town: str | None) -> tuple[str, int] | None:
     if not town:
         return None
-    return _table().get(_key(town))
+    hit = _table().get(_key(town))
+    return hit[1] if hit else None
+
+
+def canonical(town: str | None) -> str | None:
+    """The town's name as towns.yaml spells it (aliases and misspellings mapped)."""
+    hit = _table().get(_key(town)) if town else None
+    return hit[0] if hit else None

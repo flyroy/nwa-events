@@ -230,3 +230,8 @@ def test_musicians_of_bremen_is_theater():
 def test_chamber_ribbon_cuttings_excluded():
     kept, _ = run([raw("Don Peters Construction's Ribbon Cutting"), raw("Sips on the Bricks", venue="Downtown Rogers")])
     assert [e.title for e in kept] == ["Sips on the Bricks"]
+
+
+def test_misspelled_town_shown_by_its_proper_name():
+    kept, _ = run([raw("Rug Tufting Workshop", venue="Crystal Bridges", town="Benonville")])
+    assert kept[0].town == "Bentonville"
