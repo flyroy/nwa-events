@@ -225,3 +225,8 @@ def test_musicians_of_bremen_is_theater():
     kept, _ = apply_rules([raw("The Musicians of Bremen, LIVE! (morning show)", venue="Tulsa PAC", town="Tulsa")],
                           {"src": {"town": "Tulsa"}}, classify=FakeClassify())
     assert kept[0].category == "Theater & Comedy"
+
+
+def test_chamber_ribbon_cuttings_excluded():
+    kept, _ = run([raw("Don Peters Construction's Ribbon Cutting"), raw("Sips on the Bricks", venue="Downtown Rogers")])
+    assert [e.title for e in kept] == ["Sips on the Bricks"]

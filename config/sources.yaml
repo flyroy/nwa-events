@@ -302,6 +302,23 @@ sources:
     method: ai
     note: Page carries unrelated foreign spam links, so it may be hacked; no dated events listed.
 
+  # --- Rogers-Lowell Area Chamber of Commerce (Justin asked, 29 Dec 2026) ---
+  - name: rogers-lowell-community
+    label: Rogers-Lowell Chamber community calendar
+    roundup: true
+    url: https://www.rogerslowell.com/index.php?src=events&submenu=CommunityCalendar&srctype=events_lister_community&pos=0,100,100
+    method: ai
+    town: Rogers
+    note: pos=0,100,100 lists every event on one page (the site shows 7 per page by default).
+  - name: rogers-lowell-chamber
+    label: Rogers-Lowell Chamber signature events
+    url: https://www.rogerslowell.com/index.php?src=events&srctype=events_lister&category=Signature%20Events&pos=0,100,100
+    method: ai
+    town: Rogers
+    venue: true
+    may_be_empty: true
+    note: Signature events only (Sips on the Bricks, job fair, golf and sporting clays, annual luncheon). The rest of the chamber calendar is ~120 member networking breakfasts and mixers, left out.
+
   # --- Local news round-up (Justin asked, 27 Dec 2026) ---
   - name: nwa-daily
     aggregator: true
@@ -378,7 +395,7 @@ sources:
     url: https://www.destinationrogers.com/events/
     method: ai
     enabled: false
-    note: Blocks automated visits (403 / timeout).
+    note: Shows a Cloudflare "just a moment" check to automated visits (403 / timeout; rechecked 29 Dec 2026). Not worked around. Explore NWA and the Rogers-Lowell Chamber community calendar cover many of its events.
   - name: botanical-garden
     url: https://bgozarks.org/calendar/
     method: ai

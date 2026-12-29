@@ -133,3 +133,6 @@ overrides:
   # Bar nights (Justin doesn't want nightclubs)
   - match: "karaoke|\\bgravel bar\\b|open mic night at the .* bar"
     exclude: true
+  # Chamber business ceremonies (Rogers-Lowell community calendar)
+  - match: "ribbon cutting"
+    exclude: true
