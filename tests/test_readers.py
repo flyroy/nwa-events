@@ -257,3 +257,45 @@ def test_ai_reader_only_venue_skips_other_places(monkeypatch):
     src = {"name": "r", "url": "u", "town": "Rogers", "only_venue": "convention"}
     out = ai_extract.read(src, lambda u: "<p>January 14, 2027</p>", date(2027, 1, 1))
     assert [e.title for e in out] == ["Boat Show"]
+
+
+def test_accrisoft_calendar_reader():
+    base = "https://www.rogerslowell.com/"
+    pages = {base + "index.php?src=events&srctype=events_lister_community&pos=0,100,100": "list.html"}
+    for slug in ["2026/06/06/community-event/keith-haring-in-3d", "2027/01/14/community-event/studio-55-watercolors",
+                 "2027/05/19/community-event/chuwi", "2027/12/04/signature-events/sips-on-the-bricks"]:
+        pages[f"{base}events/{slug}/"] = slug.rsplit("/", 1)[1] + ".html"
+    fetched = []
+
+    def fetch(url):
+        fetched.append(url)
+        return (FIX / "accrisoft" / pages[url]).read_text()
+
+    src = {"name": "rlc", "url": next(iter(pages)), "method": "accrisoft", "town": "Rogers"}
+    out = {e.title: e for e in READERS["accrisoft"](src, fetch, today=date(2027, 1, 1))}
+    assert len(fetched) == 5  # list page once, each event page once
+    assert set(out) == {"Keith Haring in 3D", "Studio 55+ | Watercolors", "Chuwi", "Sips on the Bricks"}
+    c = out["Chuwi"]
+    assert c.start == "2027-05-19T19:00:00" and c.end is None and not c.all_day
+    assert c.venue == "The Momentary" and c.town == "Bentonville"
+    assert c.url == "https://themomentary.org/calendar/chuwi/" and c.source == "rlc"
+    w = out["Studio 55+ | Watercolors"]
+    assert w.start == "2027-01-14T09:00:00" and w.end == "2027-03-04T11:30:00" and w.venue == "Crystal Bridges"
+    k = out["Keith Haring in 3D"]  # running exhibition, started before today
+    assert k.start == "2026-06-06T10:00:00" and k.end == "2027-01-25T18:00:00" and k.town == "Bentonville"
+    s = out["Sips on the Bricks"]  # no address: venue from the location name, town from the source
+    assert s.venue == "Downtown Rogers" and s.town == "Rogers" and s.start == "2027-12-04T16:00:00"
+    assert s.url == "https://www.rogerslowell.com/events/2027/12/04/signature-events/sips-on-the-bricks/"
+    assert all(e.town == e.town.strip() for e in out.values())
+
+
+def test_accrisoft_skips_finished_events():
+    base = "https://www.rogerslowell.com/"
+    pages = {"L": "list.html"}
+    for slug in ["2026/06/06/community-event/keith-haring-in-3d", "2027/01/14/community-event/studio-55-watercolors",
+                 "2027/05/19/community-event/chuwi", "2027/12/04/signature-events/sips-on-the-bricks"]:
+        pages[f"{base}events/{slug}/"] = slug.rsplit("/", 1)[1] + ".html"
+    src = {"name": "rlc", "url": base + "index.php?x", "method": "accrisoft", "town": "Rogers"}
+    fetch = lambda url: (FIX / "accrisoft" / pages.get(url, "list.html")).read_text()
+    out = READERS["accrisoft"](src, fetch, today=date(2027, 2, 1))
+    assert sorted(e.title for e in out) == ["Chuwi", "Sips on the Bricks", "Studio 55+ | Watercolors"]

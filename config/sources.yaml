@@ -1,5 +1,5 @@
 # Where events come from. Checked 26 Dec 2026.
-# method: ace | communico | ical | jsonld | ticketmaster | ai
+# method: accrisoft | ace | communico | ical | imperisoft | jsonld | shopify | ticketmaster | tribe | ai
 # render: true = page only shows events after JavaScript runs (headless browser)
 # venue: true = the venue's own site (its link is preferred when merging duplicates)
 # label = name shown on the page if this source is out of date
@@ -307,13 +307,13 @@ sources:
     label: Rogers-Lowell Chamber community calendar
     roundup: true
     url: https://www.rogerslowell.com/index.php?src=events&submenu=CommunityCalendar&srctype=events_lister_community&pos=0,100,100
-    method: ai
+    method: accrisoft
     town: Rogers
-    note: pos=0,100,100 lists every event on one page (the site shows 7 per page by default).
+    note: pos=0,100,100 lists every event on one page (the site shows 7 per page by default). The list shows no places, so the reader opens each event's page.
   - name: rogers-lowell-chamber
     label: Rogers-Lowell Chamber signature events
     url: https://www.rogerslowell.com/index.php?src=events&srctype=events_lister&category=Signature%20Events&pos=0,100,100
-    method: ai
+    method: accrisoft
     town: Rogers
     venue: true
     may_be_empty: true

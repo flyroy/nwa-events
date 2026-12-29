@@ -3,7 +3,7 @@
 towns:
   Rogers: {ring: nwa, miles: 0}
   Lowell: {ring: nwa, miles: 5}
-  Bentonville: {ring: nwa, miles: 5}
+  Bentonville: {ring: nwa, miles: 5, aliases: ["Benonville"]}
   Cave Springs: {ring: nwa, miles: 5}
   Bella Vista: {ring: nwa, miles: 15}
   Pea Ridge: {ring: nwa, miles: 10}
