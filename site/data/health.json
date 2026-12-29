@@ -71,11 +71,11 @@
    "error": null
   },
   "visit-bentonville": {
-   "status": "ok",
-   "count": 5,
+   "status": "failed",
+   "count": 0,
    "good_count": 5,
    "last_ok": "2026-12-29",
-   "error": null
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.visitbentonville.com/"
   },
   "downtown-bentonville": {
    "status": "ok",
@@ -113,11 +113,11 @@
    "error": null
   },
   "branson-featured": {
-   "status": "ok",
-   "count": 10,
+   "status": "failed",
+   "count": 0,
    "good_count": 10,
    "last_ok": "2026-12-29",
-   "error": null
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.explorebranson.com/"
   },
   "essa": {
    "status": "ok",
@@ -190,11 +190,11 @@
    "error": null
   },
   "rodeo-of-the-ozarks": {
-   "status": "failed",
+   "status": "ok",
    "count": 0,
    "good_count": 0,
-   "last_ok": "2026-12-28",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='springdalebenevolentfoundation.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='springdalebenevolentfoundation.com', port=443) at 0x7ffb3c42d2e0>, 'Connection to springdalebenevolentfoundation.com timed "
+   "last_ok": "2026-12-29",
+   "error": null
   },
   "vintage-market-days": {
    "status": "ok",
@@ -212,8 +212,8 @@
   },
   "rogers-lowell-community": {
    "status": "ok",
-   "count": 15,
-   "good_count": 15,
+   "count": 20,
+   "good_count": 20,
    "last_ok": "2026-12-29",
    "error": null
   },
@@ -232,8 +232,8 @@
    "error": null
   }
  },
- "generated": "2026-12-29T10:48",
- "event_count": 489,
+ "generated": "2026-12-29T10:56",
+ "event_count": 490,
  "dropped": [
   {
    "title": "Treaty Oak Revival",
@@ -1131,11 +1131,6 @@
    "reason": "outside area"
   },
   {
-   "title": "Weekly Live Trivia Nights at Stoic Brews Alternative",
-   "source": "visit-bentonville",
-   "reason": "trivia"
-  },
-  {
    "title": "Weekly Trivia Night at Puritan Coffee & Beer",
    "source": "explore-nwa",
    "reason": "trivia"
@@ -1368,17 +1363,12 @@
   {
    "title": "Tutti Frutti's The Boy Who Cried Wolf",
    "source": "wac",
-   "reason": "ai: Children's theater production aimed at young kids"
-  },
-  {
-   "title": "New Year’s Eve at Chelsea’s!",
-   "source": "eureka-springs",
-   "reason": "ai: New Year's Eve party with bands at a bar/cafe"
+   "reason": "ai: Children's theater show aimed at young kids"
   },
   {
    "title": "Big Sassy Bingo",
    "source": "eureka-springs",
-   "reason": "ai: Bar bingo night at a brewery."
+   "reason": "ai: Bar bingo at a brewery."
   },
   {
    "title": "New Year's Eve at Open Door Cigars",
@@ -1388,22 +1378,17 @@
   {
    "title": "The Plaza x The Barber New Year's Eve 2027",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve club-style party at a venue."
+   "reason": "ai: New Year's Eve club-style party at a bar venue."
   },
   {
    "title": "PBD NYE",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve party at a bar venue."
-  },
-  {
-   "title": "Gilded Midnight",
-   "source": "nwa-daily",
-   "reason": "ai: New Year's Eve party at a lodge; club-style party night."
+   "reason": "ai: New Year's Eve party at a bar and music venue."
   },
   {
    "title": "Downtown Bentonville Inc.'s New Year's Eve: Ultimate House Party",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve house party at a venue; club-style party night."
+   "reason": "ai: New Year's Eve house party at a venue, club-style party night."
   }
  ]
 }
