@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T11:09",
+ "generated": "2026-12-30T17:40",
  "events": [
   {
    "id": "5fef89c277b4",
@@ -22,21 +22,21 @@
    "dates": []
   },
   {
-   "id": "569903b24762",
-   "title": "A Garth Tribute",
-   "start": "2026-04-12",
-   "end": "2026-12-29",
+   "id": "c1af95e8c69d",
+   "title": "Branson's Famous Baldknobbers",
+   "start": "2026-03-19",
+   "end": "2026-12-31",
    "all_day": true,
-   "venue": "The Showroom at Branson Meadows",
+   "venue": "Branson Famous Theatre",
    "town": "Branson",
    "ring": "far",
    "miles": 85,
-   "category": "Music & Symphony",
-   "url": "https://www.explorebranson.com/event/a-garth-tribute/5437/",
+   "category": "Theater & Comedy",
+   "url": "https://www.explorebranson.com/event/bransons-famous-baldknobbers/5386/",
    "sources": [
     "branson-featured"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "ongoing",
    "weekday": null,
    "dates": []
@@ -74,7 +74,6 @@
    "category": "Art & Museums",
    "url": "https://crystalbridges.org/calendar/keith-haring-in-3d/",
    "sources": [
-    "crystal-bridges",
     "rogers-lowell-community"
    ],
    "first_seen": "2026-12-29",
@@ -135,7 +134,6 @@
    "category": "Art & Museums",
    "url": "https://www.visitbentonville.com/event/grandma-moses%3a-a-good-day%e2%80%99s-work/10624/",
    "sources": [
-    "crystal-bridges",
     "visit-bentonville"
    ],
    "first_seen": "2026-12-26",
@@ -156,10 +154,29 @@
    "category": "Art & Museums",
    "url": "https://crystalbridges.org/events/nature-adorned-the-artistry-of-tiffany-and-co-and-the-american-imagination",
    "sources": [
-    "crystal-bridges",
     "rogers-lowell-community"
    ],
    "first_seen": "2026-12-29",
+   "kind": "ongoing",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "bb79c938b367",
+   "title": "Best of Dean Martin",
+   "start": "2026-11-01",
+   "end": "2026-12-30",
+   "all_day": true,
+   "venue": "Branson Hot Hits Theatre",
+   "town": "Branson",
+   "ring": "far",
+   "miles": 85,
+   "category": "Music & Symphony",
+   "url": "https://www.explorebranson.com/event/best-of-dean-martin/5338/",
+   "sources": [
+    "branson-featured"
+   ],
+   "first_seen": "2026-12-30",
    "kind": "ongoing",
    "weekday": null,
    "dates": []
@@ -265,26 +282,6 @@
    "dates": []
   },
   {
-   "id": "3ebe0329122c",
-   "title": "An Old Trail Christmas Dinner Show",
-   "start": "2026-11-10",
-   "end": "2027-01-02",
-   "all_day": true,
-   "venue": "Shepherd of the Hills",
-   "town": "Branson",
-   "ring": "far",
-   "miles": 85,
-   "category": "Food & Drink",
-   "url": "https://www.explorebranson.com/event/an-old-trail-christmas-dinner-show/6073/",
-   "sources": [
-    "branson-featured"
-   ],
-   "first_seen": "2026-12-29",
-   "kind": "ongoing",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "4f4b1b970edd",
    "title": "THE POLAR EXPRESS Train Ride",
    "start": "2026-11-12",
@@ -357,7 +354,6 @@
    "category": "Art & Museums",
    "url": "https://crystalbridges.org/events/winter-break-wonders",
    "sources": [
-    "crystal-bridges",
     "rogers-lowell-community"
    ],
    "first_seen": "2026-12-29",
@@ -366,10 +362,10 @@
    "dates": []
   },
   {
-   "id": "86b3d63d5d22",
+   "id": "f54a993480eb",
    "title": "Tournament of Champions",
-   "start": "2026-12-29",
-   "end": "2026-12-30",
+   "start": "2026-12-30",
+   "end": null,
    "all_day": true,
    "venue": "BOK Center",
    "town": "Tulsa",
@@ -380,58 +376,18 @@
    "sources": [
     "bok-center"
    ],
-   "first_seen": "2026-12-29",
-   "kind": "multi_day",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "4c74bf7f0f2d",
-   "title": "AudaTours Bentonville Audio Tour: Echoes of Heritage and Hidden Downtown Marvels",
-   "start": "2026-12-29T12:00",
-   "end": "2026-12-29T14:00",
-   "all_day": false,
-   "venue": "Stroud House (Bentonville, Arkansas)",
-   "town": "Bella Vista",
-   "ring": "nwa",
-   "miles": 15,
-   "category": "Talks & Classes",
-   "url": "https://northwestarkansas.org/event/audatours-bentonville-audio-tour-echoes-of-heritage-and-hidden-downtown-marvels/2026-12-29/",
-   "sources": [
-    "explore-nwa"
-   ],
-   "first_seen": "2026-12-28",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
   },
   {
-   "id": "729f37a8574f",
-   "title": "Arkansas vs. UT Rio Grande Valley",
-   "start": "2026-12-29T19:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Bud Walton Arena",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Sports",
-   "url": "https://arkansasrazorbacks.com/sports/m-baskbl/schedule/season/2026-27",
-   "sources": [
-    "razorbacks-mbb"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "4da0671b815a",
-   "title": "Frank Lloyd Wright Tours - Self-Guided",
+   "id": "b715fed8452f",
+   "title": "Grandma Moses: A Good Day's Work",
    "start": "2026-12-30T11:00",
-   "end": null,
+   "end": "2026-12-30T18:00",
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": "Temporary Exhibition Gallery",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -440,18 +396,38 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
   },
   {
-   "id": "3ebe711174b5",
+   "id": "2a9e7b1bd09f",
+   "title": "Keith Haring in 3D",
+   "start": "2026-12-30T11:00",
+   "end": "2026-12-30T19:00",
+   "all_day": false,
+   "venue": "Johnny Mike Walker Gallery",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "ba8818a5f3a7",
    "title": "Many Ways of Seeing: The Alfred Stieglitz Collection",
    "start": "2026-12-30T11:00",
-   "end": null,
+   "end": "2026-12-30T18:00",
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": "Box Gallery B, Bigelow Bridge",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -460,7 +436,67 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "eebd6586e496",
+   "title": "Nature Adorned: The Artistry of Tiffany & Co. and the American Imagination",
+   "start": "2026-12-30T11:00",
+   "end": "2026-12-30T16:00",
+   "all_day": false,
+   "venue": "Bigelow Bridge, Box A",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Outdoors",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b59b41404b28",
+   "title": "Winter Break Wonders",
+   "start": "2026-12-30T11:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Museum Wide",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "9eb5942666d2",
+   "title": "Frank Lloyd Wright Tours - Self-Guided",
+   "start": "2026-12-30T11:00",
+   "end": "2026-12-30T18:00",
+   "all_day": false,
+   "venue": "Frank Lloyd Wright House",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -574,12 +610,12 @@
    "dates": []
   },
   {
-   "id": "7aef7013431f",
+   "id": "9503e8bf7b39",
    "title": "Noon Year's Eve",
    "start": "2026-12-31T10:00",
    "end": "2026-12-31T14:00",
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": "Ledger",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -587,20 +623,22 @@
    "url": "https://crystalbridges.org/calendar",
    "sources": [
     "crystal-bridges",
-    "rogers-lowell-community"
+    "downtown-bentonville",
+    "rogers-lowell-community",
+    "visit-bentonville"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
   },
   {
-   "id": "4ded64a8ea4b",
+   "id": "555caeb96d35",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2026-12-31T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": "Frank Lloyd Wright House",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -609,7 +647,7 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -635,21 +673,41 @@
    "dates": []
   },
   {
-   "id": "0a1cbfe293c3",
+   "id": "2ae04b3b6218",
+   "title": "Early NYE Family Celebration at Dave & Buster's",
+   "start": "2026-12-31T16:00",
+   "end": "2026-12-31T19:00",
+   "all_day": false,
+   "venue": "Dave & Buster's",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "Festivals & Markets",
+   "url": "https://events.nwadaily.com/events",
+   "sources": [
+    "nwa-daily"
+   ],
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "ad977437f579",
    "title": "Winter Lights & Market",
    "start": "2026-12-31T17:00",
    "end": null,
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Art & Museums",
+   "category": "Festivals & Markets",
    "url": "https://crystalbridges.org/calendar",
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -756,26 +814,6 @@
    "dates": []
   },
   {
-   "id": "db17f86f0c51",
-   "title": "Speakeasy New Year's Eve Gala",
-   "start": "2026-12-31T19:00",
-   "end": "2026-12-31T22:00",
-   "all_day": false,
-   "venue": "Fred Astaire Dance Studios",
-   "town": "Bentonville",
-   "ring": "nwa",
-   "miles": 5,
-   "category": "Festivals & Markets",
-   "url": "https://events.nwadaily.com/events",
-   "sources": [
-    "nwa-daily"
-   ],
-   "first_seen": "2026-12-29",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "b6131f544fb8",
    "title": "New Year’s at the Crescent Hotel",
    "start": "2026-12-31T19:30",
@@ -793,27 +831,6 @@
     "nwa-daily"
    ],
    "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "f0990241f727",
-   "title": "Downtown Bentonville’s New Year’s Eve Party!",
-   "start": "2026-12-31T20:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Ledger",
-   "town": "Bentonville",
-   "ring": "nwa",
-   "miles": 5,
-   "category": "Music & Symphony",
-   "url": "https://www.visitbentonville.com/event/downtown-bentonville%e2%80%99s-new-year%e2%80%99s-eve-party!/10886/",
-   "sources": [
-    "downtown-bentonville",
-    "visit-bentonville"
-   ],
-   "first_seen": "2026-12-29",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -920,12 +937,52 @@
    "dates": []
   },
   {
-   "id": "d91371fba967",
+   "id": "65bb15c0f7eb",
+   "title": "New Year’s Eve at Chelsea’s!",
+   "start": "2026-12-31T21:00",
+   "end": "2027-01-01T02:00",
+   "all_day": false,
+   "venue": "Chelsea’s Corner Cafe",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Music & Symphony",
+   "url": "https://www.visiteurekasprings.com/event/new-years-eve-at-chelseas/",
+   "sources": [
+    "eureka-springs"
+   ],
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "117fcdba758a",
+   "title": "First Day Hike 2027",
+   "start": "2027-01-01",
+   "end": null,
+   "all_day": true,
+   "venue": "Compton Gardens and Arboretum",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Outdoors",
+   "url": "https://www.visitbentonville.com/event/first-day-hike-2027/11261/",
+   "sources": [
+    "visit-bentonville"
+   ],
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "f9e198b32e8e",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2027-01-01T11:15",
    "end": null,
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": "Frank Lloyd Wright House",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -934,7 +991,7 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -960,8 +1017,8 @@
    "dates": []
   },
   {
-   "id": "ffd13f6ef1fe",
-   "title": "Tulsa Oilers vs. Kansas City Mavericks",
+   "id": "0695bf8fe87b",
+   "title": "Tulsa Oilers Hockey vs. Kansas City Mavericks",
    "start": "2027-01-02",
    "end": null,
    "all_day": true,
@@ -974,7 +1031,7 @@
    "sources": [
     "bok-center"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -983,7 +1040,7 @@
    "id": "e6457b9383bb",
    "title": "Bentonville Farmers Market - Indoor Season",
    "start": "2027-01-02T09:00",
-   "end": "2027-02-20T09:00",
+   "end": "2027-02-27T09:00",
    "all_day": false,
    "venue": "Record",
    "town": "Bentonville",
@@ -1005,16 +1062,17 @@
     "2027-01-30",
     "2027-02-06",
     "2027-02-13",
-    "2027-02-20"
+    "2027-02-20",
+    "2027-02-27"
    ]
   },
   {
-   "id": "daf1bbcb6717",
+   "id": "e253efdb2b9f",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2027-01-02T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": "Frank Lloyd Wright House",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1023,7 +1081,27 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "f59786f9ccf8",
+   "title": "Special Exhibition Tour: Grandma Moses: A Good Day's Work",
+   "start": "2027-01-02T13:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Temporary Exhibition Gallery",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -1287,12 +1365,12 @@
    "dates": []
   },
   {
-   "id": "7486882d8f7e",
-   "title": "Frank Lloyd Wright Tours - Self-Guided",
+   "id": "1d0a16727d9d",
+   "title": "Grandma Moses: A Good Day's Work",
    "start": "2027-01-06T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": "Temporary Exhibition Gallery",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1301,18 +1379,18 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
   },
   {
-   "id": "1ff5d4c64f96",
-   "title": "Many Ways of Seeing: The Alfred Stieglitz Collection",
+   "id": "a757aea30a4d",
+   "title": "Keith Haring in 3D",
    "start": "2027-01-06T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": "Johnny Mike Walker Gallery",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1321,7 +1399,67 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b83b9b351e5b",
+   "title": "Many Ways of Seeing: The Alfred Stieglitz Collection",
+   "start": "2027-01-06T11:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Box Gallery B, Bigelow Bridge",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "d48f6f1569d5",
+   "title": "Nature Adorned: The Artistry of Tiffany & Co. and the American Imagination",
+   "start": "2027-01-06T11:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Bigelow Bridge, Box A",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Outdoors",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "41288b9e15f7",
+   "title": "Frank Lloyd Wright Tours - Self-Guided",
+   "start": "2027-01-06T11:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Frank Lloyd Wright House",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -1440,12 +1578,12 @@
    "dates": []
   },
   {
-   "id": "ff524d9cb020",
+   "id": "afdc6de91e57",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2027-01-07T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": "Frank Lloyd Wright House",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1454,7 +1592,7 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -1569,12 +1707,12 @@
    "dates": []
   },
   {
-   "id": "d2b2a8ce5c02",
+   "id": "e97eecbdd6a7",
    "title": "Frank Lloyd Wright Tours - Self-Guided",
    "start": "2027-01-08T11:15",
    "end": null,
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": "Frank Lloyd Wright House",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -1583,7 +1721,7 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -1629,6 +1767,26 @@
     "faylib"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "f30cd70ea6be",
+   "title": "Special Exhibition Tour: Grandma Moses: A Good Day's Work",
+   "start": "2027-01-09T13:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Temporary Exhibition Gallery",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Art & Museums",
+   "url": "https://crystalbridges.org/calendar",
+   "sources": [
+    "crystal-bridges"
+   ],
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -1995,8 +2153,8 @@
    "dates": []
   },
   {
-   "id": "274056c11262",
-   "title": "Tulsa Oilers vs. Idaho Steelheads",
+   "id": "b85195c56d64",
+   "title": "Tulsa Oilers Hockey vs. Idaho Steelheads",
    "start": "2027-01-13",
    "end": null,
    "all_day": true,
@@ -2009,7 +2167,7 @@
    "sources": [
     "bok-center"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -2085,11 +2243,31 @@
    "ring": "nwa",
    "miles": 5,
    "category": "Art & Museums",
-   "url": "https://northwestarkansas.org/event/studio-55-needle-felting/2027-01-13/",
+   "url": "https://northwestarkansas.org/event/studio-55-needle-felting/2026-12-30/",
    "sources": [
     "explore-nwa"
    ],
    "first_seen": "2026-12-29",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b4e78e857fa1",
+   "title": "Airport Commission Meeting",
+   "start": "2027-01-13T13:00",
+   "end": "2027-01-13T14:00",
+   "all_day": false,
+   "venue": "Beaver Lake Aviation Conference Room",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4444",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -2276,6 +2454,26 @@
    "dates": []
   },
   {
+   "id": "469f8cf3f19a",
+   "title": "Museum Commission Meeting",
+   "start": "2027-01-14T16:00",
+   "end": "2027-01-14T17:00",
+   "all_day": false,
+   "venue": "Rogers Historical Museum",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4464",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "249269627804",
    "title": "Paint & Pints",
    "start": "2027-01-14T17:00",
@@ -2356,8 +2554,8 @@
    "dates": []
   },
   {
-   "id": "08eb9136e32c",
-   "title": "Tulsa Oilers vs. Idaho Steelheads",
+   "id": "6441c78804e4",
+   "title": "Tulsa Oilers Hockey vs. Idaho Steelheads",
    "start": "2027-01-15",
    "end": null,
    "all_day": true,
@@ -2370,27 +2568,27 @@
    "sources": [
     "bok-center"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
   },
   {
-   "id": "6f4a11ed7edb",
+   "id": "ff271e084330",
    "title": "Beloved Community Festival",
    "start": "2027-01-15T18:00",
    "end": null,
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Art & Museums",
+   "category": "Festivals & Markets",
    "url": "https://crystalbridges.org/calendar",
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -2456,8 +2654,8 @@
    "dates": []
   },
   {
-   "id": "269901fee237",
-   "title": "Tulsa Oilers vs. Idaho Steelheads",
+   "id": "a97c1301f846",
+   "title": "Tulsa Oilers Hockey vs. Idaho Steelheads",
    "start": "2027-01-16",
    "end": null,
    "all_day": true,
@@ -2470,7 +2668,7 @@
    "sources": [
     "bok-center"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -2597,8 +2795,8 @@
    "dates": []
   },
   {
-   "id": "623bb7d52670",
-   "title": "Tulsa Oilers vs. Wichita Thunder",
+   "id": "62ca8e11f3c1",
+   "title": "Tulsa Oilers Hockey vs. Wichita Thunder",
    "start": "2027-01-17",
    "end": null,
    "all_day": true,
@@ -2611,7 +2809,7 @@
    "sources": [
     "bok-center"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -2646,7 +2844,7 @@
    "town": "Eureka Springs",
    "ring": "far",
    "miles": 45,
-   "category": "Art & Museums",
+   "category": "Talks & Classes",
    "url": "https://www.visiteurekasprings.com/event/collective-art/",
    "sources": [
     "eureka-springs"
@@ -2657,32 +2855,12 @@
    "dates": []
   },
   {
-   "id": "7820c6b64be4",
-   "title": "Rogers Water Utilities Commission Meeting",
-   "start": "2027-01-18",
-   "end": null,
-   "all_day": true,
-   "venue": "Rogers Water Utilities",
-   "town": "Rogers",
-   "ring": "nwa",
-   "miles": 0,
-   "category": "City Meetings",
-   "url": "https://www.rogersar.gov/calendar.aspx?EID=4369",
-   "sources": [
-    "rogers-meetings"
-   ],
-   "first_seen": "2026-12-27",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "c29eec4444e2",
+   "id": "070c213e93fc",
    "title": "Building Better Brains: A Year of Progress, A Future of Possibilities",
    "start": "2027-01-19",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater: A Center for the Study of Food",
+   "venue": "Brightwater",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -2691,7 +2869,7 @@
    "sources": [
     "brightwater"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -2712,6 +2890,26 @@
     "bentonville-meetings"
    ],
    "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "d13b33b4d814",
+   "title": "Rogers Water Utilities Commission Meeting",
+   "start": "2027-01-19T16:00",
+   "end": "2027-01-19T17:00",
+   "all_day": false,
+   "venue": "Rogers Water Utilities",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4369",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -2797,6 +2995,46 @@
    "dates": []
   },
   {
+   "id": "ae91acdfa954",
+   "title": "Planning Commission Meeting",
+   "start": "2027-01-19T17:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall Council Chambers",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4465",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "04d72d8cf904",
+   "title": "Library Board of Trustees Meeting",
+   "start": "2027-01-19T18:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers Public Library",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4490",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "dbb40c556579",
    "title": "Arkansas vs. Georgia",
    "start": "2027-01-19T20:00",
@@ -2812,6 +3050,26 @@
     "razorbacks-mbb"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "dd576e42d369",
+   "title": "Parks Advisory Committee Meeting",
+   "start": "2027-01-20T12:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4521",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -3334,21 +3592,21 @@
    "dates": []
   },
   {
-   "id": "aeca34ef6668",
+   "id": "3d77ab93d1da",
    "title": "Gardening in a Changing Climate: Water & Wildlife",
    "start": "2027-01-28T13:30",
    "end": null,
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
-   "category": "Art & Museums",
+   "category": "Outdoors",
    "url": "https://crystalbridges.org/calendar",
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -3423,7 +3681,7 @@
    "town": "Eureka Springs",
    "ring": "far",
    "miles": 45,
-   "category": "Talks & Classes",
+   "category": "Festivals & Markets",
    "url": "https://www.visiteurekasprings.com/event/the-16th-annual-eureka-springs-paranormal-weekend-at-the-crescent-hotel/2027-01-29/",
    "sources": [
     "eureka-springs"
@@ -4240,6 +4498,26 @@
    "dates": []
   },
   {
+   "id": "5a1fe437b896",
+   "title": "Airport Commission Meeting",
+   "start": "2027-02-10T13:00",
+   "end": "2027-02-10T14:00",
+   "all_day": false,
+   "venue": "Beaver Lake Aviation Conference Room",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4445",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "bb976448b070",
    "title": "Board of Adjustment",
    "start": "2027-02-10T16:00",
@@ -4400,12 +4678,12 @@
    "dates": []
   },
   {
-   "id": "9b31a731bfdf",
+   "id": "a0735ee7b51d",
    "title": "John Lloyd Young's Broadway",
    "start": "2027-02-13T20:00",
    "end": null,
    "all_day": false,
-   "venue": "Liddy Doenges Theatre, Tulsa Performing Arts Center",
+   "venue": "Liddy Doenges Theatre",
    "town": "Tulsa",
    "ring": "far",
    "miles": 115,
@@ -4414,7 +4692,7 @@
    "sources": [
     "tulsa-pac"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -4480,12 +4758,12 @@
    "dates": []
   },
   {
-   "id": "3c732be3d201",
+   "id": "9345d61033b5",
    "title": "AILEY II — The Next Generation of Dance",
    "start": "2027-02-15T19:00",
    "end": null,
    "all_day": false,
-   "venue": "John H. Williams Theatre, Tulsa Performing Arts Center",
+   "venue": "John H. Williams Theatre",
    "town": "Tulsa",
    "ring": "far",
    "miles": 115,
@@ -4494,7 +4772,7 @@
    "sources": [
     "tulsa-pac"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -4600,6 +4878,26 @@
    "dates": []
   },
   {
+   "id": "a7ba45fdd378",
+   "title": "Planning Commission Meeting",
+   "start": "2027-02-16T17:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall Council Chambers",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4466",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "2664d4a02dd9",
    "title": "Arkansas vs. Auburn",
    "start": "2027-02-16T20:00",
@@ -4615,6 +4913,26 @@
     "razorbacks-mbb"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "89e193ff1854",
+   "title": "Parks Advisory Committee Meeting",
+   "start": "2027-02-17T12:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4522",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -4762,12 +5080,12 @@
    "dates": []
   },
   {
-   "id": "364ff21d9f33",
+   "id": "527bb9e7c588",
    "title": "Nourishing the Brain and Body: Lifestyle Medicine for Lifelong Brain Health",
    "start": "2027-02-22",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater: A Center for the Study of Food",
+   "venue": "Brightwater",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -4776,7 +5094,7 @@
    "sources": [
     "brightwater"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -5122,12 +5440,12 @@
    "dates": []
   },
   {
-   "id": "acd1460ae05f",
+   "id": "d9ec736f3ef6",
    "title": "Finnegans Awake",
    "start": "2027-03-03T12:10",
    "end": null,
    "all_day": false,
-   "venue": "Westby Pavilion, Tulsa Performing Arts Center",
+   "venue": "Westby Pavilion",
    "town": "Tulsa",
    "ring": "far",
    "miles": 115,
@@ -5136,7 +5454,7 @@
    "sources": [
     "tulsa-pac"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -5382,12 +5700,12 @@
    "dates": []
   },
   {
-   "id": "a4a70d3b25b3",
+   "id": "1320b27a9d99",
    "title": "The Musicians of Bremen, LIVE!",
    "start": "2027-03-10T09:30",
    "end": null,
    "all_day": false,
-   "venue": "John H. Williams Theatre, Tulsa Performing Arts Center",
+   "venue": "John H. Williams Theatre",
    "town": "Tulsa",
    "ring": "far",
    "miles": 115,
@@ -5396,18 +5714,18 @@
    "sources": [
     "tulsa-pac"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
   },
   {
-   "id": "a4a70d3b25b3",
+   "id": "1320b27a9d99",
    "title": "The Musicians of Bremen, LIVE!",
    "start": "2027-03-10T11:30",
    "end": null,
    "all_day": false,
-   "venue": "John H. Williams Theatre, Tulsa Performing Arts Center",
+   "venue": "John H. Williams Theatre",
    "town": "Tulsa",
    "ring": "far",
    "miles": 115,
@@ -5416,7 +5734,27 @@
    "sources": [
     "tulsa-pac"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "d7cd484c6acb",
+   "title": "Airport Commission Meeting",
+   "start": "2027-03-10T13:00",
+   "end": "2027-03-10T14:00",
+   "all_day": false,
+   "venue": "Beaver Lake Aviation Conference Room",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4446",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -5442,12 +5780,12 @@
    "dates": []
   },
   {
-   "id": "a4a70d3b25b3",
+   "id": "1320b27a9d99",
    "title": "The Musicians of Bremen, LIVE!",
    "start": "2027-03-10T18:30",
    "end": null,
    "all_day": false,
-   "venue": "John H. Williams Theatre, Tulsa Performing Arts Center",
+   "venue": "John H. Williams Theatre",
    "town": "Tulsa",
    "ring": "far",
    "miles": 115,
@@ -5456,7 +5794,7 @@
    "sources": [
     "tulsa-pac"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -5643,12 +5981,12 @@
    "dates": []
   },
   {
-   "id": "ce1e54d0aad7",
+   "id": "7ac4fcceb8c7",
    "title": "The Female Brain: Protecting, Optimizing, and Thriving Across the Lifespan",
    "start": "2027-03-16",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater: A Center for the Study of Food",
+   "venue": "Brightwater",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -5657,7 +5995,7 @@
    "sources": [
     "brightwater"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -5763,6 +6101,46 @@
    "dates": []
   },
   {
+   "id": "38be1f733ca3",
+   "title": "Planning Commission Meeting",
+   "start": "2027-03-16T17:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall Council Chambers",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4467",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "b0daddd23f64",
+   "title": "Parks Advisory Committee Meeting",
+   "start": "2027-03-17T12:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4523",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "6520fa05d9d2",
    "title": "Light and Life in Watercolor",
    "start": "2027-03-18T09:00",
@@ -5779,26 +6157,6 @@
    ],
    "first_seen": "2026-12-27",
    "kind": "multi_day",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "b52b43d1e3d5",
-   "title": "Annual Celebration of Business & Community",
-   "start": "2027-03-18T11:30",
-   "end": "2027-03-18T13:30",
-   "all_day": false,
-   "venue": "Rogers Convention Center",
-   "town": "Rogers",
-   "ring": "nwa",
-   "miles": 0,
-   "category": "Festivals & Markets",
-   "url": "https://www.rogerslowell.com/events/2027/03/18/signature-events/annual-celebration-of-business-community/",
-   "sources": [
-    "rogers-lowell-chamber"
-   ],
-   "first_seen": "2026-12-29",
-   "kind": "single",
    "weekday": null,
    "dates": []
   },
@@ -5926,12 +6284,12 @@
    "dates": []
   },
   {
-   "id": "6fd340d5594f",
+   "id": "bd9903720bc1",
    "title": "The National Geographic Photo Ark: Animals of Earth",
    "start": "2027-03-20T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -5940,7 +6298,7 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -6349,26 +6707,6 @@
    "dates": []
   },
   {
-   "id": "bb11f8db8721",
-   "title": "John Pizzarelli and Catherine Russell",
-   "start": "2027-04-02T19:30",
-   "end": null,
-   "all_day": false,
-   "venue": "Walton Arts Center",
-   "town": "Fayetteville",
-   "ring": "nwa",
-   "miles": 20,
-   "category": "Music & Symphony",
-   "url": "https://waltonartscenter.org/link/19a8a6f0b0f74a9c96081772bd237f90.aspx?epslanguage=en&performanceId=33498",
-   "sources": [
-    "wac"
-   ],
-   "first_seen": "2026-12-26",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "65c854aadc72",
    "title": "Adam Mac— Southern Spectacle Tour",
    "start": "2027-04-02T19:30",
@@ -6384,6 +6722,26 @@
     "explore-nwa"
    ],
    "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "bb11f8db8721",
+   "title": "John Pizzarelli and Catherine Russell",
+   "start": "2027-04-02T19:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Walton Arts Center",
+   "town": "Fayetteville",
+   "ring": "nwa",
+   "miles": 20,
+   "category": "Music & Symphony",
+   "url": "https://waltonartscenter.org/link/19a8a6f0b0f74a9c96081772bd237f90.aspx?epslanguage=en&performanceId=33498",
+   "sources": [
+    "wac"
+   ],
+   "first_seen": "2026-12-26",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -6730,30 +7088,10 @@
    "dates": []
   },
   {
-   "id": "29556e7ed720",
-   "title": "NWA Spring Job Fair",
-   "start": "2027-04-07T10:00",
-   "end": "2027-04-07T15:00",
-   "all_day": false,
-   "venue": "Rogers Activity Center",
-   "town": "Rogers",
-   "ring": "nwa",
-   "miles": 0,
-   "category": "Festivals & Markets",
-   "url": "https://www.rogerslowell.com/events/2027/04/07/signature-events/nwa-spring-job-fair/",
-   "sources": [
-    "rogers-lowell-chamber"
-   ],
-   "first_seen": "2026-12-29",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "d8916630903e",
    "title": "Vintage Market Days of NW Arkansas",
    "start": "2027-04-09T10:00",
-   "end": "2027-04-11T00:00",
+   "end": "2027-04-11T16:00",
    "all_day": false,
    "venue": "Benton County Fairgrounds",
    "town": "Bentonville",
@@ -7036,6 +7374,26 @@
    "dates": []
   },
   {
+   "id": "fab16db5f48b",
+   "title": "Airport Commission Meeting",
+   "start": "2027-04-14T13:00",
+   "end": "2027-04-14T14:00",
+   "all_day": false,
+   "venue": "Beaver Lake Aviation Conference Room",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4447",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "022ead1b330e",
    "title": "Board of Adjustment",
    "start": "2027-04-14T16:00",
@@ -7092,26 +7450,6 @@
    ],
    "first_seen": "2026-12-27",
    "kind": "multi_day",
-   "weekday": null,
-   "dates": []
-  },
-  {
-   "id": "d2e581b9af68",
-   "title": "Sporting Clays Classic",
-   "start": "2027-04-16T10:00",
-   "end": "2027-04-16T15:00",
-   "all_day": false,
-   "venue": "Legacy Ranch at Dry Creek",
-   "town": "Gravette",
-   "ring": "nwa",
-   "miles": 25,
-   "category": "Festivals & Markets",
-   "url": "https://www.rogerslowell.com/events/2027/04/16/signature-events/sporting-clays-classic/",
-   "sources": [
-    "rogers-lowell-chamber"
-   ],
-   "first_seen": "2026-12-29",
-   "kind": "single",
    "weekday": null,
    "dates": []
   },
@@ -7276,6 +7614,46 @@
    "dates": []
   },
   {
+   "id": "a6a82198ead2",
+   "title": "Planning Commission Meeting",
+   "start": "2027-04-20T17:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall Council Chambers",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4468",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "bdf0a1b2c04a",
+   "title": "Parks Advisory Committee Meeting",
+   "start": "2027-04-21T12:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4524",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "126e3d70da9a",
    "title": "The Pod Circle",
    "start": "2027-04-22T18:00",
@@ -7356,26 +7734,6 @@
    "dates": []
   },
   {
-   "id": "364c0bfca46e",
-   "title": "Goggles, Gears, and Springs (Eureka Springs Steampunk Festival)",
-   "start": "2027-04-23T08:00",
-   "end": "2027-04-23T17:00",
-   "all_day": false,
-   "venue": "Eureka Springs, 72632, United States",
-   "town": "Eureka Springs",
-   "ring": "far",
-   "miles": 45,
-   "category": "Festivals & Markets",
-   "url": "https://www.visiteurekasprings.com/event/goggles-gears-and-springs-eureka-springs-steampunk-festival/2027-04-23/",
-   "sources": [
-    "eureka-springs"
-   ],
-   "first_seen": "2026-12-27",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "d8f08ba94bad",
    "title": "Spring Yards and Yards of Yard Sales",
    "start": "2027-04-23T08:00",
@@ -7389,6 +7747,26 @@
    "url": "https://northwestarkansas.org/event/spring-yards-and-yards-of-yard-sales/2027-04-23/",
    "sources": [
     "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "364c0bfca46e",
+   "title": "Goggles, Gears, and Springs (Eureka Springs Steampunk Festival)",
+   "start": "2027-04-23T08:00",
+   "end": "2027-04-23T17:00",
+   "all_day": false,
+   "venue": "Eureka Springs, 72632, United States",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/goggles-gears-and-springs-eureka-springs-steampunk-festival/2027-04-23/",
+   "sources": [
+    "eureka-springs"
    ],
    "first_seen": "2026-12-27",
    "kind": "single",
@@ -7517,26 +7895,6 @@
    "dates": []
   },
   {
-   "id": "c9792042986c",
-   "title": "Goggles, Gears, and Springs (Eureka Springs Steampunk Festival)",
-   "start": "2027-04-24T08:00",
-   "end": "2027-04-24T17:00",
-   "all_day": false,
-   "venue": "Eureka Springs, 72632, United States",
-   "town": "Eureka Springs",
-   "ring": "far",
-   "miles": 45,
-   "category": "Festivals & Markets",
-   "url": "https://www.visiteurekasprings.com/event/goggles-gears-and-springs-eureka-springs-steampunk-festival/2027-04-24/",
-   "sources": [
-    "eureka-springs"
-   ],
-   "first_seen": "2026-12-27",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "3dfa6ab113ab",
    "title": "Spring Yards and Yards of Yard Sales",
    "start": "2027-04-24T08:00",
@@ -7550,6 +7908,26 @@
    "url": "https://northwestarkansas.org/event/spring-yards-and-yards-of-yard-sales/2027-04-24/",
    "sources": [
     "explore-nwa"
+   ],
+   "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "c9792042986c",
+   "title": "Goggles, Gears, and Springs (Eureka Springs Steampunk Festival)",
+   "start": "2027-04-24T08:00",
+   "end": "2027-04-24T17:00",
+   "all_day": false,
+   "venue": "Eureka Springs, 72632, United States",
+   "town": "Eureka Springs",
+   "ring": "far",
+   "miles": 45,
+   "category": "Festivals & Markets",
+   "url": "https://www.visiteurekasprings.com/event/goggles-gears-and-springs-eureka-springs-steampunk-festival/2027-04-24/",
+   "sources": [
+    "eureka-springs"
    ],
    "first_seen": "2026-12-27",
    "kind": "single",
@@ -7577,12 +7955,12 @@
    "dates": []
   },
   {
-   "id": "ae76540eb2f0",
+   "id": "894159cf1231",
    "title": "Mind and Matter",
    "start": "2027-04-24T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -7591,7 +7969,7 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -7698,12 +8076,12 @@
    "dates": []
   },
   {
-   "id": "d8e8ab3294eb",
+   "id": "429a505ba99b",
    "title": "Beauty Begins in the Brain: The Skin-Brain Connection",
    "start": "2027-04-27",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater: A Center for the Study of Food",
+   "venue": "Brightwater",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -7712,7 +8090,7 @@
    "sources": [
     "brightwater"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -7838,12 +8216,12 @@
    "dates": []
   },
   {
-   "id": "5def0d216b3a",
+   "id": "4aa83e50233a",
    "title": "The Brain-Body Connection: Prevention, Resilience and Healthy Aging",
    "start": "2027-04-29",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater: A Center for the Study of Food",
+   "venue": "Brightwater",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -7852,7 +8230,7 @@
    "sources": [
     "brightwater"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -8018,12 +8396,12 @@
    "dates": []
   },
   {
-   "id": "ae36e405c672",
+   "id": "094642ac9792",
    "title": "Brain-Healthy Brunch & BHI Mindful Triathlon™",
    "start": "2027-05-01",
    "end": null,
    "all_day": true,
-   "venue": "Brightwater: A Center for the Study of Food",
+   "venue": "Brightwater",
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -8032,7 +8410,7 @@
    "sources": [
     "brightwater"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -8359,12 +8737,12 @@
    "dates": []
   },
   {
-   "id": "1a180a9dad8f",
+   "id": "1e53d8c70dbf",
    "title": "Randy Wimer",
    "start": "2027-05-05T12:10",
    "end": null,
    "all_day": false,
-   "venue": "Westby Pavilion, Tulsa Performing Arts Center",
+   "venue": "Westby Pavilion",
    "town": "Tulsa",
    "ring": "far",
    "miles": 115,
@@ -8373,7 +8751,7 @@
    "sources": [
     "tulsa-pac"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -8414,6 +8792,26 @@
     "amp"
    ],
    "first_seen": "2026-12-26",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "1c33165d5ecf",
+   "title": "HENGE",
+   "start": "2027-05-09T19:00",
+   "end": null,
+   "all_day": false,
+   "venue": "RØDE House",
+   "town": "Bentonville",
+   "ring": "nwa",
+   "miles": 5,
+   "category": "Music & Symphony",
+   "url": "https://themomentary.org/calendar/",
+   "sources": [
+    "momentary"
+   ],
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -8479,6 +8877,26 @@
    "dates": []
   },
   {
+   "id": "119876e68355",
+   "title": "Airport Commission Meeting",
+   "start": "2027-05-12T13:00",
+   "end": "2027-05-12T14:00",
+   "all_day": false,
+   "venue": "Beaver Lake Aviation Conference Room",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4448",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "b8b87c247215",
    "title": "Board of Adjustment",
    "start": "2027-05-12T16:00",
@@ -8499,12 +8917,32 @@
    "dates": []
   },
   {
-   "id": "f6dc3fdb0d9f",
+   "id": "e180164557c3",
+   "title": "Taste of Rogers",
+   "start": "2027-05-13T17:00",
+   "end": "2027-05-13T20:00",
+   "all_day": false,
+   "venue": "Frisco Plaza",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "Food & Drink",
+   "url": "https://www.rogerslowell.com/events/2027/05/13/signature-events/taste-of-rogers/",
+   "sources": [
+    "rogers-lowell-chamber"
+   ],
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "a93c2d7a2f6f",
    "title": "State of the Art 2027",
    "start": "2027-05-15T11:00",
    "end": null,
    "all_day": false,
-   "venue": "Crystal Bridges",
+   "venue": null,
    "town": "Bentonville",
    "ring": "nwa",
    "miles": 5,
@@ -8513,7 +8951,7 @@
    "sources": [
     "crystal-bridges"
    ],
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -8614,6 +9052,46 @@
     "rogers-meetings"
    ],
    "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "02599bbd4e03",
+   "title": "Planning Commission Meeting",
+   "start": "2027-05-18T17:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall Council Chambers",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4469",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "bb8fc648f0ff",
+   "title": "Parks Advisory Committee Meeting",
+   "start": "2027-05-19T12:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4525",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -8874,7 +9352,7 @@
     "explore-nwa"
    ],
    "first_seen": "2026-12-27",
-   "kind": "ongoing",
+   "kind": "multi_day",
    "weekday": null,
    "dates": []
   },
@@ -9219,6 +9697,26 @@
    "dates": []
   },
   {
+   "id": "3be224a3d2bb",
+   "title": "Airport Commission Meeting",
+   "start": "2027-06-09T13:00",
+   "end": "2027-06-09T14:00",
+   "all_day": false,
+   "venue": "Beaver Lake Aviation Conference Room",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4449",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
    "id": "70077e794cba",
    "title": "Board of Adjustment",
    "start": "2027-06-09T16:00",
@@ -9474,6 +9972,46 @@
     "rogers-meetings"
    ],
    "first_seen": "2026-12-27",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "243fcfe4c800",
+   "title": "Planning Commission Meeting",
+   "start": "2027-06-15T17:30",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall Council Chambers",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4470",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-30",
+   "kind": "single",
+   "weekday": null,
+   "dates": []
+  },
+  {
+   "id": "7dc6dcbd5c24",
+   "title": "Parks Advisory Committee Meeting",
+   "start": "2027-06-16T12:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Rogers City Hall",
+   "town": "Rogers",
+   "ring": "nwa",
+   "miles": 0,
+   "category": "City Meetings",
+   "url": "https://www.rogersar.gov/calendar.aspx?EID=4526",
+   "sources": [
+    "rogers-meetings"
+   ],
+   "first_seen": "2026-12-30",
    "kind": "single",
    "weekday": null,
    "dates": []
@@ -9780,26 +10318,6 @@
    "dates": []
   },
   {
-   "id": "1c50c980fdff",
-   "title": "Chamber Golf Tournament",
-   "start": "2027-10-08T07:00",
-   "end": "2027-10-08T19:00",
-   "all_day": false,
-   "venue": "The Creeks Golf & RV Resort",
-   "town": "Cave Springs",
-   "ring": "nwa",
-   "miles": 5,
-   "category": "Sports",
-   "url": "https://www.rogerslowell.com/events/2027/10/08/signature-events/chamber-golf-tournament/",
-   "sources": [
-    "rogers-lowell-chamber"
-   ],
-   "first_seen": "2026-12-29",
-   "kind": "single",
-   "weekday": null,
-   "dates": []
-  },
-  {
    "id": "7731a7896a12",
    "title": "Ben Rector",
    "start": "2027-11-13T19:30",
@@ -9840,5 +10358,10 @@
    "dates": []
   }
  ],
- "stale": []
+ "stale": [
+  {
+   "name": "Explore Northwest Arkansas",
+   "last_ok": "2026-12-29"
+  }
+ ]
 }

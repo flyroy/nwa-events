@@ -4,236 +4,236 @@
    "status": "ok",
    "count": 82,
    "good_count": 82,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   },
   "sona": {
    "status": "ok",
    "count": 2,
    "good_count": 2,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   },
   "sona-special": {
    "status": "ok",
    "count": 0,
    "good_count": 0,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   },
   "amp": {
    "status": "ok",
    "count": 9,
    "good_count": 9,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   },
   "crystal-bridges": {
    "status": "ok",
    "count": 36,
    "good_count": 36,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   },
   "momentary": {
    "status": "ok",
-   "count": 13,
-   "good_count": 13,
-   "last_ok": "2026-12-29",
+   "count": 14,
+   "good_count": 14,
+   "last_ok": "2026-12-30",
    "error": null
   },
   "theatresquared": {
    "status": "ok",
    "count": 10,
    "good_count": 10,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   },
   "faylib": {
    "status": "ok",
-   "count": 251,
-   "good_count": 251,
-   "last_ok": "2026-12-29",
+   "count": 252,
+   "good_count": 252,
+   "last_ok": "2026-12-30",
    "error": null
   },
   "razorbacks-mbb": {
    "status": "ok",
    "count": 24,
    "good_count": 24,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   },
   "razorbacks-wbb": {
    "status": "ok",
-   "count": 19,
-   "good_count": 19,
-   "last_ok": "2026-12-29",
+   "count": 18,
+   "good_count": 18,
+   "last_ok": "2026-12-30",
    "error": null
   },
   "visit-bentonville": {
    "status": "ok",
-   "count": 5,
-   "good_count": 5,
-   "last_ok": "2026-12-29",
+   "count": 6,
+   "good_count": 6,
+   "last_ok": "2026-12-30",
    "error": null
   },
   "downtown-bentonville": {
    "status": "ok",
-   "count": 17,
-   "good_count": 17,
-   "last_ok": "2026-12-29",
+   "count": 18,
+   "good_count": 18,
+   "last_ok": "2026-12-30",
    "error": null
   },
   "explore-nwa": {
-   "status": "ok",
-   "count": 125,
+   "status": "failed",
+   "count": 0,
    "good_count": 125,
    "last_ok": "2026-12-29",
-   "error": null
+   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   "honeycomb": {
    "status": "ok",
    "count": 4,
    "good_count": 4,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   },
   "brightwater": {
    "status": "ok",
    "count": 6,
    "good_count": 6,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   },
   "eureka-springs": {
    "status": "ok",
-   "count": 82,
-   "good_count": 82,
-   "last_ok": "2026-12-29",
+   "count": 81,
+   "good_count": 81,
+   "last_ok": "2026-12-30",
    "error": null
   },
   "branson-featured": {
    "status": "ok",
    "count": 10,
    "good_count": 10,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   },
   "essa": {
    "status": "ok",
    "count": 9,
    "good_count": 9,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   },
   "bok-center": {
    "status": "ok",
    "count": 6,
    "good_count": 6,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   },
   "tulsa-pac": {
    "status": "ok",
    "count": 7,
    "good_count": 7,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   },
   "rogers-meetings": {
    "status": "ok",
-   "count": 50,
-   "good_count": 50,
-   "last_ok": "2026-12-29",
+   "count": 70,
+   "good_count": 70,
+   "last_ok": "2026-12-30",
    "error": null
   },
   "bentonville-meetings": {
    "status": "ok",
    "count": 70,
    "good_count": 70,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   },
   "benton-fairgrounds": {
    "status": "ok",
    "count": 1,
    "good_count": 1,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   },
   "washington-fairgrounds": {
    "status": "ok",
    "count": 1,
    "good_count": 1,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   },
   "parsons-stadium": {
    "status": "ok",
    "count": 0,
    "good_count": 0,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   },
   "rogers-convention": {
    "status": "ok",
    "count": 4,
    "good_count": 4,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   },
   "springdale-convention": {
    "status": "ok",
    "count": 0,
    "good_count": 0,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   },
   "rodeo-of-the-ozarks": {
    "status": "ok",
    "count": 0,
    "good_count": 0,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   },
   "vintage-market-days": {
    "status": "ok",
    "count": 1,
    "good_count": 1,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   },
   "boat-expo": {
    "status": "ok",
    "count": 1,
    "good_count": 1,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   },
   "rogers-lowell-community": {
    "status": "ok",
    "count": 20,
    "good_count": 20,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   },
   "rogers-lowell-chamber": {
    "status": "ok",
-   "count": 5,
-   "good_count": 5,
-   "last_ok": "2026-12-29",
+   "count": 6,
+   "good_count": 6,
+   "last_ok": "2026-12-30",
    "error": null
   },
   "nwa-daily": {
    "status": "ok",
    "count": 12,
    "good_count": 12,
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-30",
    "error": null
   }
  },
- "generated": "2026-12-29T11:09",
- "event_count": 485,
+ "generated": "2026-12-30T17:40",
+ "event_count": 511,
  "dropped": [
   {
    "title": "Treaty Oak Revival",
@@ -246,12 +246,12 @@
    "reason": "override"
   },
   {
-   "title": "Drop-in Tour: Collection Highlights",
+   "title": "Drop-in Tour: Women in the Arts",
    "source": "crystal-bridges",
    "reason": "override"
   },
   {
-   "title": "Drop-in Tour: Women in the Arts",
+   "title": "Drop-in Tour: Collection Highlights",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -276,12 +276,12 @@
    "reason": "override"
   },
   {
-   "title": "Drop-in Tour: Collection Highlights",
+   "title": "Drop-in Tour: Women in the Arts",
    "source": "crystal-bridges",
    "reason": "override"
   },
   {
-   "title": "Drop-in Tour: Women in the Arts",
+   "title": "Drop-in Tour: Collection Highlights",
    "source": "crystal-bridges",
    "reason": "override"
   },
@@ -1011,6 +1011,11 @@
    "reason": "override"
   },
   {
+   "title": "ESL for Beginner, Intermediate & Advanced Levels",
+   "source": "faylib",
+   "reason": "override"
+  },
+  {
    "title": "Arkansas at NCAA Final Four",
    "source": "razorbacks-mbb",
    "reason": "outside area"
@@ -1136,191 +1141,6 @@
    "reason": "trivia"
   },
   {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "The Sequoyah Ukulele Society",
-   "source": "explore-nwa",
-   "reason": "outside area"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Intro to Wheel Throwing (6-Week Series)",
-   "source": "explore-nwa",
-   "reason": "outside area"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "The Sequoyah Ukulele Society",
-   "source": "explore-nwa",
-   "reason": "outside area"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Intro to Wheel Throwing (6-Week Series)",
-   "source": "explore-nwa",
-   "reason": "outside area"
-  },
-  {
-   "title": "The Sequoyah Ukulele Society",
-   "source": "explore-nwa",
-   "reason": "outside area"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "The Sequoyah Ukulele Society",
-   "source": "explore-nwa",
-   "reason": "outside area"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Intro to Wheel Throwing (6-Week Series)",
-   "source": "explore-nwa",
-   "reason": "outside area"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "The Sequoyah Ukulele Society",
-   "source": "explore-nwa",
-   "reason": "outside area"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "The Sequoyah Ukulele Society",
-   "source": "explore-nwa",
-   "reason": "outside area"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Annual Berryville Ice Cream Social Sponsored by Tyson Foods and Hiland Dairy",
-   "source": "explore-nwa",
-   "reason": "outside area"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Weekly Trivia Night at Puritan Coffee & Beer",
-   "source": "explore-nwa",
-   "reason": "trivia"
-  },
-  {
-   "title": "Karaoke at the Gravel Bar at Wanderoo Lodge",
-   "source": "eureka-springs",
-   "reason": "override"
-  },
-  {
    "title": "Trivia Night at the Gravel Bar at Wanderoo Lodge",
    "source": "eureka-springs",
    "reason": "override"
@@ -1351,6 +1171,26 @@
    "reason": "override"
   },
   {
+   "title": "Annual Celebration of Business & Community",
+   "source": "rogers-lowell-chamber",
+   "reason": "override"
+  },
+  {
+   "title": "NWA Spring Job Fair",
+   "source": "rogers-lowell-chamber",
+   "reason": "override"
+  },
+  {
+   "title": "Sporting Clays Classic",
+   "source": "rogers-lowell-chamber",
+   "reason": "override"
+  },
+  {
+   "title": "Chamber Golf Tournament",
+   "source": "rogers-lowell-chamber",
+   "reason": "override"
+  },
+  {
    "title": "New Year's Eve Party at Pub on the Bricks",
    "source": "nwa-daily",
    "reason": "excluded venue"
@@ -1358,22 +1198,17 @@
   {
    "title": "Dr. Seuss’s The Cat in the Hat – Live on Stage!",
    "source": "wac",
-   "reason": "ai: Stage show aimed at young children"
+   "reason": "ai: Aimed at young children"
   },
   {
    "title": "The Gruffalo",
    "source": "wac",
-   "reason": "ai: Children's theater show aimed at young children"
+   "reason": "ai: Children's show aimed at young kids"
   },
   {
    "title": "Tutti Frutti's The Boy Who Cried Wolf",
    "source": "wac",
-   "reason": "ai: Children's theater production aimed at young kids"
-  },
-  {
-   "title": "New Year’s Eve at Chelsea’s!",
-   "source": "eureka-springs",
-   "reason": "ai: New Year's Eve party night with bands at a bar-style venue, like a club party"
+   "reason": "ai: Children's theater production aimed at kids"
   },
   {
    "title": "Big Sassy Bingo",
@@ -1381,29 +1216,29 @@
    "reason": "ai: Bar bingo night at a brewery"
   },
   {
-   "title": "New Year's Eve at Open Door Cigars",
-   "source": "nwa-daily",
-   "reason": "ai: New Year's Eve party at a cigar lounge bar"
-  },
-  {
    "title": "The Plaza x The Barber New Year's Eve 2027",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve nightlife party at a bar-style venue"
+   "reason": "ai: New Year's Eve party at a club-style venue"
+  },
+  {
+   "title": "New Year's Eve at Open Door Cigars",
+   "source": "nwa-daily",
+   "reason": "ai: New Year's Eve lounge party at a cigar bar"
   },
   {
    "title": "PBD NYE",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve nightclub-style party at a bar"
+   "reason": "ai: New Year's Eve party at a bar and music venue"
   },
   {
    "title": "Gilded Midnight",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve party at a social lodge club"
+   "reason": "ai: New Year's Eve party at a lodge with bar-style nightlife"
   },
   {
    "title": "Downtown Bentonville Inc.'s New Year's Eve: Ultimate House Party",
    "source": "nwa-daily",
-   "reason": "ai: New Year's Eve house party at a nightlife venue"
+   "reason": "ai: New Year's Eve house party at a bar venue"
   }
  ]
 }
