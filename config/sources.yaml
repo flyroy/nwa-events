@@ -317,7 +317,7 @@ sources:
     town: Rogers
     venue: true
     may_be_empty: true
-    note: Signature events only (Sips on the Bricks, job fair, golf and sporting clays, annual luncheon). The rest of the chamber calendar is ~120 member networking breakfasts and mixers, left out.
+    note: Signature events only; the member-oriented ones (job fair, golf, sporting clays, annual luncheon) are left out by a rule (Justin, 30 Dec 2026), leaving Sips on the Bricks. The rest of the chamber calendar is ~120 member networking breakfasts and mixers, left out.
 
   # --- Local news round-up (Justin asked, 27 Dec 2026) ---
   - name: nwa-daily

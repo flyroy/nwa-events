@@ -235,3 +235,11 @@ def test_chamber_ribbon_cuttings_excluded():
 def test_misspelled_town_shown_by_its_proper_name():
     kept, _ = run([raw("Rug Tufting Workshop", venue="Crystal Bridges", town="Benonville")])
     assert kept[0].town == "Bentonville"
+
+
+def test_chamber_member_events_excluded():
+    # Justin, 30 Dec 2026: no chamber member-oriented events
+    titles = ["Annual Celebration of Business & Community", "NWA Spring Job Fair", "Sporting Clays Classic",
+              "Chamber Golf Tournament", "Sips on the Bricks"]
+    kept, _ = run([raw(t) for t in titles])
+    assert [e.title for e in kept] == ["Sips on the Bricks"]

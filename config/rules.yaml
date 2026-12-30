@@ -136,3 +136,6 @@ overrides:
   # Chamber business ceremonies (Rogers-Lowell community calendar)
   - match: "ribbon cutting"
     exclude: true
+  # Chamber member-oriented events (Justin, 30 Dec 2026)
+  - match: "celebration of business|job fair|sporting clays classic|chamber golf"
+    exclude: true
